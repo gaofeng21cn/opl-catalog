@@ -184,9 +184,9 @@
     }
   },
   "v2_release": {
-    "version": "0.2.10",
-    "source_commit": "4aa13732f0d8abb51ecc12a4f6bee5d600c7939f",
-    "payload_manifest_ref": "payloads/occ-0.2.10.json",
-    "payload_sha256": "sha256:888c08b4e609467be8de1be13b80abbbdb5478e0cf6aa05ec19c25ef9ab01ce5"
+    "version": "0.2.11",
+    "source_commit": "8912d614ea789e718f2a4f7dd2c7666a19253b80",
+    "payload_manifest_ref": "payloads/occ-0.2.11.json",
+    "payload_sha256": "sha256:7ef01e27c7abc2c339fdb2f414d69f93d4b52ec6effca9b943ae95398d4b5c25"
   }
 }
