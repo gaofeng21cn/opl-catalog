@@ -41,7 +41,7 @@
     "version": "0.1.0",
     "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
     "payload_manifest_ref": "payloads/kvm-bridge-0.1.0.json",
-    "payload_sha256": "sha256:77617e040dd2257300ee771e6bf3c02d367fbdd7885b8581622599ab30349233",
+    "payload_sha256": "sha256:47464a1132108277a0fe946bf09378f5f2ee26758e7014d3e819c4226171f3d0",
     "icon_ref": "assets/branding/kvm-bridge-logo.png"
   }
 }
