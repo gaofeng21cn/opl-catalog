@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "kvm-bridge",
+  "package_version": "0.1.0",
+  "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
+  "source_repo": "https://github.com/gaofeng21cn/kvm-bridge.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:1d1754b91e4ac281a6d26891cdbcc5b8bf2148fdd87dab125da883a248e306ec",
+  "file_count": 63,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:eb2606fcf2a156612c2c0e2d3830c751855e39fa20b41a57056ad47e51b5b4dc"
+  }
+}

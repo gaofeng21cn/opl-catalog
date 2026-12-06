@@ -1,0 +1,47 @@
+{
+  "surface_kind": "opl_capability_package_manifest.v2",
+  "package_id": "kvm-bridge",
+  "display_name": "KVM Bridge",
+  "publisher": "gaofeng21cn",
+  "version": "0.0.0",
+  "source": "first_party_owner_projection",
+  "source_repo": "https://github.com/gaofeng21cn/kvm-bridge.git",
+  "visibility": "public",
+  "package_role": "capability_package",
+  "publication_channel_admission": "admitted",
+  "schema_ref": "one-person-lab/contracts/opl-framework/capability-package-manifest.schema.json",
+  "owner_package_manifest_ref": "opl-package.json",
+  "owner_package_descriptor_ref": "opl-package.json",
+  "presentation": {
+    "display_name_i18n": {
+      "zh-CN": "KVM Bridge",
+      "en-US": "KVM Bridge"
+    },
+    "description_i18n": {
+      "zh-CN": "通过通用 IP KVM 或虚拟桌面执行经授权的操作，支持人工接管与教学录制。",
+      "en-US": "Operate authorized IP KVM and virtual desktops with human takeover and teaching recording."
+    },
+    "software_type": "application",
+    "icon_ref": "assets/branding/kvm-bridge-logo.png"
+  },
+  "capability_abi": {
+    "id": "kvm-bridge.v1",
+    "version": "1.0.0",
+    "compatibility_policy": "same_major"
+  },
+  "exports": {
+    "core_skill_ids": [
+      "kvm-control"
+    ],
+    "core_module_ids": [
+      "kvm-bridge.v1"
+    ]
+  },
+  "v2_release": {
+    "version": "0.1.0",
+    "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
+    "payload_manifest_ref": "payloads/kvm-bridge-0.1.0.json",
+    "payload_sha256": "sha256:77617e040dd2257300ee771e6bf3c02d367fbdd7885b8581622599ab30349233",
+    "icon_ref": "assets/branding/kvm-bridge-logo.png"
+  }
+}
