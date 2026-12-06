@@ -204,10 +204,10 @@
   },
   "machine_boundary": "This first-party OPL Package records OPL Flow package identity and profile migration ownership. It cannot silently overwrite user Codex profiles or claim project, runtime, domain, artifact, or owner-receipt truth.",
   "v2_release": {
-    "version": "0.1.105",
-    "source_commit": "09c78def3d7e45bc5a06b254e6733da1bb978df5",
-    "payload_manifest_ref": "payloads/opl-flow-0.1.105.json",
-    "payload_sha256": "sha256:42bca28963102242963a9c6e39de02ce9918b6d9a34ee7c43f4a8f7a6c3b34a2",
+    "version": "0.1.107",
+    "source_commit": "564eecbc9f22722c58e282ee4178d73c4204e1c6",
+    "payload_manifest_ref": "payloads/opl-flow-0.1.107.json",
+    "payload_sha256": "sha256:395fafa424e49e729e4ba946ad886c5bd1951dccb3f709d845de3f91a442ab28",
     "icon_ref": "assets/branding/opl-flow-logo.png"
   }
 }
