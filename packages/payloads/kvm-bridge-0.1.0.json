@@ -5,7 +5,7 @@
   "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
   "source_repo": "https://github.com/gaofeng21cn/kvm-bridge.git",
   "source_root": ".",
-  "archive_sha256": "sha256:bced73687a0bd53cde49229288aa2489952b8118bdc2b2d8e78c0d4d14f7e9e3",
+  "archive_sha256": "sha256:e02b5b5826a72b7f29d9843a0dcdf6d80afc3c452d5971a8b698b5afcbb563f2",
   "file_count": 63,
   "content_lock": {
     "algorithm": "sha256",

@@ -1801,7 +1801,7 @@
       "version": "0.0.0",
       "visibility": "public",
       "manifest_path": "packages/applications/kvm-bridge.json",
-      "manifest_sha256": "sha256:5df1326bfc3b364c0f79461dd483eb535f2f8666bac558377928e50ef7585339",
+      "manifest_sha256": "sha256:db15eadb477730fdb71f836f678baa3b593f150bbedcdb98f5aded90e5644fb1",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
@@ -1849,7 +1849,7 @@
           "version": "0.1.0",
           "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
           "payload_manifest_ref": "payloads/kvm-bridge-0.1.0.json",
-          "payload_sha256": "sha256:47464a1132108277a0fe946bf09378f5f2ee26758e7014d3e819c4226171f3d0",
+          "payload_sha256": "sha256:4c143ed1f70747c9427b6e418d648464379b004602b8e491a8882080a6cb7a2b",
           "icon_ref": "assets/branding/kvm-bridge-logo.png"
         }
       },
@@ -15195,7 +15195,7 @@
       "version": "0.1.7",
       "visibility": "public",
       "manifest_path": "packages/agents/med-autopractice.json",
-      "manifest_sha256": "sha256:63394a39b53091d94a1895575144fb6e60214275b6f38c14ac8b7c3f2760754c",
+      "manifest_sha256": "sha256:e4667ee989271a18eb875f340e4e20b577a6ada9981c075bf5cbe0547033e4f4",
       "payload_path": "packages/payloads/med-autopractice-0.1.7.json",
       "payload_sha256": "sha256:bb76b9f929add5cd0678baeb5aa9b99f60c00fe82c7b2f62d032702ab20a3ae0",
       "allowlist_path": "allowlists/med-autopractice.json",
@@ -15489,7 +15489,7 @@
           "version": "0.2.0",
           "source_commit": "03b285f04108a14e5322cf66e4a5f9eeddabb8b2",
           "payload_manifest_ref": "payloads/med-autopractice-0.2.0.json",
-          "payload_sha256": "sha256:e3242a077a94b06ef9fb5013b15bf4ab5e6e9558347070312f5a7f6fc28f483a",
+          "payload_sha256": "sha256:8a41a562f5662e2ec19b6623611162c3068d60cbb1f6314795c78c6709029d35",
           "icon_ref": "assets/branding/medautopractice-logo.png"
         }
       },
