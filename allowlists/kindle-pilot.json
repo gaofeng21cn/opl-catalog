@@ -13,7 +13,14 @@
     "THIRD_PARTY_NOTICES.md",
     "assets/README.md",
     "assets/branding/README.md",
+    "assets/branding/kindle-pilot-logo-dark.png",
+    "assets/branding/kindle-pilot-logo-dark.webp",
     "assets/branding/kindle-pilot-logo.png",
+    "assets/branding/kindle-pilot-logo.webp",
+    "assets/branding/kindle-pilot-overview-dark.png",
+    "assets/branding/kindle-pilot-overview-dark.webp",
+    "assets/branding/kindle-pilot-overview.png",
+    "assets/branding/kindle-pilot-overview.webp",
     "assets/kindlepilot.koplugin/_meta.lua",
     "assets/kindlepilot.koplugin/main.lua",
     "assets/kindlepilot.koplugin/pairing_daemon.lua",
@@ -27,6 +34,7 @@
     "docs/WIRELESS_MAINTENANCE.md",
     "docs/WORKFLOW.md",
     "manifests/compatibility.json",
+    "opl-package.json",
     "plugin.json",
     "pyproject.toml",
     "scripts/build-kc-checker.py",
@@ -56,10 +64,6 @@
     "src/kindle_companion/software.py",
     "src/kindle_companion/state.py",
     "src/kindle_companion/verify.py",
-    "src/kindle_companion/wireless.py",
-    "opl-package.json",
-    "assets/branding/kindle-pilot-logo-dark.png",
-    "assets/branding/kindle-pilot-overview.png",
-    "assets/branding/kindle-pilot-overview-dark.png"
+    "src/kindle_companion/wireless.py"
   ]
 }

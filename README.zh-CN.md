@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-catalog-logo-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-catalog-logo.png" />
-    <img src="assets/branding/opl-catalog-logo.png" alt="OPL Software Catalog 标志" width="132" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-catalog-logo-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-catalog-logo.webp" />
+    <img src="assets/branding/opl-catalog-logo.webp" alt="OPL Software Catalog 标志" width="132" decoding="async" />
   </picture>
 </p>
 
@@ -16,9 +16,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-catalog-overview-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-catalog-overview.png" />
-    <img src="assets/branding/opl-catalog-overview.png" alt="OPL 官方软件目录架构总览" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-catalog-overview-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-catalog-overview.webp" />
+    <img src="assets/branding/opl-catalog-overview.webp" alt="OPL 官方软件目录架构总览" width="100%" decoding="async" loading="lazy" />
   </picture>
 </p>
 

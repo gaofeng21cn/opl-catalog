@@ -11,7 +11,13 @@
     "README.md",
     "README.zh-CN.md",
     "assets/branding/opl-persona-logo-dark.png",
+    "assets/branding/opl-persona-logo-dark.webp",
     "assets/branding/opl-persona-logo.png",
+    "assets/branding/opl-persona-logo.webp",
+    "assets/branding/opl-persona-overview-dark.png",
+    "assets/branding/opl-persona-overview-dark.webp",
+    "assets/branding/opl-persona-overview.png",
+    "assets/branding/opl-persona-overview.webp",
     "assets/icon.png",
     "bin/opl-persona",
     "docs/README.md",
@@ -53,8 +59,6 @@
     "scripts/launch-installed-persona.py",
     "skills/opl-persona/SKILL.md",
     "skills/opl-persona/agents/openai.yaml",
-    "uv.lock",
-    "assets/branding/opl-persona-overview.png",
-    "assets/branding/opl-persona-overview-dark.png"
+    "uv.lock"
   ]
 }

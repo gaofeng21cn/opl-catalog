@@ -46,7 +46,13 @@
     "agent/tools/domain_affordances.md",
     "assets/branding/README.md",
     "assets/branding/opl-meta-agent-logo-dark.png",
+    "assets/branding/opl-meta-agent-logo-dark.webp",
     "assets/branding/opl-meta-agent-logo.png",
+    "assets/branding/opl-meta-agent-logo.webp",
+    "assets/branding/opl-meta-agent-overview-dark.png",
+    "assets/branding/opl-meta-agent-overview-dark.webp",
+    "assets/branding/opl-meta-agent-overview.png",
+    "assets/branding/opl-meta-agent-overview.webp",
     "contracts/foundry_provider.json",
     "docs/README.md",
     "docs/active/oma-ideal-state-gap-plan.md",
@@ -55,8 +61,6 @@
     "docs/invariants.md",
     "opl-package.json",
     "package.json",
-    "scripts/oma_toolkit.py",
-    "assets/branding/opl-meta-agent-overview.png",
-    "assets/branding/opl-meta-agent-overview-dark.png"
+    "scripts/oma_toolkit.py"
   ]
 }

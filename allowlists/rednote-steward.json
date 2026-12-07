@@ -20,8 +20,10 @@
     "adapters/opencli/xiaohongshu/topic-probe.js",
     "app-contribution-adapter.json",
     "assets/branding/rednote-steward-logo-v2.png",
+    "assets/branding/rednote-steward-logo-v2.webp",
     "install.sh",
     "mcp.json",
+    "opl-package.json",
     "package-lock.json",
     "package.json",
     "plugin.json",
@@ -61,7 +63,6 @@
     "src/lib/workspace.mjs",
     "src/mcp.mjs",
     "src/opencli-runner.mjs",
-    "src/setup.mjs",
-    "opl-package.json"
+    "src/setup.mjs"
   ]
 }

@@ -16,7 +16,13 @@
     "SECURITY.md",
     "app_contribution.py",
     "assets/branding/kvm-bridge-logo-dark.png",
+    "assets/branding/kvm-bridge-logo-dark.webp",
     "assets/branding/kvm-bridge-logo.png",
+    "assets/branding/kvm-bridge-logo.webp",
+    "assets/branding/kvm-bridge-overview-dark.png",
+    "assets/branding/kvm-bridge-overview-dark.webp",
+    "assets/branding/kvm-bridge-overview.png",
+    "assets/branding/kvm-bridge-overview.webp",
     "contracts/disclosure_policy.json",
     "docs/architecture.md",
     "install.py",
@@ -62,8 +68,6 @@
     "src/kvm_bridge/profile.py",
     "src/kvm_bridge/recorder.py",
     "src/kvm_bridge/vision.py",
-    "uv.lock",
-    "assets/branding/kvm-bridge-overview.png",
-    "assets/branding/kvm-bridge-overview-dark.png"
+    "uv.lock"
   ]
 }

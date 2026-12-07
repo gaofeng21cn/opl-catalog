@@ -18,8 +18,17 @@
     "agent_old_photo/workflow.py",
     "app-contribution-adapter.json",
     "app_contribution.py",
+    "assets/branding/agent-old-photo-workflow-logo-dark.png",
+    "assets/branding/agent-old-photo-workflow-logo-dark.webp",
+    "assets/branding/agent-old-photo-workflow-logo.png",
+    "assets/branding/agent-old-photo-workflow-logo.webp",
+    "assets/branding/agent-old-photo-workflow-overview-dark.png",
+    "assets/branding/agent-old-photo-workflow-overview-dark.webp",
+    "assets/branding/agent-old-photo-workflow-overview.png",
+    "assets/branding/agent-old-photo-workflow-overview.webp",
     "colorize_runner.py",
     "extract_photo.py",
+    "opl-package.json",
     "plugin.json",
     "pyproject.toml",
     "restore_runner.py",
@@ -28,11 +37,6 @@
     "run_restore.sh",
     "setup_env.sh",
     "setup_extract_env.sh",
-    "skills/agent-old-photo/SKILL.md",
-    "assets/branding/agent-old-photo-workflow-logo.png",
-    "opl-package.json",
-    "assets/branding/agent-old-photo-workflow-logo-dark.png",
-    "assets/branding/agent-old-photo-workflow-overview.png",
-    "assets/branding/agent-old-photo-workflow-overview-dark.png"
+    "skills/agent-old-photo/SKILL.md"
   ]
 }

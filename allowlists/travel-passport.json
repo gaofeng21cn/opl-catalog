@@ -8,7 +8,10 @@
     ".codex-plugin/plugin.json",
     "app-contribution-adapter.json",
     "app-contribution.mjs",
+    "assets/branding/journey-atlas-logo-dark.png",
+    "assets/branding/journey-atlas-logo-dark.webp",
     "assets/branding/journey-atlas-logo.png",
+    "assets/branding/journey-atlas-logo.webp",
     "assets/fonts/dm-serif-display/DMSerifDisplay-Regular.ttf",
     "assets/fonts/dm-serif-display/OFL.txt",
     "assets/fonts/manrope/Manrope-Variable.ttf",
@@ -36,6 +39,7 @@
     "examples/import-bundle.json",
     "examples/source-note.md",
     "journey-atlas.mjs",
+    "opl-package.json",
     "package-lock.json",
     "package.json",
     "plugin.json",
@@ -151,8 +155,6 @@
     "src/year-review-story.mjs",
     "src/year-review.css",
     "src/year-review.html",
-    "src/year-review.mjs",
-    "opl-package.json",
-    "assets/branding/journey-atlas-logo-dark.png"
+    "src/year-review.mjs"
   ]
 }

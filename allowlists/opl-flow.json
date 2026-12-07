@@ -9,6 +9,7 @@
     "THIRD_PARTY_NOTICES.md",
     "app-contribution-adapter.json",
     "assets/branding/opl-flow-logo.png",
+    "assets/branding/opl-flow-logo.webp",
     "contracts/control-turn-receipt.schema.json",
     "contracts/execution-requirements.schema.json",
     "contracts/fleet-agent-provider.schema.json",
