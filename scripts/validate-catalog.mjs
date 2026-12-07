@@ -6,6 +6,17 @@ import { fileURLToPath } from 'node:url';
 import { buildCatalogIndex, canonicalJson } from './build-index.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const LEGACY_GRANDFATHERED_PACKAGE_IDS = new Set([
+  'mag',
+  'mas',
+  'obf',
+  'occ',
+  'oma',
+  'rca',
+  'agent-old-photo-workflow',
+]);
+const CANONICAL_NEW_PACKAGE_ID_RE = /^[a-z][a-z0-9]{1,}(?:-[a-z0-9]+){1,3}$/;
+const STRICT_SEMVER_RE = /^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$/;
 const { index } = buildCatalogIndex(repoRoot);
 
 assert.equal(index.schema_version, 'opl_software_catalog_index.v1');
@@ -13,6 +24,17 @@ assert.equal(index.catalog_id, 'public-registry:opl');
 
 const referencedPayloads = new Set();
 for (const entry of index.packages) {
+  if (!LEGACY_GRANDFATHERED_PACKAGE_IDS.has(entry.package_id)) {
+    assert.match(
+      entry.package_id,
+      CANONICAL_NEW_PACKAGE_ID_RE,
+      `${entry.package_id} violates new package_id naming standard (must be 2-4 lowercase kebab-case words; see gaofeng21cn/opl-release docs/naming-and-versioning.md)`,
+    );
+    assert.ok(
+      !entry.package_id.endsWith('-workflow'),
+      `${entry.package_id} must not end with '-workflow' (see gaofeng21cn/opl-release docs/naming-and-versioning.md)`,
+    );
+  }
   assert.match(entry.manifest_sha256, /^sha256:[0-9a-f]{64}$/);
   assert.match(entry.manifest.source_repo ?? '', /^https:\/\/github\.com\/[^/]+\/[^/]+\.git$/, `${entry.package_id} must declare a canonical GitHub source_repo`);
   const publicationRef = entry.manifest.codex_surface?.configured_codex_plugin_carrier?.publication_ref;
@@ -26,6 +48,13 @@ for (const entry of index.packages) {
   }
   const v2Release = entry.manifest?.v2_release;
   const v2PayloadRef = v2Release?.payload_manifest_ref;
+  if (v2Release?.version !== undefined) {
+    assert.match(
+      String(v2Release.version),
+      STRICT_SEMVER_RE,
+      `${entry.package_id} v2_release.version must use strict MAJOR.MINOR.PATCH SemVer`,
+    );
+  }
   if (v2PayloadRef) {
     const v2PayloadPath = `packages/${v2PayloadRef}`;
     const v2PayloadAbs = path.join(repoRoot, v2PayloadPath);

@@ -47,6 +47,11 @@ gh attestation verify catalog-index.json \
 
 Each catalog commit preserves its own payload manifests. The index embeds the current payload for each entry, and `validate-catalog.mjs` enforces a strict 1:1 match between `packages/payloads/` on disk and active `v1`/`v2_release` payload references (no orphaned historical payloads). Earlier payloads published before the catalog split are available in the [last Framework package tree before the split](https://github.com/gaofeng21cn/one-person-lab/tree/0217da56d1c672f2b3f94afa56541f3d3449b29f/contracts/opl-framework/packages/payloads).
 
+## Package ID & Versioning Standard
+
+- New packages registered in this catalog MUST follow the canonical rules in [OPL Package ID & Versioning Standard](https://github.com/gaofeng21cn/opl-release/blob/main/docs/naming-and-versioning.md): 2–4 word lowercase `kebab-case` (`opl-*` reserved for platform/core components, no new 3-letter acronyms or `-workflow` suffixes) and strict `MAJOR.MINOR.PATCH` SemVer in `v2_release.version`.
+- The 7 grandfathered legacy package IDs (`mag`, `mas`, `obf`, `occ`, `oma`, `rca`, `agent-old-photo-workflow`) remain frozen for existing user upgrade compatibility and are enforced alongside new entries by `scripts/validate-catalog.mjs`.
+
 ## Maintenance
 
 After updating any descriptor, payload, or allowlist, regenerate and validate the catalog index:
