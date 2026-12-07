@@ -598,6 +598,9 @@
     "tools/query_identity.py",
     "tools/repository_media.py",
     "tools/sync_from_workbench.py",
-    "tools/verify_catalog.py"
+    "tools/verify_catalog.py",
+    "assets/branding/mac-media-assets-logo-dark.png",
+    "assets/branding/mac-media-assets-overview.png",
+    "assets/branding/mac-media-assets-overview-dark.png"
   ]
 }

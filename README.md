@@ -6,11 +6,21 @@
   </picture>
 </p>
 
-# OPL Official Software Catalog (`opl-catalog`)
+<p align="center"><strong>English</strong> | <a href="./README.zh-CN.md">中文</a></p>
+
+<h1 align="center">OPL Official Software Catalog (<code>opl-catalog</code>)</h1>
 
 Official software catalog and static package index for the **One Person Lab (OPL)** ecosystem.
 
 `one-person-lab` (OPL Framework) provides the software-source protocol, verification engine, and lifecycle runtime; this repository owns the official software catalog data consumed by `opld` catalog synchronization (`opl sources list`, `opl pack install`).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-catalog-overview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-catalog-overview.png" />
+    <img src="assets/branding/opl-catalog-overview.png" alt="OPL Software Catalog architecture overview" width="100%" />
+  </picture>
+</p>
 
 ## Directory Layout
 

@@ -55,6 +55,8 @@
     "docs/invariants.md",
     "opl-package.json",
     "package.json",
-    "scripts/oma_toolkit.py"
+    "scripts/oma_toolkit.py",
+    "assets/branding/opl-meta-agent-overview.png",
+    "assets/branding/opl-meta-agent-overview-dark.png"
   ]
 }

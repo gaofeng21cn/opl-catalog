@@ -47,6 +47,9 @@
     "src/agent_session_vault/cold_archive.py",
     "scripts/run_detached.py",
     "config/codex-cold-decisions.example.json",
-    "opl-package.json"
+    "opl-package.json",
+    "assets/branding/agent-session-vault-logo-dark.png",
+    "assets/branding/agent-session-vault-overview.png",
+    "assets/branding/agent-session-vault-overview-dark.png"
   ]
 }

@@ -62,6 +62,8 @@
     "src/kvm_bridge/profile.py",
     "src/kvm_bridge/recorder.py",
     "src/kvm_bridge/vision.py",
-    "uv.lock"
+    "uv.lock",
+    "assets/branding/kvm-bridge-overview.png",
+    "assets/branding/kvm-bridge-overview-dark.png"
   ]
 }

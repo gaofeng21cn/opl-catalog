@@ -53,6 +53,8 @@
     "scripts/launch-installed-persona.py",
     "skills/opl-persona/SKILL.md",
     "skills/opl-persona/agents/openai.yaml",
-    "uv.lock"
+    "uv.lock",
+    "assets/branding/opl-persona-overview.png",
+    "assets/branding/opl-persona-overview-dark.png"
   ]
 }

@@ -30,7 +30,7 @@
       "payload_path": "packages/payloads/agent-old-photo-workflow-0.1.3.json",
       "payload_sha256": "sha256:3e88ab79f3c26224af8dd6c00f3e69f6d3b2f649f1183f4e6cbdd859dd1b8001",
       "allowlist_path": "allowlists/agent-old-photo-workflow.json",
-      "allowlist_sha256": "sha256:051e76815da35a506a1e0a494a6d86e071456de0326f6c6d9c330ed1096d0e32",
+      "allowlist_sha256": "sha256:e8c6c23951f1b1f4da0eeb2b19364b1ce8a3849fe1b72e23fd419fc8818e3802",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "agent-old-photo-workflow",
@@ -400,7 +400,10 @@
           "setup_extract_env.sh",
           "skills/agent-old-photo/SKILL.md",
           "assets/branding/agent-old-photo-workflow-logo.png",
-          "opl-package.json"
+          "opl-package.json",
+          "assets/branding/agent-old-photo-workflow-logo-dark.png",
+          "assets/branding/agent-old-photo-workflow-overview.png",
+          "assets/branding/agent-old-photo-workflow-overview-dark.png"
         ]
       }
     },
@@ -415,7 +418,7 @@
       "payload_path": "packages/payloads/agent-session-vault-0.1.6.json",
       "payload_sha256": "sha256:7bd7784c65e8a2b5df3a4db15609bc05090fab2652eeeeb5b3829fb519e2da73",
       "allowlist_path": "allowlists/agent-session-vault.json",
-      "allowlist_sha256": "sha256:a3c52ace30f23711794218b6f636fed5bebe2cea532c592f434876a27eba3c7a",
+      "allowlist_sha256": "sha256:56602192ebba8be561509bd7b643b0dff149dca8cb1be3a92f12d3ec01495686",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "agent-session-vault",
@@ -923,7 +926,10 @@
           "src/agent_session_vault/cold_archive.py",
           "scripts/run_detached.py",
           "config/codex-cold-decisions.example.json",
-          "opl-package.json"
+          "opl-package.json",
+          "assets/branding/agent-session-vault-logo-dark.png",
+          "assets/branding/agent-session-vault-overview.png",
+          "assets/branding/agent-session-vault-overview-dark.png"
         ]
       }
     },
@@ -1250,7 +1256,7 @@
       "payload_path": "packages/payloads/kindle-pilot-0.2.3.json",
       "payload_sha256": "sha256:3b35e09d62bb7a39cbe6f02bf0bd8763930d567044810a514156637e821359d5",
       "allowlist_path": "allowlists/kindle-pilot.json",
-      "allowlist_sha256": "sha256:0f1ca04a25bbc0928aa68c809e4fcc8fb431ca680e0988c6bea2b7f379efeec1",
+      "allowlist_sha256": "sha256:c19bb2757995118538b5361ddfc6a6a8c128c5139baa43f2d74f84c71fae5e28",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "kindle-pilot",
@@ -1790,7 +1796,10 @@
           "src/kindle_companion/state.py",
           "src/kindle_companion/verify.py",
           "src/kindle_companion/wireless.py",
-          "opl-package.json"
+          "opl-package.json",
+          "assets/branding/kindle-pilot-logo-dark.png",
+          "assets/branding/kindle-pilot-overview.png",
+          "assets/branding/kindle-pilot-overview-dark.png"
         ]
       }
     },
@@ -1805,7 +1814,7 @@
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
-      "allowlist_sha256": "sha256:6e9025d0adc6799c5b511692bad46694ad78192c6a7367125f8c90a615746eea",
+      "allowlist_sha256": "sha256:c8e965aa4ab4cb0c2903166a454a2198bdb702f25668cc4d65e887ea13d8bf58",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "kvm-bridge",
@@ -1918,7 +1927,9 @@
           "src/kvm_bridge/profile.py",
           "src/kvm_bridge/recorder.py",
           "src/kvm_bridge/vision.py",
-          "uv.lock"
+          "uv.lock",
+          "assets/branding/kvm-bridge-overview.png",
+          "assets/branding/kvm-bridge-overview-dark.png"
         ]
       }
     },
@@ -1933,7 +1944,7 @@
       "payload_path": "packages/payloads/mac-media-assets-0.2.13.json",
       "payload_sha256": "sha256:26f43a1421d35ccb3d344d35119db45c53ec318ab562110927ca2423750bf5fd",
       "allowlist_path": "allowlists/mac-media-assets.json",
-      "allowlist_sha256": "sha256:c61df5e0b946b9526f683e519e4ab367e114603c5748a75b8fd967cc310b85d0",
+      "allowlist_sha256": "sha256:c06e079e743c4f4694c46a2daebe7207e0346a702fe03a8d3181800166aefb04",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "mac-media-assets",
@@ -6868,7 +6879,10 @@
           "tools/query_identity.py",
           "tools/repository_media.py",
           "tools/sync_from_workbench.py",
-          "tools/verify_catalog.py"
+          "tools/verify_catalog.py",
+          "assets/branding/mac-media-assets-logo-dark.png",
+          "assets/branding/mac-media-assets-overview.png",
+          "assets/branding/mac-media-assets-overview-dark.png"
         ]
       }
     },
@@ -18756,7 +18770,7 @@
       "payload_path": "packages/payloads/oma-0.4.15.json",
       "payload_sha256": "sha256:bfeab4ee9c9d88cb17edc0c294541e46812cac57b184a96ef71c0acdfcd8681d",
       "allowlist_path": "allowlists/oma.json",
-      "allowlist_sha256": "sha256:292021ee4bb35c6c6c188e2533a3da2a364e897f3bee566600a9678d978b4f93",
+      "allowlist_sha256": "sha256:9b5b590e07a17973cde26e219df78d68f72c7a7fdf7d915811f1d867c893c9f6",
       "manifest": {
         "surface_kind": "opl_agent_package_manifest.v1",
         "kind": "agent",
@@ -19034,7 +19048,9 @@
           "docs/invariants.md",
           "opl-package.json",
           "package.json",
-          "scripts/oma_toolkit.py"
+          "scripts/oma_toolkit.py",
+          "assets/branding/opl-meta-agent-overview.png",
+          "assets/branding/opl-meta-agent-overview-dark.png"
         ]
       }
     },
@@ -20253,7 +20269,7 @@
       "payload_path": "packages/payloads/opl-persona-0.5.5.json",
       "payload_sha256": "sha256:650e79b5f78a28cd5ea997be67776eb0003994be8b74c4f8abde36c85d51547d",
       "allowlist_path": "allowlists/opl-persona.json",
-      "allowlist_sha256": "sha256:6ccd70527d43ac03bcde6e787614acf115e62176123c20fcd58f808b622157c3",
+      "allowlist_sha256": "sha256:3ff13053267350df576d4ad360dba6970cd5a4bcb073af510bd486e304cf389b",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "opl-persona",
@@ -21058,7 +21074,9 @@
           "scripts/launch-installed-persona.py",
           "skills/opl-persona/SKILL.md",
           "skills/opl-persona/agents/openai.yaml",
-          "uv.lock"
+          "uv.lock",
+          "assets/branding/opl-persona-overview.png",
+          "assets/branding/opl-persona-overview-dark.png"
         ]
       }
     },
@@ -24023,7 +24041,7 @@
       "payload_path": "packages/payloads/travel-passport-0.2.4.json",
       "payload_sha256": "sha256:7318d8d67370d40dd812b934beb09277dcbfcbd0be8123809ec1852b7d327a34",
       "allowlist_path": "allowlists/travel-passport.json",
-      "allowlist_sha256": "sha256:19e59a2e1a11bec37bbf04883cfa73b0f2e72c06bfeb4379315ea752fba84a4b",
+      "allowlist_sha256": "sha256:a4dbffef97f334633e54f32828cea884a29e804a429ee79f14e4a601b3c1ce13",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "travel-passport",
@@ -25470,7 +25488,8 @@
           "src/year-review.css",
           "src/year-review.html",
           "src/year-review.mjs",
-          "opl-package.json"
+          "opl-package.json",
+          "assets/branding/journey-atlas-logo-dark.png"
         ]
       }
     }

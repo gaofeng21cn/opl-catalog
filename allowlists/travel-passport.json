@@ -152,6 +152,7 @@
     "src/year-review.css",
     "src/year-review.html",
     "src/year-review.mjs",
-    "opl-package.json"
+    "opl-package.json",
+    "assets/branding/journey-atlas-logo-dark.png"
   ]
 }

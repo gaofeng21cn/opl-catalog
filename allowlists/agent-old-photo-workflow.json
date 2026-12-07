@@ -30,6 +30,9 @@
     "setup_extract_env.sh",
     "skills/agent-old-photo/SKILL.md",
     "assets/branding/agent-old-photo-workflow-logo.png",
-    "opl-package.json"
+    "opl-package.json",
+    "assets/branding/agent-old-photo-workflow-logo-dark.png",
+    "assets/branding/agent-old-photo-workflow-overview.png",
+    "assets/branding/agent-old-photo-workflow-overview-dark.png"
   ]
 }
