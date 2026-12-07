@@ -21622,7 +21622,7 @@
       "version": "0.3.5",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:6659cf7b145c2487f0f7a62ed81a47184823930f995587b561bba9569c228bb4",
+      "manifest_sha256": "sha256:750801377e538c78cf870e97b3e98e388b773cbb0d14e6819edfe8bb872af12a",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:0120dcff7b2427ed034a00fc9ff2ab318b825809bfdd6b018e21e2c96f991e9a",
       "allowlist_path": "allowlists/rca.json",
@@ -21945,10 +21945,10 @@
           }
         },
         "v2_release": {
-          "version": "0.3.14",
-          "source_commit": "c4145411f24c2039c8fe3deb87e6b6c045cc0055",
-          "payload_manifest_ref": "payloads/rca-0.3.14.json",
-          "payload_sha256": "sha256:994d10b9ffdf3d5a25ad1f75b7c208c17c52f622e9ebd718b07a1f8ae56ff03a",
+          "version": "0.3.15",
+          "source_commit": "6b988251c4a4460c8ee8eb3220085449e65cd023",
+          "payload_manifest_ref": "payloads/rca-0.3.15.json",
+          "payload_sha256": "sha256:e8d5e4d41d1debc46cd62b9c489977d85c9bd1468d064ca4ee3223ef22d1f4b9",
           "icon_ref": "assets/branding/redcube-ai-logo.png"
         }
       },
