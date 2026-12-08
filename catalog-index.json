@@ -1956,7 +1956,7 @@
       "version": "0.2.13",
       "visibility": "public",
       "manifest_path": "packages/dependencies/mac-media-assets.json",
-      "manifest_sha256": "sha256:f8256a5e0d2836a3d1d5e3038e03ff779c9b8d01f666fa44f7d9b9b1f1dd53b6",
+      "manifest_sha256": "sha256:1998cc80174abd7108bdeed06552260c2f3a16d2bbf96b69b0afad4c1990f819",
       "payload_path": "packages/payloads/mac-media-assets-0.2.13.json",
       "payload_sha256": "sha256:26f43a1421d35ccb3d344d35119db45c53ec318ab562110927ca2423750bf5fd",
       "allowlist_path": "allowlists/mac-media-assets.json",
@@ -2713,10 +2713,10 @@
         "owner_package_descriptor_ref": "opl-package.json",
         "source_manifest_ref": "mac-media-assets/contracts/opl_capability_package_manifest.json",
         "v2_release": {
-          "version": "0.2.18",
-          "source_commit": "8ed89ef81487a9920f700a0598da6a0a98409775",
-          "payload_manifest_ref": "payloads/mac-media-assets-0.2.18.json",
-          "payload_sha256": "sha256:4344bda0f258c06d403f9aab258053ecee3c4e773905e1040f25928a9f7469bb",
+          "version": "0.3.0",
+          "source_commit": "e1f472d469d6692c7957c8cd318331e7b8885931",
+          "payload_manifest_ref": "payloads/mac-media-assets-0.3.0.json",
+          "payload_sha256": "sha256:6593eb838e85579a17f9c2d20e41d16b82bab15cd48ed29223e8f2f53e1ec416",
           "icon_ref": "assets/branding/mac-media-assets-logo.png"
         }
       },
