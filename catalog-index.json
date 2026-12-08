@@ -960,7 +960,7 @@
         }
       },
       "manifest_path": "packages/applications/iphone-steward.json",
-      "manifest_sha256": "sha256:f07a4a7a3b2e176e8013ef89b30ae64179618e4058c215819144dca4c4d95379",
+      "manifest_sha256": "sha256:f44260ef7bc87df0b1ff33551d63a3b3b418cb3fd0195b0519105d892b7c1f5f",
       "payload_path": "packages/payloads/iphone-steward-0.2.10.json",
       "payload_sha256": "sha256:a45fd5a80593ea15149bb6bad9941c2a2142dd2ab6f345d10ecb5c2fa30667fe",
       "allowlist_path": "allowlists/iphone-steward.json",
@@ -1143,10 +1143,10 @@
         "owner_package_manifest_ref": "plugins/iphone-app-steward/opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.2.13",
-          "source_commit": "c9be2d591fa9ecb61b5680222492455a7dfe4e2f",
-          "payload_manifest_ref": "payloads/iphone-steward-0.2.13.json",
-          "payload_sha256": "sha256:11057f31ee6581e5bb9c5938219941004eb7c97ebd32311503f661d1b36c06b2"
+          "version": "0.2.14",
+          "source_commit": "375a9e2e34dec09ba0ba14f32dd07c603e4fc946",
+          "payload_manifest_ref": "payloads/iphone-steward-0.2.14.json",
+          "payload_sha256": "sha256:a0e3331d225506bac2c133f63161e5d246689ea7b6f1d528322b4ec6a6b71180"
         }
       },
       "payload": {
