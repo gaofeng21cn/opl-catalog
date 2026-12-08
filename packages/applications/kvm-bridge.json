@@ -3,7 +3,7 @@
   "package_id": "kvm-bridge",
   "display_name": "KVM Bridge",
   "publisher": "gaofeng21cn",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "source": "first_party_owner_projection",
   "source_repo": "https://github.com/gaofeng21cn/kvm-bridge.git",
   "visibility": "public",
@@ -42,6 +42,9 @@
     "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
     "payload_manifest_ref": "payloads/kvm-bridge-0.1.0.json",
     "payload_sha256": "sha256:4c143ed1f70747c9427b6e418d648464379b004602b8e491a8882080a6cb7a2b",
-    "icon_ref": "assets/branding/kvm-bridge-logo.png"
+    "icon_ref": "assets/branding/kvm-bridge-logo.png",
+    "published_at": "2026-12-06T01:50:42Z",
+    "archive_bytes": 1029924,
+    "unpacked_bytes": 1476871
   }
 }

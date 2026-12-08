@@ -179,6 +179,9 @@
     "version": "0.2.14",
     "source_commit": "375a9e2e34dec09ba0ba14f32dd07c603e4fc946",
     "payload_manifest_ref": "payloads/iphone-steward-0.2.14.json",
-    "payload_sha256": "sha256:a0e3331d225506bac2c133f63161e5d246689ea7b6f1d528322b4ec6a6b71180"
+    "payload_sha256": "sha256:a0e3331d225506bac2c133f63161e5d246689ea7b6f1d528322b4ec6a6b71180",
+    "published_at": "2026-12-06T00:41:37Z",
+    "archive_bytes": 870089,
+    "unpacked_bytes": 1069338
   }
 }

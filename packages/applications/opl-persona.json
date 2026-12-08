@@ -535,6 +535,9 @@
     "source_commit": "f698c1cfb287603a07938f98a44dd10f38707c5e",
     "payload_manifest_ref": "payloads/opl-persona-0.5.15.json",
     "payload_sha256": "sha256:82ff3c2ba2808ccfcbc89a6ef75a05ab2deb0a06fadd7af7e9529337bf220aea",
-    "icon_ref": "assets/icon.png"
+    "icon_ref": "assets/icon.png",
+    "published_at": "2026-12-06T00:44:04Z",
+    "archive_bytes": 1351694,
+    "unpacked_bytes": 1724230
   }
 }

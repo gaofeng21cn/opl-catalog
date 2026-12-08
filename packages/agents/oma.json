@@ -162,6 +162,9 @@
     "source_commit": "ab6a862b25bd7041309531d0f666eac8454aa3d2",
     "payload_manifest_ref": "payloads/oma-0.4.24.json",
     "payload_sha256": "sha256:de30f484a733c584aa08de0c66101fb394a78b51ab3ef82370cb6ec58612f9ae",
-    "icon_ref": "assets/branding/opl-meta-agent-logo.png"
+    "icon_ref": "assets/branding/opl-meta-agent-logo.png",
+    "published_at": "2026-12-06T00:36:22Z",
+    "archive_bytes": 888338,
+    "unpacked_bytes": 999335
   }
 }

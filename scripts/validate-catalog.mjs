@@ -55,6 +55,24 @@ for (const entry of index.packages) {
       `${entry.package_id} v2_release.version must use strict MAJOR.MINOR.PATCH SemVer`,
     );
   }
+  if (v2Release?.published_at !== undefined) {
+    assert.ok(
+      typeof v2Release.published_at === 'string' && Number.isFinite(Date.parse(v2Release.published_at)),
+      `${entry.package_id} v2_release.published_at must be a valid ISO-8601 timestamp`,
+    );
+  }
+  if (v2Release?.archive_bytes !== undefined) {
+    assert.ok(
+      Number.isSafeInteger(v2Release.archive_bytes) && v2Release.archive_bytes > 0,
+      `${entry.package_id} v2_release.archive_bytes must be a positive integer`,
+    );
+  }
+  if (v2Release?.unpacked_bytes !== undefined) {
+    assert.ok(
+      Number.isSafeInteger(v2Release.unpacked_bytes) && v2Release.unpacked_bytes > 0,
+      `${entry.package_id} v2_release.unpacked_bytes must be a positive integer`,
+    );
+  }
   if (v2PayloadRef) {
     const v2PayloadPath = `packages/${v2PayloadRef}`;
     const v2PayloadAbs = path.join(repoRoot, v2PayloadPath);

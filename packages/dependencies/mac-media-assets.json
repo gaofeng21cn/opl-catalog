@@ -754,6 +754,9 @@
     "source_commit": "e1f472d469d6692c7957c8cd318331e7b8885931",
     "payload_manifest_ref": "payloads/mac-media-assets-0.3.0.json",
     "payload_sha256": "sha256:6593eb838e85579a17f9c2d20e41d16b82bab15cd48ed29223e8f2f53e1ec416",
-    "icon_ref": "assets/branding/mac-media-assets-logo.png"
+    "icon_ref": "assets/branding/mac-media-assets-logo.png",
+    "published_at": "2026-12-07T00:59:47Z",
+    "archive_bytes": 2165539,
+    "unpacked_bytes": 8531966
   }
 }

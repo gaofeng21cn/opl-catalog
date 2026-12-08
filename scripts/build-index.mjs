@@ -30,6 +30,21 @@ function localizedSummaryText(value) {
     .map((locale) => [locale, value[locale]]));
 }
 
+function releaseMetadataFor(manifest) {
+  const v2 = manifest?.v2_release;
+  const meta = {};
+  if (typeof v2?.published_at === 'string' && v2.published_at.trim()) {
+    meta.published_at = v2.published_at.trim();
+  }
+  if (Number.isSafeInteger(v2?.archive_bytes) && v2.archive_bytes > 0) {
+    meta.archive_bytes = v2.archive_bytes;
+  }
+  if (Number.isSafeInteger(v2?.unpacked_bytes) && v2.unpacked_bytes > 0) {
+    meta.unpacked_bytes = v2.unpacked_bytes;
+  }
+  return meta;
+}
+
 function publicSummaryFor(manifest, ownerSourceRepo) {
   if (manifest.visibility !== 'authorized_only' || manifest.source_repo !== ownerSourceRepo
     || typeof ownerSourceRepo !== 'string' || !ownerSourceRepo
@@ -41,6 +56,7 @@ function publicSummaryFor(manifest, ownerSourceRepo) {
     display_name: manifest.display_name,
     display_name_i18n: localizedSummaryText(manifest.presentation?.display_name_i18n),
     description_i18n: localizedSummaryText(manifest.presentation?.description_i18n),
+    ...releaseMetadataFor(manifest),
   };
 }
 
@@ -138,12 +154,19 @@ export function buildCatalogIndex(repoRoot) {
         ? publicSummaryFor(manifest, publicListings[packageId])
         : null;
 
+      const releaseMeta = releaseMetadataFor(manifest);
+      const selectedVersion = typeof manifest.v2_release?.version === 'string' && VERSION.test(manifest.v2_release.version)
+        ? manifest.v2_release.version
+        : manifest.version;
+
       countsByCategory[category] += 1;
       entries.push({
         package_id: packageId,
         category,
         software_type: softwareType,
         version: manifest.version,
+        selected_version: selectedVersion,
+        ...releaseMeta,
         visibility: manifest.visibility === 'authorized_only' ? 'authorized_only' : 'public',
         ...(publicSummary ? { public_summary: publicSummary } : {}),
         manifest_path: `packages/${category}/${fileName}`,

@@ -203,6 +203,9 @@
     "source_commit": "7dc26fdd56e0686f1e0bded780b43a71393fe743",
     "payload_manifest_ref": "payloads/photo-steward-0.4.22.json",
     "payload_sha256": "sha256:29bda3ded92cf0eb31f2c8eb4180c30261a9fb285bf7217a06b2adc3d4956745",
-    "icon_ref": "assets/branding/photo-steward-logo.png"
+    "icon_ref": "assets/branding/photo-steward-logo.png",
+    "published_at": "2026-12-07T00:49:05Z",
+    "archive_bytes": 2152423,
+    "unpacked_bytes": 2517015
   }
 }

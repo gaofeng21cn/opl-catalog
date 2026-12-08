@@ -308,6 +308,9 @@
     "source_commit": "aded7cd93f50ef281c314128bcc24d2e591268fd",
     "payload_manifest_ref": "payloads/mag-0.4.13.json",
     "payload_sha256": "sha256:4096b793c8db8368c973c38b6ff66f085e9953e307e64fa96fc93d82ecd5ccd0",
-    "icon_ref": "assets/branding/medautogrant-logo.png"
+    "icon_ref": "assets/branding/medautogrant-logo.png",
+    "published_at": "2026-12-07T00:37:49Z",
+    "archive_bytes": 6765421,
+    "unpacked_bytes": 8347189
   }
 }

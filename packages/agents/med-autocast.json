@@ -248,6 +248,9 @@
     "source_commit": "918a4bbbcd8472d4f6cdf39dc763c8bfa60ef74c",
     "payload_manifest_ref": "payloads/med-autocast-0.4.0.json",
     "payload_sha256": "sha256:fa484906662728a744b35831455c5c16175fa5a69d432de7ddd3c96510489053",
-    "icon_ref": "assets/branding/medautocast-logo.png"
+    "icon_ref": "assets/branding/medautocast-logo.png",
+    "published_at": "2026-12-07T00:41:13Z",
+    "archive_bytes": 3673650,
+    "unpacked_bytes": 6642754
   }
 }

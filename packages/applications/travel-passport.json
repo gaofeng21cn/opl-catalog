@@ -382,6 +382,9 @@
     "source_commit": "1a953811d2011c99135eadff1abca01e5dccac62",
     "payload_manifest_ref": "payloads/travel-passport-0.2.8.json",
     "payload_sha256": "sha256:017f82b89f9735725c2c30456d3433e0ccc1d3f19e4afaeb0e27c2da1b127147",
-    "icon_ref": "assets/branding/journey-atlas-logo.png"
+    "icon_ref": "assets/branding/journey-atlas-logo.png",
+    "published_at": "2026-12-06T00:59:27Z",
+    "archive_bytes": 9153977,
+    "unpacked_bytes": 24910429
   }
 }

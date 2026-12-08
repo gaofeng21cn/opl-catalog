@@ -288,6 +288,9 @@
     "source_commit": "eb63d9820e083c800571f16e87d220ee81fb9a15",
     "payload_manifest_ref": "payloads/med-autopractice-0.2.2.json",
     "payload_sha256": "sha256:5d48422c7df090e5855255281d33df4668ba29f9f92304bc15ac33946d168115",
-    "icon_ref": "assets/branding/medautopractice-logo.png"
+    "icon_ref": "assets/branding/medautopractice-logo.png",
+    "published_at": "2026-12-07T00:43:53Z",
+    "archive_bytes": 2986328,
+    "unpacked_bytes": 3756984
   }
 }

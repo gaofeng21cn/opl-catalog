@@ -140,6 +140,9 @@
     "source_commit": "d906987b826a587ec6310db2d8f2e51aafffc0b3",
     "payload_manifest_ref": "payloads/kindle-pilot-0.2.7.json",
     "payload_sha256": "sha256:896d4a634253f154b163b33641ea41585b47aab51af6b376044ee409f3aba1f6",
-    "icon_ref": "assets/branding/kindle-pilot-logo.png"
+    "icon_ref": "assets/branding/kindle-pilot-logo.png",
+    "published_at": "2026-12-06T00:43:05Z",
+    "archive_bytes": 982293,
+    "unpacked_bytes": 1162678
   }
 }

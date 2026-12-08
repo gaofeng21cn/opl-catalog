@@ -288,6 +288,9 @@
     "source_commit": "dbf538e958e39df2b9fa8a423c5cf8262e0b1662",
     "payload_manifest_ref": "payloads/rednote-steward-0.2.16.json",
     "payload_sha256": "sha256:4609b8072ccfcafb5b3f43cf385b07be46d5209cf637e4cad38a4e461ef9e64e",
-    "icon_ref": "assets/branding/rednote-steward-logo-v2.png"
+    "icon_ref": "assets/branding/rednote-steward-logo-v2.png",
+    "published_at": "2026-12-06T00:56:52Z",
+    "archive_bytes": 530486,
+    "unpacked_bytes": 900860
   }
 }

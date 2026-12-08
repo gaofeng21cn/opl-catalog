@@ -178,6 +178,9 @@
     "source_commit": "eb13beca5928040970c8efc2d8ca348e65c38c9d",
     "payload_manifest_ref": "payloads/agent-session-vault-0.2.0.json",
     "payload_sha256": "sha256:7e6523a56c7a7653242e9ac3c2029f110792c624a77416e56658d810340d486b",
-    "icon_ref": "assets/branding/agent-session-vault-logo.png"
+    "icon_ref": "assets/branding/agent-session-vault-logo.png",
+    "published_at": "2026-12-07T00:48:04Z",
+    "archive_bytes": 896929,
+    "unpacked_bytes": 1261062
   }
 }
