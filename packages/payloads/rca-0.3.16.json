@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "rca",
+  "package_version": "0.3.16",
+  "source_commit": "f3a16a3df64c47d2649861014b99f1dda2b5c251",
+  "source_repo": "https://github.com/gaofeng21cn/redcube-ai.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:a6f42962a1ceecba7c719049662e20d21623caa601b0a84b77b3c35ff405a55b",
+  "file_count": 303,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:53fca7c820869f2f77001f49dcd381288af5685cf7d181ccb7c0a86f33e9780e"
+  }
+}
