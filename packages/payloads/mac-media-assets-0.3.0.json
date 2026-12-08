@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "mac-media-assets",
+  "package_version": "0.3.0",
+  "source_commit": "e1f472d469d6692c7957c8cd318331e7b8885931",
+  "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:df04ef66c0880c73fbe4a6fce4a5fe9187e0cfdff9205f455391e92fc868a193",
+  "file_count": 1286,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:496b699b73c6b8b353734ecc4d09ed7d708dded0a6425ba0e754e8c3a9061343"
+  }
+}
