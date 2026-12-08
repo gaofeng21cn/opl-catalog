@@ -24,9 +24,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.1.3",
+      "selected_version": "0.1.6",
+      "published_at": "2026-12-06T03:16:11Z",
+      "archive_bytes": 850860,
+      "unpacked_bytes": 957542,
       "visibility": "public",
       "manifest_path": "packages/applications/agent-old-photo-workflow.json",
-      "manifest_sha256": "sha256:07389518e2e15f57606d60d2f9d52487a208dd24da60e637a50f4db75956fe23",
+      "manifest_sha256": "sha256:fcb3cfb3033efb4c5aa958da7eec974a43aa2513a7a81b526bc0435877db90c5",
       "payload_path": "packages/payloads/agent-old-photo-workflow-0.1.3.json",
       "payload_sha256": "sha256:3e88ab79f3c26224af8dd6c00f3e69f6d3b2f649f1183f4e6cbdd859dd1b8001",
       "allowlist_path": "allowlists/agent-old-photo-workflow.json",
@@ -192,7 +196,10 @@
           "source_commit": "76fa3b9af1c00677a7e79dc773fe1c10ff403c19",
           "payload_manifest_ref": "payloads/agent-old-photo-workflow-0.1.6.json",
           "payload_sha256": "sha256:b399bc1fb0f1c77a6ac0ac29f13beb6ef933c5996501ae5b91f48ba1700201fe",
-          "icon_ref": "assets/branding/agent-old-photo-workflow-logo.png"
+          "icon_ref": "assets/branding/agent-old-photo-workflow-logo.png",
+          "published_at": "2026-12-06T03:16:11Z",
+          "archive_bytes": 850860,
+          "unpacked_bytes": 957542
         }
       },
       "payload": {
@@ -416,9 +423,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.1.6",
+      "selected_version": "0.1.10",
+      "published_at": "2026-12-07T00:48:04Z",
+      "archive_bytes": 896929,
+      "unpacked_bytes": 1261062,
       "visibility": "public",
       "manifest_path": "packages/applications/agent-session-vault.json",
-      "manifest_sha256": "sha256:c1354bb35d217613003657c66278c5220ec3f74551b44933512846fd3d6f47fa",
+      "manifest_sha256": "sha256:aa0ea9c5a9c504cd4056aac893656613e4c80da022dd10d8e3768e6670790d66",
       "payload_path": "packages/payloads/agent-session-vault-0.1.6.json",
       "payload_sha256": "sha256:7bd7784c65e8a2b5df3a4db15609bc05090fab2652eeeeb5b3829fb519e2da73",
       "allowlist_path": "allowlists/agent-session-vault.json",
@@ -603,7 +614,10 @@
           "source_commit": "1d8c3b12c4606ca9ca228a7677b1ac30c7928e99",
           "payload_manifest_ref": "payloads/agent-session-vault-0.1.10.json",
           "payload_sha256": "sha256:c3f15d7f19bdc5bcd4336ec04069c7f865f2a83ae332d4cfdafccfb4b5139ab7",
-          "icon_ref": "assets/branding/agent-session-vault-logo.png"
+          "icon_ref": "assets/branding/agent-session-vault-logo.png",
+          "published_at": "2026-12-07T00:48:04Z",
+          "archive_bytes": 896929,
+          "unpacked_bytes": 1261062
         }
       },
       "payload": {
@@ -946,6 +960,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.10",
+      "selected_version": "0.2.13",
+      "published_at": "2026-12-06T00:41:37Z",
+      "archive_bytes": 870089,
+      "unpacked_bytes": 1069338,
       "visibility": "authorized_only",
       "public_summary": {
         "owner_source_repo": "https://github.com/gaofeng21cn/iphone-app-steward.git",
@@ -957,10 +975,13 @@
         "description_i18n": {
           "zh-CN": "通过 USB 审查 iPhone/iPad App 使用证据、生成精确卸载或主屏布局计划，并在授权后执行与回读。",
           "en-US": "Review iPhone or iPad app usage, create exact removal or Home Screen plans, and apply them only after authorization."
-        }
+        },
+        "published_at": "2026-12-06T00:41:37Z",
+        "archive_bytes": 870089,
+        "unpacked_bytes": 1069338
       },
       "manifest_path": "packages/applications/iphone-steward.json",
-      "manifest_sha256": "sha256:f07a4a7a3b2e176e8013ef89b30ae64179618e4058c215819144dca4c4d95379",
+      "manifest_sha256": "sha256:7fdd077af02b519ffdfcbb1174720c8fe4332a62f3c5c99a6027c69bde313175",
       "payload_path": "packages/payloads/iphone-steward-0.2.10.json",
       "payload_sha256": "sha256:a45fd5a80593ea15149bb6bad9941c2a2142dd2ab6f345d10ecb5c2fa30667fe",
       "allowlist_path": "allowlists/iphone-steward.json",
@@ -1146,7 +1167,10 @@
           "version": "0.2.13",
           "source_commit": "c9be2d591fa9ecb61b5680222492455a7dfe4e2f",
           "payload_manifest_ref": "payloads/iphone-steward-0.2.13.json",
-          "payload_sha256": "sha256:11057f31ee6581e5bb9c5938219941004eb7c97ebd32311503f661d1b36c06b2"
+          "payload_sha256": "sha256:11057f31ee6581e5bb9c5938219941004eb7c97ebd32311503f661d1b36c06b2",
+          "published_at": "2026-12-06T00:41:37Z",
+          "archive_bytes": 870089,
+          "unpacked_bytes": 1069338
         }
       },
       "payload": {
@@ -1258,9 +1282,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.3",
+      "selected_version": "0.2.6",
+      "published_at": "2026-12-06T00:43:05Z",
+      "archive_bytes": 982293,
+      "unpacked_bytes": 1162678,
       "visibility": "public",
       "manifest_path": "packages/applications/kindle-pilot.json",
-      "manifest_sha256": "sha256:e89c012dbf5e3fc75c4b95f627f1f6af862989843b266e1b4980e738091dba83",
+      "manifest_sha256": "sha256:42f9b14476d5a80e895b7eb0604cd899e7f82e15e2d8ed684e8ea8596e7c0eb2",
       "payload_path": "packages/payloads/kindle-pilot-0.2.3.json",
       "payload_sha256": "sha256:3b35e09d62bb7a39cbe6f02bf0bd8763930d567044810a514156637e821359d5",
       "allowlist_path": "allowlists/kindle-pilot.json",
@@ -1407,7 +1435,10 @@
           "source_commit": "d07150f500a0b08cb26b5615299c96bb544c88d5",
           "payload_manifest_ref": "payloads/kindle-pilot-0.2.6.json",
           "payload_sha256": "sha256:d38aea8e3880481b62cba2886ecd5d5c715f8671e52db0f2d63f5a32b650914c",
-          "icon_ref": "assets/branding/kindle-pilot-logo.png"
+          "icon_ref": "assets/branding/kindle-pilot-logo.png",
+          "published_at": "2026-12-06T00:43:05Z",
+          "archive_bytes": 982293,
+          "unpacked_bytes": 1162678
         }
       },
       "payload": {
@@ -1819,10 +1850,14 @@
       "package_id": "kvm-bridge",
       "category": "applications",
       "software_type": "application",
-      "version": "0.0.0",
+      "version": "0.1.0",
+      "selected_version": "0.1.0",
+      "published_at": "2026-12-06T01:50:42Z",
+      "archive_bytes": 1029924,
+      "unpacked_bytes": 1476871,
       "visibility": "public",
       "manifest_path": "packages/applications/kvm-bridge.json",
-      "manifest_sha256": "sha256:db15eadb477730fdb71f836f678baa3b593f150bbedcdb98f5aded90e5644fb1",
+      "manifest_sha256": "sha256:35270076f25247950e2206fc1f7a4e4c4ac156e2e8eb3626f403fe0dc39a434e",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
@@ -1832,7 +1867,7 @@
         "package_id": "kvm-bridge",
         "display_name": "KVM Bridge",
         "publisher": "gaofeng21cn",
-        "version": "0.0.0",
+        "version": "0.1.0",
         "source": "first_party_owner_projection",
         "source_repo": "https://github.com/gaofeng21cn/kvm-bridge.git",
         "visibility": "public",
@@ -1871,7 +1906,10 @@
           "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",
           "payload_manifest_ref": "payloads/kvm-bridge-0.1.0.json",
           "payload_sha256": "sha256:4c143ed1f70747c9427b6e418d648464379b004602b8e491a8882080a6cb7a2b",
-          "icon_ref": "assets/branding/kvm-bridge-logo.png"
+          "icon_ref": "assets/branding/kvm-bridge-logo.png",
+          "published_at": "2026-12-06T01:50:42Z",
+          "archive_bytes": 1029924,
+          "unpacked_bytes": 1476871
         }
       },
       "payload": null,
@@ -1954,9 +1992,13 @@
       "category": "dependencies",
       "software_type": "dependency",
       "version": "0.2.13",
+      "selected_version": "0.2.18",
+      "published_at": "2026-12-07T00:59:47Z",
+      "archive_bytes": 2165539,
+      "unpacked_bytes": 8531966,
       "visibility": "public",
       "manifest_path": "packages/dependencies/mac-media-assets.json",
-      "manifest_sha256": "sha256:f8256a5e0d2836a3d1d5e3038e03ff779c9b8d01f666fa44f7d9b9b1f1dd53b6",
+      "manifest_sha256": "sha256:a013312d40cb1e605e3f4ecb7ace946c070f4c3e6e42d827c865712378149010",
       "payload_path": "packages/payloads/mac-media-assets-0.2.13.json",
       "payload_sha256": "sha256:26f43a1421d35ccb3d344d35119db45c53ec318ab562110927ca2423750bf5fd",
       "allowlist_path": "allowlists/mac-media-assets.json",
@@ -2717,7 +2759,10 @@
           "source_commit": "8ed89ef81487a9920f700a0598da6a0a98409775",
           "payload_manifest_ref": "payloads/mac-media-assets-0.2.18.json",
           "payload_sha256": "sha256:4344bda0f258c06d403f9aab258053ecee3c4e773905e1040f25928a9f7469bb",
-          "icon_ref": "assets/branding/mac-media-assets-logo.png"
+          "icon_ref": "assets/branding/mac-media-assets-logo.png",
+          "published_at": "2026-12-07T00:59:47Z",
+          "archive_bytes": 2165539,
+          "unpacked_bytes": 8531966
         }
       },
       "payload": {
@@ -6911,9 +6956,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.4",
+      "selected_version": "0.4.12",
+      "published_at": "2026-12-07T00:37:49Z",
+      "archive_bytes": 6765421,
+      "unpacked_bytes": 8347189,
       "visibility": "public",
       "manifest_path": "packages/agents/mag.json",
-      "manifest_sha256": "sha256:81098fc780003ddd5dec2c3915ba18bcbc48b27051599469a9ffb42913d3fcca",
+      "manifest_sha256": "sha256:5223a04cee0a5432790bc339d01b24b6d1ff626d8e4f2af9b5a9c89c1ecef473",
       "payload_path": "packages/payloads/mag-0.4.4.json",
       "payload_sha256": "sha256:c45eed485539fa53db1280e60d90b4d4886671761fc3449b2845bf87388f586e",
       "allowlist_path": "allowlists/mag.json",
@@ -7228,7 +7277,10 @@
           "source_commit": "b11f9a56b199e278cad40e309cc08f3686585bae",
           "payload_manifest_ref": "payloads/mag-0.4.12.json",
           "payload_sha256": "sha256:4bb41ec09be5e8c767e1ed06f01608d1326bba3d4d0dd2d4c7a5f59bd70422a7",
-          "icon_ref": "assets/branding/medautogrant-logo.png"
+          "icon_ref": "assets/branding/medautogrant-logo.png",
+          "published_at": "2026-12-07T00:37:49Z",
+          "archive_bytes": 6765421,
+          "unpacked_bytes": 8347189
         }
       },
       "payload": {
@@ -8852,9 +8904,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.3.3",
+      "selected_version": "0.3.12",
+      "published_at": "2026-12-07T00:39:04Z",
+      "archive_bytes": 2956119,
+      "unpacked_bytes": 3736747,
       "visibility": "public",
       "manifest_path": "packages/agents/mas.json",
-      "manifest_sha256": "sha256:9ac3f6daaff3bfaa519ee879dd3f6401b6e5a54b3b151792dbb8fdbf3d2d458c",
+      "manifest_sha256": "sha256:6043e99970c38fa855746f54b90a2815d137fd84ad9e2024fe961468e1e69af0",
       "payload_path": "packages/payloads/mas-0.3.3.json",
       "payload_sha256": "sha256:b0444b5cd5078dc4d57c927a0201c94b3cfa2d61fdcdfb848fc9e5d8d82b0adc",
       "allowlist_path": "allowlists/mas.json",
@@ -9101,7 +9157,10 @@
           "source_commit": "28de27098f47c3d51aac181be808dc7a2903eb97",
           "payload_manifest_ref": "payloads/mas-0.3.12.json",
           "payload_sha256": "sha256:c7110a71df572d6206417589af42bdda882720d428593f04f7470ffb7fa93efb",
-          "icon_ref": "assets/branding/medautoscience-logo.png"
+          "icon_ref": "assets/branding/medautoscience-logo.png",
+          "published_at": "2026-12-07T00:39:04Z",
+          "archive_bytes": 2956119,
+          "unpacked_bytes": 3736747
         }
       },
       "payload": {
@@ -10575,9 +10634,13 @@
       "category": "dependencies",
       "software_type": "dependency",
       "version": "0.2.33",
+      "selected_version": "0.2.39",
+      "published_at": "2026-12-06T01:02:33Z",
+      "archive_bytes": 587997,
+      "unpacked_bytes": 2280406,
       "visibility": "public",
       "manifest_path": "packages/dependencies/mas-scholar-skills.json",
-      "manifest_sha256": "sha256:42ab2a4f439df2c626810ea71e6cbf8981d80b335ef8b1dfc630a5567088649d",
+      "manifest_sha256": "sha256:e8db3a0d278b187c5b58ac7ce1d639d745912b58361deb6494aa56ebdc63a1c2",
       "payload_path": "packages/payloads/mas-scholar-skills-0.2.33.json",
       "payload_sha256": "sha256:35eea4a348e2587db6e269793d0ee06177b58b3c9804cb73f3dee2ab63dfe729",
       "allowlist_path": "allowlists/mas-scholar-skills.json",
@@ -11161,7 +11224,10 @@
           "source_commit": "2441575048cb81eed1fb2fb1a97fc22a9e471ddd",
           "payload_manifest_ref": "payloads/mas-scholar-skills-0.2.39.json",
           "payload_sha256": "sha256:18c85018a41aa8d7c4db3d11d46d927721a5ce24636de6532fa53285d77e8310",
-          "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
+          "icon_ref": "assets/branding/mas-scholar-skills-logo.png",
+          "published_at": "2026-12-06T01:02:33Z",
+          "archive_bytes": 587997,
+          "unpacked_bytes": 2280406
         }
       },
       "payload": {
@@ -12368,9 +12434,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.3.23",
+      "selected_version": "0.3.33",
+      "published_at": "2026-12-07T00:41:13Z",
+      "archive_bytes": 3673650,
+      "unpacked_bytes": 6642754,
       "visibility": "public",
       "manifest_path": "packages/agents/med-autocast.json",
-      "manifest_sha256": "sha256:5f7bd1f8926d9b1b6d074a160ee42eb6bbb4d30f1789caa4bf194a5419cca568",
+      "manifest_sha256": "sha256:8a2a84ca555d3eda2798ce3b3042b7f8f09df9800c4eb6d9f409d191a15529bd",
       "payload_path": "packages/payloads/med-autocast-0.3.23.json",
       "payload_sha256": "sha256:6f9a9d57f55fb5317e3f9684c31ce8b22827483282b7a2270085c265b4d0b056",
       "allowlist_path": "allowlists/med-autocast.json",
@@ -12625,7 +12695,10 @@
           "source_commit": "3ad30f1a1aac257c13284032a6a0f765f4a9046a",
           "payload_manifest_ref": "payloads/med-autocast-0.3.33.json",
           "payload_sha256": "sha256:3a7206a95317e3c6a07e3fd983b30fb98f7e41f14ee52a6f462a38fcb96f24de",
-          "icon_ref": "assets/branding/medautocast-logo.png"
+          "icon_ref": "assets/branding/medautocast-logo.png",
+          "published_at": "2026-12-07T00:41:13Z",
+          "archive_bytes": 3673650,
+          "unpacked_bytes": 6642754
         }
       },
       "payload": {
@@ -15244,9 +15317,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.1.7",
+      "selected_version": "0.2.1",
+      "published_at": "2026-12-07T00:43:53Z",
+      "archive_bytes": 2986328,
+      "unpacked_bytes": 3756984,
       "visibility": "public",
       "manifest_path": "packages/agents/med-autopractice.json",
-      "manifest_sha256": "sha256:21110f621cc298933570c34362747d3f3d8224cd604eb9ac23eecace07779d0b",
+      "manifest_sha256": "sha256:680983e17c75d95ed877fd489e812979c20e7ac2d9c6ab487ce1b0ab567a5242",
       "payload_path": "packages/payloads/med-autopractice-0.1.7.json",
       "payload_sha256": "sha256:bb76b9f929add5cd0678baeb5aa9b99f60c00fe82c7b2f62d032702ab20a3ae0",
       "allowlist_path": "allowlists/med-autopractice.json",
@@ -15541,7 +15618,10 @@
           "source_commit": "2cb3f2a64f1603fb205b0c973075b3459bf7a91d",
           "payload_manifest_ref": "payloads/med-autopractice-0.2.1.json",
           "payload_sha256": "sha256:496d151194d63dd3a339164e482c045f9c8e6d459c29b1c17b3bb17281d7a38b",
-          "icon_ref": "assets/branding/medautopractice-logo.png"
+          "icon_ref": "assets/branding/medautopractice-logo.png",
+          "published_at": "2026-12-07T00:43:53Z",
+          "archive_bytes": 2986328,
+          "unpacked_bytes": 3756984
         }
       },
       "payload": {
@@ -16535,9 +16615,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.3",
+      "selected_version": "0.4.12",
+      "published_at": "2026-12-06T00:33:58Z",
+      "archive_bytes": 4543916,
+      "unpacked_bytes": 5157846,
       "visibility": "public",
       "manifest_path": "packages/agents/obf.json",
-      "manifest_sha256": "sha256:c031a84f13cfa0db1174dc788fe7e8b3c5c22115f2f2e940a9a8113cca125d2d",
+      "manifest_sha256": "sha256:87513c36f76508a5dc98e93386de8133effeba59d32f551593dc703e60ee3cb4",
       "payload_path": "packages/payloads/obf-0.4.3.json",
       "payload_sha256": "sha256:7c61f2cd6b89f8b5ba52183943656462da9074cb17de919a0e408f0d27a03bce",
       "allowlist_path": "allowlists/obf.json",
@@ -16812,7 +16896,10 @@
           "source_commit": "5e44b512138ac29922cfcbd409539807926e464b",
           "payload_manifest_ref": "payloads/obf-0.4.12.json",
           "payload_sha256": "sha256:f3ac99657a8ca45ff81ccbf9e18207b80e972308234b1999569eca87553b1d05",
-          "icon_ref": "assets/branding/opl-bookforge-logo.png"
+          "icon_ref": "assets/branding/opl-bookforge-logo.png",
+          "published_at": "2026-12-06T00:33:58Z",
+          "archive_bytes": 4543916,
+          "unpacked_bytes": 5157846
         }
       },
       "payload": {
@@ -17792,6 +17879,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.2.4",
+      "selected_version": "0.2.12",
+      "published_at": "2026-12-07T00:45:00Z",
+      "archive_bytes": 3130732,
+      "unpacked_bytes": 3545831,
       "visibility": "authorized_only",
       "public_summary": {
         "owner_source_repo": "https://github.com/gaofeng21cn/opl-capital-compass.git",
@@ -17803,10 +17894,13 @@
         "description_i18n": {
           "zh-CN": "个人投资组合诊断、宏观研判、配置决策，以及经精确授权并由券商回读确认的交易执行。",
           "en-US": "Personal investment portfolio diagnosis, macro judgment, allocation decisions, and exact-owner-authorized trade execution with broker readback."
-        }
+        },
+        "published_at": "2026-12-07T00:45:00Z",
+        "archive_bytes": 3130732,
+        "unpacked_bytes": 3545831
       },
       "manifest_path": "packages/agents/occ.json",
-      "manifest_sha256": "sha256:0e5112ca371ca45c7310d47d4c8c9e877cb7239cb796ce7cbf658b4ce317fc89",
+      "manifest_sha256": "sha256:dc73ff7c520034ebd1e499ce437792df055f18a2f11e0e775bb486b71f8c4f56",
       "payload_path": "packages/payloads/occ-0.2.4.json",
       "payload_sha256": "sha256:b6b30098626d845801d1605255e8fa0ea866772a97fa098f7912a3a3453bcc89",
       "allowlist_path": "allowlists/occ.json",
@@ -18000,7 +18094,10 @@
           "version": "0.2.12",
           "source_commit": "2466b71fe1a205697f38a25d5e1372cb3fbd6241",
           "payload_manifest_ref": "payloads/occ-0.2.12.json",
-          "payload_sha256": "sha256:21db39ceee57675be01bcc95b72fea87b6672d133b84e1a3e570ca6b382ca7ff"
+          "payload_sha256": "sha256:21db39ceee57675be01bcc95b72fea87b6672d133b84e1a3e570ca6b382ca7ff",
+          "published_at": "2026-12-07T00:45:00Z",
+          "archive_bytes": 3130732,
+          "unpacked_bytes": 3545831
         }
       },
       "payload": {
@@ -18810,9 +18907,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.15",
+      "selected_version": "0.4.23",
+      "published_at": "2026-12-06T00:36:22Z",
+      "archive_bytes": 888338,
+      "unpacked_bytes": 999335,
       "visibility": "public",
       "manifest_path": "packages/agents/oma.json",
-      "manifest_sha256": "sha256:85b985f345c760796bc09f17f45af9f81081c2a453bd46bd10bdc7e5825abd00",
+      "manifest_sha256": "sha256:0e6614bba9fc6ed66976846cd2b4e770ad033f563595927c9d72c70f7f1f90f1",
       "payload_path": "packages/payloads/oma-0.4.15.json",
       "payload_sha256": "sha256:bfeab4ee9c9d88cb17edc0c294541e46812cac57b184a96ef71c0acdfcd8681d",
       "allowlist_path": "allowlists/oma.json",
@@ -18981,7 +19082,10 @@
           "source_commit": "34109ffd4b0120dfdcb33cba86b57beb5195c09a",
           "payload_manifest_ref": "payloads/oma-0.4.23.json",
           "payload_sha256": "sha256:c38d4c62143463888bba18bae578cbc259a5780faae8b050f27eb8c4d5c269c0",
-          "icon_ref": "assets/branding/opl-meta-agent-logo.png"
+          "icon_ref": "assets/branding/opl-meta-agent-logo.png",
+          "published_at": "2026-12-06T00:36:22Z",
+          "archive_bytes": 888338,
+          "unpacked_bytes": 999335
         }
       },
       "payload": {
@@ -19109,9 +19213,13 @@
       "category": "extensions",
       "software_type": "extension",
       "version": "0.1.93",
+      "selected_version": "0.1.108",
+      "published_at": "2026-12-07T01:01:15Z",
+      "archive_bytes": 1199695,
+      "unpacked_bytes": 3652196,
       "visibility": "public",
       "manifest_path": "packages/extensions/opl-flow.json",
-      "manifest_sha256": "sha256:5795439d5e21b941eb1c1d4c399cbbb3fb45bf3b7cc87ff3ef49eaa58fdbc62f",
+      "manifest_sha256": "sha256:bee601025fbc08d26ea7181e917007b7ed997130cde77a7814248cf1f305aae2",
       "payload_path": "packages/payloads/opl-flow-0.1.93.json",
       "payload_sha256": "sha256:3b1640f12763687310a7d5b36bcb966283c819b9e0ccf965c52e3f261cbefe64",
       "allowlist_path": "allowlists/opl-flow.json",
@@ -19326,7 +19434,10 @@
           "source_commit": "c2db04a75af7fe20b9f46ac069b3965c64cedf18",
           "payload_manifest_ref": "payloads/opl-flow-0.1.108.json",
           "payload_sha256": "sha256:7423eb7538a4c76fc66ee8d437a3a02ee3590aabe6bd5264acf5894cb6434a1d",
-          "icon_ref": "assets/branding/opl-flow-logo.png"
+          "icon_ref": "assets/branding/opl-flow-logo.png",
+          "published_at": "2026-12-07T01:01:15Z",
+          "archive_bytes": 1199695,
+          "unpacked_bytes": 3652196
         }
       },
       "payload": {
@@ -20314,9 +20425,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.5.5",
+      "selected_version": "0.5.14",
+      "published_at": "2026-12-06T00:44:04Z",
+      "archive_bytes": 1351694,
+      "unpacked_bytes": 1724230,
       "visibility": "public",
       "manifest_path": "packages/applications/opl-persona.json",
-      "manifest_sha256": "sha256:480a3567a7bf62424ead7abf369fff15786622dcfc12dcdba44206b9b72896cc",
+      "manifest_sha256": "sha256:c61adfc65d32271d181866d7f24a74f3d78f67127b197c09a03cbdf181caa9bd",
       "payload_path": "packages/payloads/opl-persona-0.5.5.json",
       "payload_sha256": "sha256:650e79b5f78a28cd5ea997be67776eb0003994be8b74c4f8abde36c85d51547d",
       "allowlist_path": "allowlists/opl-persona.json",
@@ -20858,7 +20973,10 @@
           "source_commit": "0ceb930657db3471e6a70675181b580ca59cc512",
           "payload_manifest_ref": "payloads/opl-persona-0.5.14.json",
           "payload_sha256": "sha256:82e7ecb92ccded10a9a364228712ff101e9a28f125948718707b05d2601ceb28",
-          "icon_ref": "assets/icon.png"
+          "icon_ref": "assets/icon.png",
+          "published_at": "2026-12-06T00:44:04Z",
+          "archive_bytes": 1351694,
+          "unpacked_bytes": 1724230
         }
       },
       "payload": {
@@ -21140,9 +21258,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.4.16",
+      "selected_version": "0.4.22",
+      "published_at": "2026-12-07T00:49:05Z",
+      "archive_bytes": 2152423,
+      "unpacked_bytes": 2517015,
       "visibility": "public",
       "manifest_path": "packages/applications/photo-steward.json",
-      "manifest_sha256": "sha256:170df19d67380c9e92d3a34e393c0d375a8e57c4546bae8a6813c1ac3717c1df",
+      "manifest_sha256": "sha256:516fdb2e86119839532f3a2ea0dea89637ad4c53906833e4334d8e0e45fa94f7",
       "payload_path": "packages/payloads/photo-steward-0.4.16.json",
       "payload_sha256": "sha256:c502eac757130fada0b80dc85e68ab8fbef9c2ab093f7a9478426c722e42eac9",
       "allowlist_path": "allowlists/photo-steward.json",
@@ -21352,7 +21474,10 @@
           "source_commit": "7dc26fdd56e0686f1e0bded780b43a71393fe743",
           "payload_manifest_ref": "payloads/photo-steward-0.4.22.json",
           "payload_sha256": "sha256:29bda3ded92cf0eb31f2c8eb4180c30261a9fb285bf7217a06b2adc3d4956745",
-          "icon_ref": "assets/branding/photo-steward-logo.png"
+          "icon_ref": "assets/branding/photo-steward-logo.png",
+          "published_at": "2026-12-07T00:49:05Z",
+          "archive_bytes": 2152423,
+          "unpacked_bytes": 2517015
         }
       },
       "payload": {
@@ -21450,9 +21575,13 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.3.5",
+      "selected_version": "0.3.15",
+      "published_at": "2026-12-07T00:46:27Z",
+      "archive_bytes": 7643640,
+      "unpacked_bytes": 8912334,
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:750801377e538c78cf870e97b3e98e388b773cbb0d14e6819edfe8bb872af12a",
+      "manifest_sha256": "sha256:e37068b4cdbbb1bc3879620cd637c2eeb0c51219329da84e9893b99cb1d64a6d",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:0120dcff7b2427ed034a00fc9ff2ab318b825809bfdd6b018e21e2c96f991e9a",
       "allowlist_path": "allowlists/rca.json",
@@ -21779,7 +21908,10 @@
           "source_commit": "6b988251c4a4460c8ee8eb3220085449e65cd023",
           "payload_manifest_ref": "payloads/rca-0.3.15.json",
           "payload_sha256": "sha256:e8d5e4d41d1debc46cd62b9c489977d85c9bd1468d064ca4ee3223ef22d1f4b9",
-          "icon_ref": "assets/branding/redcube-ai-logo.png"
+          "icon_ref": "assets/branding/redcube-ai-logo.png",
+          "published_at": "2026-12-07T00:46:27Z",
+          "archive_bytes": 7643640,
+          "unpacked_bytes": 8912334
         }
       },
       "payload": {
@@ -23357,9 +23489,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.11",
+      "selected_version": "0.2.15",
+      "published_at": "2026-12-06T00:56:52Z",
+      "archive_bytes": 530486,
+      "unpacked_bytes": 900860,
       "visibility": "public",
       "manifest_path": "packages/applications/rednote-steward.json",
-      "manifest_sha256": "sha256:0908a2e6cffe81ab8079f848d986f7ff035c91d7743ab05c4a6056bf49f5d5f7",
+      "manifest_sha256": "sha256:034018163e2bfc90a8942828714c628b4ac51216b1469f3b4924c601997d6c30",
       "payload_path": "packages/payloads/rednote-steward-0.2.11.json",
       "payload_sha256": "sha256:9bb2f46f2ac35c90650efcd08a068d7603da35dce9f7a9b11ab7e4307e563e2f",
       "allowlist_path": "allowlists/rednote-steward.json",
@@ -23654,7 +23790,10 @@
           "source_commit": "592f6de993e2920585bf670e660a8a14cd285103",
           "payload_manifest_ref": "payloads/rednote-steward-0.2.15.json",
           "payload_sha256": "sha256:cfa752abd0f4d457efc1122123f6c0d82db20388a050386dba5657f1a843eef1",
-          "icon_ref": "assets/branding/rednote-steward-logo-v2.png"
+          "icon_ref": "assets/branding/rednote-steward-logo-v2.png",
+          "published_at": "2026-12-06T00:56:52Z",
+          "archive_bytes": 530486,
+          "unpacked_bytes": 900860
         }
       },
       "payload": {
@@ -24096,9 +24235,13 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.4",
+      "selected_version": "0.2.7",
+      "published_at": "2026-12-06T00:59:27Z",
+      "archive_bytes": 9153977,
+      "unpacked_bytes": 24910429,
       "visibility": "public",
       "manifest_path": "packages/applications/travel-passport.json",
-      "manifest_sha256": "sha256:8cbd960e945bbe6afcfa62ced5895f96b21b65d5ea1484dcc1748f36026c3e88",
+      "manifest_sha256": "sha256:0d33327f9c84272663a50be7db8e9671d4cd2ebd8f197334dec91b6896cc8f8e",
       "payload_path": "packages/payloads/travel-passport-0.2.4.json",
       "payload_sha256": "sha256:7318d8d67370d40dd812b934beb09277dcbfcbd0be8123809ec1852b7d327a34",
       "allowlist_path": "allowlists/travel-passport.json",
@@ -24487,7 +24630,10 @@
           "source_commit": "716cd65993ee54bfaaa1f213d2d186179bcf9ed2",
           "payload_manifest_ref": "payloads/travel-passport-0.2.7.json",
           "payload_sha256": "sha256:271b848dd3151d75e5c9dfddddbd44e00187e8c1242c8243b40dfe0e047c6b74",
-          "icon_ref": "assets/branding/journey-atlas-logo.png"
+          "icon_ref": "assets/branding/journey-atlas-logo.png",
+          "published_at": "2026-12-06T00:59:27Z",
+          "archive_bytes": 9153977,
+          "unpacked_bytes": 24910429
         }
       },
       "payload": {
