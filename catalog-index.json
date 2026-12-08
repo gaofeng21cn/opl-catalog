@@ -16537,7 +16537,7 @@
       "version": "0.4.3",
       "visibility": "public",
       "manifest_path": "packages/agents/obf.json",
-      "manifest_sha256": "sha256:c031a84f13cfa0db1174dc788fe7e8b3c5c22115f2f2e940a9a8113cca125d2d",
+      "manifest_sha256": "sha256:5b4572563c9a2e1f2006cf9153bcb2520734368fb76200a8cdd61baa9274bce8",
       "payload_path": "packages/payloads/obf-0.4.3.json",
       "payload_sha256": "sha256:7c61f2cd6b89f8b5ba52183943656462da9074cb17de919a0e408f0d27a03bce",
       "allowlist_path": "allowlists/obf.json",
@@ -16808,10 +16808,10 @@
           }
         },
         "v2_release": {
-          "version": "0.4.12",
-          "source_commit": "5e44b512138ac29922cfcbd409539807926e464b",
-          "payload_manifest_ref": "payloads/obf-0.4.12.json",
-          "payload_sha256": "sha256:f3ac99657a8ca45ff81ccbf9e18207b80e972308234b1999569eca87553b1d05",
+          "version": "0.4.13",
+          "source_commit": "42993a12fb6308462469fc27dfdac4e841f24af8",
+          "payload_manifest_ref": "payloads/obf-0.4.13.json",
+          "payload_sha256": "sha256:21e998856584d3d038e1a7f8ae86c79367a262a34143b4fa720b07ac81c6f1c2",
           "icon_ref": "assets/branding/opl-bookforge-logo.png"
         }
       },
