@@ -4,7 +4,7 @@
   "package_id": "mac-media-assets",
   "plugin_id": "mac-media-assets",
   "package_version": "0.2.13",
-  "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+  "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
   "source_commit": "33dd43c7fceeebe4f2fa5ff6354dc2d11cf001da",
   "source_root": ".",
   "content_lock": {

@@ -3,7 +3,7 @@
   "package_id": "mas-scholar-skills",
   "package_version": "0.2.40",
   "source_commit": "c46ada2156ad979baca9763da1671ea1f6c0aab5",
-  "source_repo": "https://github.com/gaofeng21cn/mas-scholar-skills.git",
+  "source_repo": "https://github.com/gaofeng21cn/med-scholar-skills.git",
   "source_root": ".",
   "archive_sha256": "sha256:a323fd487119e3ef9cb40f72204065fe17b4eac49f1d52282298d43757bcad0a",
   "file_count": 355,

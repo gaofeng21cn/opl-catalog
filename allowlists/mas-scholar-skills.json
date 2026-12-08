@@ -2,7 +2,7 @@
   "surface_kind": "opl_package_payload_allowlist.v1",
   "package_id": "mas-scholar-skills",
   "plugin_id": "mas-scholar-skills",
-  "source_repo": "https://github.com/gaofeng21cn/mas-scholar-skills.git",
+  "source_repo": "https://github.com/gaofeng21cn/med-scholar-skills.git",
   "source_root": ".",
   "paths": [
     ".codex-plugin/plugin.json",

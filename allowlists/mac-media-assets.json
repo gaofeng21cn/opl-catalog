@@ -2,7 +2,7 @@
   "surface_kind": "opl_package_payload_allowlist.v1",
   "package_id": "mac-media-assets",
   "plugin_id": "mac-media-assets",
-  "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+  "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
   "source_root": ".",
   "paths": [
     ".agents/plugins/marketplace.json",

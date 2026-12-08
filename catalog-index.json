@@ -1998,11 +1998,11 @@
       "unpacked_bytes": 8531966,
       "visibility": "public",
       "manifest_path": "packages/dependencies/mac-media-assets.json",
-      "manifest_sha256": "sha256:4cd06c4bad17da2ef6358aa63c9c4bc62453003b1e0bd23a9234680c6cd4cdb7",
+      "manifest_sha256": "sha256:33b084964b15055471b05dff5fe75819672882a322b9ff7d0bb3fbb050c0ed44",
       "payload_path": "packages/payloads/mac-media-assets-0.2.13.json",
-      "payload_sha256": "sha256:26f43a1421d35ccb3d344d35119db45c53ec318ab562110927ca2423750bf5fd",
+      "payload_sha256": "sha256:0265920d838730996d9088d1454a79ba0e60b7cd2e773d8565e254662fa88060",
       "allowlist_path": "allowlists/mac-media-assets.json",
-      "allowlist_sha256": "sha256:3a1759087eb1a9efb948f111014cb1d7e1cd5cfaca9bcb386d5af419814fe2ea",
+      "allowlist_sha256": "sha256:e3f5336bf121e8d0787fba39ca09edd45ac763094aded30a65a1dccd3b40a424",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "mac-media-assets",
@@ -2010,7 +2010,7 @@
         "publisher": "one-person-lab",
         "version": "0.2.13",
         "source": "first_party_owner_projection",
-        "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+        "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
         "package_role": "capability_package",
         "publication_channel_admission": "admitted",
         "schema_ref": "one-person-lab/contracts/opl-framework/capability-package-manifest.schema.json",
@@ -2038,7 +2038,7 @@
           "configured_codex_plugin_carrier": {
             "kind": "codex_plugin_manager",
             "plugin_selector": "mac-media-assets@mac-media-assets",
-            "marketplace_source": "gaofeng21cn/mac-media-assets",
+            "marketplace_source": "gaofeng21cn/med-autocast-assets",
             "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/mac-media-assets:latest-stable",
             "executor_route": "codex_cli"
           },
@@ -2753,12 +2753,12 @@
         },
         "owner_package_manifest_ref": "contracts/opl_capability_package_manifest.json",
         "owner_package_descriptor_ref": "opl-package.json",
-        "source_manifest_ref": "mac-media-assets/contracts/opl_capability_package_manifest.json",
+        "source_manifest_ref": "med-autocast-assets/contracts/opl_capability_package_manifest.json",
         "v2_release": {
           "version": "0.3.0",
           "source_commit": "e1f472d469d6692c7957c8cd318331e7b8885931",
           "payload_manifest_ref": "payloads/mac-media-assets-0.3.0.json",
-          "payload_sha256": "sha256:6593eb838e85579a17f9c2d20e41d16b82bab15cd48ed29223e8f2f53e1ec416",
+          "payload_sha256": "sha256:b35a564d92cdffe308ebe0e4644d1aace9c3abb86072db280b0ad2f5364b8237",
           "icon_ref": "assets/branding/mac-media-assets-logo.png",
           "published_at": "2026-12-07T00:59:47Z",
           "archive_bytes": 2165539,
@@ -2771,7 +2771,7 @@
         "package_id": "mac-media-assets",
         "plugin_id": "mac-media-assets",
         "package_version": "0.2.13",
-        "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+        "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
         "source_commit": "33dd43c7fceeebe4f2fa5ff6354dc2d11cf001da",
         "source_root": ".",
         "content_lock": {
@@ -6344,7 +6344,7 @@
         "surface_kind": "opl_package_payload_allowlist.v1",
         "package_id": "mac-media-assets",
         "plugin_id": "mac-media-assets",
-        "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+        "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
         "source_root": ".",
         "paths": [
           ".agents/plugins/marketplace.json",
@@ -10640,15 +10640,15 @@
       "unpacked_bytes": 2280406,
       "visibility": "public",
       "manifest_path": "packages/dependencies/mas-scholar-skills.json",
-      "manifest_sha256": "sha256:9772899271a14749851e1bac7bfdcdb560ba5c666d231bb174a612d3c59db45b",
+      "manifest_sha256": "sha256:e6cbd76e36c644476e163012a2d270e7d6cd93c08d62b70fc430a09583294181",
       "payload_path": "packages/payloads/mas-scholar-skills-0.2.33.json",
-      "payload_sha256": "sha256:35eea4a348e2587db6e269793d0ee06177b58b3c9804cb73f3dee2ab63dfe729",
+      "payload_sha256": "sha256:7e87c295b3d0be123c32a9686106d263c6c26abba927c75f5fb16a858027699c",
       "allowlist_path": "allowlists/mas-scholar-skills.json",
-      "allowlist_sha256": "sha256:3ba8e545a600488a847034303bf5b58cb3713545a9f7074097c476ac2e73d6bf",
+      "allowlist_sha256": "sha256:e410a94bdd8d6ada9411eb68f9eed23f26a678472016a944a99396867dfd7466",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "mas-scholar-skills",
-        "display_name": "MAS Scholar Skills",
+        "display_name": "Med Scholar Skills",
         "publisher": "one-person-lab",
         "version": "0.2.33",
         "source": "first_party_owner_projection",
@@ -11160,7 +11160,7 @@
           "configured_codex_plugin_carrier": {
             "kind": "codex_plugin_manager",
             "plugin_selector": "mas-scholar-skills@mas-scholar-skills",
-            "marketplace_source": "gaofeng21cn/mas-scholar-skills",
+            "marketplace_source": "gaofeng21cn/med-scholar-skills",
             "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/mas-scholar-skills:latest-stable",
             "executor_route": "codex_cli"
           },
@@ -11180,7 +11180,7 @@
           "can_claim_mag_quality_verdict": false,
           "can_claim_mag_export_readiness": false
         },
-        "source_repo": "https://github.com/gaofeng21cn/mas-scholar-skills.git",
+        "source_repo": "https://github.com/gaofeng21cn/med-scholar-skills.git",
         "publication_projection_order": 60,
         "publication_source": {
           "module_id": "scholarskills",
@@ -11196,16 +11196,18 @@
             "mas-scholar-skills",
             "mas_scholar_skills",
             "capability",
-            "capabilities"
+            "capabilities",
+            "med-scholar-skills",
+            "med_scholar_skills"
           ]
         },
         "owner_package_manifest_ref": "contracts/opl_capability_package_manifest.json",
         "owner_package_descriptor_ref": "opl-package.json",
-        "source_manifest_ref": "mas-scholar-skills/contracts/opl_capability_package_manifest.json",
+        "source_manifest_ref": "med-scholar-skills/contracts/opl_capability_package_manifest.json",
         "presentation": {
           "display_name_i18n": {
-            "zh-CN": "MAS Scholar Skills",
-            "en-US": "MAS Scholar Skills"
+            "zh-CN": "Med Scholar Skills",
+            "en-US": "Med Scholar Skills"
           },
           "description_i18n": {
             "zh-CN": "为 MAS 医学论文与 MAG 医学基金项目提供所需的研究技能。",
@@ -11223,7 +11225,7 @@
           "version": "0.2.40",
           "source_commit": "c46ada2156ad979baca9763da1671ea1f6c0aab5",
           "payload_manifest_ref": "payloads/mas-scholar-skills-0.2.40.json",
-          "payload_sha256": "sha256:801d3b203aa60d513d0059a0f994a3ed408b353ac629102ee8bcd4211407e22a",
+          "payload_sha256": "sha256:fb8f8973fb5cb647014741456966a4057e8d30d141f54e327fb168e466ddc8f9",
           "icon_ref": "assets/branding/mas-scholar-skills-logo.png",
           "published_at": "2026-12-06T01:02:33Z",
           "archive_bytes": 587997,
@@ -11236,7 +11238,7 @@
         "package_id": "mas-scholar-skills",
         "plugin_id": "mas-scholar-skills",
         "package_version": "0.2.33",
-        "source_repo": "https://github.com/gaofeng21cn/mas-scholar-skills.git",
+        "source_repo": "https://github.com/gaofeng21cn/med-scholar-skills.git",
         "source_commit": "f7f0bdf56e6f04ae73722b67a6dadd89aac8f800",
         "source_root": ".",
         "content_lock": {
@@ -12253,7 +12255,7 @@
         "surface_kind": "opl_package_payload_allowlist.v1",
         "package_id": "mas-scholar-skills",
         "plugin_id": "mas-scholar-skills",
-        "source_repo": "https://github.com/gaofeng21cn/mas-scholar-skills.git",
+        "source_repo": "https://github.com/gaofeng21cn/med-scholar-skills.git",
         "source_root": ".",
         "paths": [
           ".codex-plugin/plugin.json",
@@ -21581,20 +21583,20 @@
       "unpacked_bytes": 8912334,
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:4edda14d63e19ddbb5f8d64f2c299f35283a57cc29875548cd44c1b8a1f0ea65",
+      "manifest_sha256": "sha256:2a39ac214b416f03641443c716a99eb4af059b0fc82265394b510fd1f1210b1f",
       "payload_path": "packages/payloads/rca-0.3.5.json",
-      "payload_sha256": "sha256:0120dcff7b2427ed034a00fc9ff2ab318b825809bfdd6b018e21e2c96f991e9a",
+      "payload_sha256": "sha256:cca88a4aaa820eda9418ed323dc103eafe0a14ff5134b90c1c1080ba1dd027b1",
       "allowlist_path": "allowlists/rca.json",
-      "allowlist_sha256": "sha256:6cd85fe66966771be0f70ac0a2346288a845ff9ef6237ac3236afe6d4d56bf5a",
+      "allowlist_sha256": "sha256:6b60121edcffeeec61676078434f05f45b380aa6224844a7e2382b5432598e6b",
       "manifest": {
         "surface_kind": "opl_agent_package_manifest.v1",
         "agent_id": "rca",
         "package_id": "rca",
-        "display_name": "RedCube AI",
+        "display_name": "OPL SlideForge",
         "presentation": {
           "display_name_i18n": {
-            "zh-CN": "RedCube AI",
-            "en-US": "RedCube AI"
+            "zh-CN": "OPL SlideForge",
+            "en-US": "OPL SlideForge"
           },
           "description_i18n": {
             "zh-CN": "以图像为核心的视觉内容设计、生成、评审与交付。",
@@ -21626,14 +21628,14 @@
         "version": "0.3.5",
         "source": "first_party",
         "carrier_source_role": "codex_plugin_default_carrier_not_package_truth",
-        "source_repo": "https://github.com/gaofeng21cn/redcube-ai.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-slideforge.git",
         "domain_descriptor_ref": "contracts/domain_descriptor.json",
         "schema_ref": "contracts/opl-framework/agent-package-manifest.schema.json",
         "source_contract": {
           "central_manifest_ref": "contracts/opl-framework/packages/rca.json",
           "central_package_id": "rca",
           "repo_canonical_agent_id": "rca",
-          "repo_slug": "redcube-ai",
+          "repo_slug": "opl-slideforge",
           "repo_domain_manifest_ref": "contracts/opl_domain_manifest_registration.json",
           "domain_descriptor_ref": "contracts/domain_descriptor.json",
           "pack_compiler_input_ref": "contracts/pack_compiler_input.json"
@@ -21647,7 +21649,7 @@
             "kind": "codex_plugin_manager",
             "plugin_selector": "redcube-ai@redcube-ai",
             "executor_route": "codex_cli",
-            "marketplace_source": "gaofeng21cn/redcube-ai",
+            "marketplace_source": "gaofeng21cn/opl-slideforge",
             "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/rca:latest-stable"
           },
           "required_skill_ids": [
@@ -21891,7 +21893,10 @@
             "redcube-ai",
             "redcube_ai",
             "redcubeai",
-            "deck"
+            "deck",
+            "opl-slideforge",
+            "opl_slideforge",
+            "slideforge"
           ],
           "compatibility": {
             "registry_domain_id": "redcube",
@@ -21899,7 +21904,9 @@
               "rca",
               "redcube",
               "redcubeai",
-              "redcube-ai"
+              "redcube-ai",
+              "opl-slideforge",
+              "slideforge"
             ]
           }
         },
@@ -21907,7 +21914,7 @@
           "version": "0.3.16",
           "source_commit": "f3a16a3df64c47d2649861014b99f1dda2b5c251",
           "payload_manifest_ref": "payloads/rca-0.3.16.json",
-          "payload_sha256": "sha256:07066ae888926a4ec2981aadacd6220dbd84f976513d4427e3c61113564b2c7c",
+          "payload_sha256": "sha256:503129961ceba571e1a9f88e5247ec5bb685423a6b7867a15baee38f6a7f19e6",
           "icon_ref": "assets/branding/redcube-ai-logo.png",
           "published_at": "2026-12-07T00:46:27Z",
           "archive_bytes": 7643640,
@@ -21920,7 +21927,7 @@
         "package_id": "rca",
         "plugin_id": "redcube-ai",
         "package_version": "0.3.5",
-        "source_repo": "https://github.com/gaofeng21cn/redcube-ai.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-slideforge.git",
         "source_commit": "af3b1d21c7646eefe0cf2b2974632db0786f25e0",
         "source_root": "plugins/redcube-ai",
         "content_lock": {
@@ -23237,7 +23244,7 @@
         "surface_kind": "opl_package_payload_allowlist.v1",
         "package_id": "rca",
         "plugin_id": "redcube-ai",
-        "source_repo": "https://github.com/gaofeng21cn/redcube-ai.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-slideforge.git",
         "source_root": ".",
         "paths": [
           ".fallowrc.json",

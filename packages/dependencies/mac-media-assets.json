@@ -5,7 +5,7 @@
   "publisher": "one-person-lab",
   "version": "0.2.13",
   "source": "first_party_owner_projection",
-  "source_repo": "https://github.com/gaofeng21cn/mac-media-assets.git",
+  "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
   "package_role": "capability_package",
   "publication_channel_admission": "admitted",
   "schema_ref": "one-person-lab/contracts/opl-framework/capability-package-manifest.schema.json",
@@ -33,7 +33,7 @@
     "configured_codex_plugin_carrier": {
       "kind": "codex_plugin_manager",
       "plugin_selector": "mac-media-assets@mac-media-assets",
-      "marketplace_source": "gaofeng21cn/mac-media-assets",
+      "marketplace_source": "gaofeng21cn/med-autocast-assets",
       "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/mac-media-assets:latest-stable",
       "executor_route": "codex_cli"
     },
@@ -748,12 +748,12 @@
   },
   "owner_package_manifest_ref": "contracts/opl_capability_package_manifest.json",
   "owner_package_descriptor_ref": "opl-package.json",
-  "source_manifest_ref": "mac-media-assets/contracts/opl_capability_package_manifest.json",
+  "source_manifest_ref": "med-autocast-assets/contracts/opl_capability_package_manifest.json",
   "v2_release": {
     "version": "0.3.0",
     "source_commit": "e1f472d469d6692c7957c8cd318331e7b8885931",
     "payload_manifest_ref": "payloads/mac-media-assets-0.3.0.json",
-    "payload_sha256": "sha256:6593eb838e85579a17f9c2d20e41d16b82bab15cd48ed29223e8f2f53e1ec416",
+    "payload_sha256": "sha256:b35a564d92cdffe308ebe0e4644d1aace9c3abb86072db280b0ad2f5364b8237",
     "icon_ref": "assets/branding/mac-media-assets-logo.png",
     "published_at": "2026-12-07T00:59:47Z",
     "archive_bytes": 2165539,

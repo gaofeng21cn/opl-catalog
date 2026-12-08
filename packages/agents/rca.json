@@ -2,11 +2,11 @@
   "surface_kind": "opl_agent_package_manifest.v1",
   "agent_id": "rca",
   "package_id": "rca",
-  "display_name": "RedCube AI",
+  "display_name": "OPL SlideForge",
   "presentation": {
     "display_name_i18n": {
-      "zh-CN": "RedCube AI",
-      "en-US": "RedCube AI"
+      "zh-CN": "OPL SlideForge",
+      "en-US": "OPL SlideForge"
     },
     "description_i18n": {
       "zh-CN": "以图像为核心的视觉内容设计、生成、评审与交付。",
@@ -38,14 +38,14 @@
   "version": "0.3.5",
   "source": "first_party",
   "carrier_source_role": "codex_plugin_default_carrier_not_package_truth",
-  "source_repo": "https://github.com/gaofeng21cn/redcube-ai.git",
+  "source_repo": "https://github.com/gaofeng21cn/opl-slideforge.git",
   "domain_descriptor_ref": "contracts/domain_descriptor.json",
   "schema_ref": "contracts/opl-framework/agent-package-manifest.schema.json",
   "source_contract": {
     "central_manifest_ref": "contracts/opl-framework/packages/rca.json",
     "central_package_id": "rca",
     "repo_canonical_agent_id": "rca",
-    "repo_slug": "redcube-ai",
+    "repo_slug": "opl-slideforge",
     "repo_domain_manifest_ref": "contracts/opl_domain_manifest_registration.json",
     "domain_descriptor_ref": "contracts/domain_descriptor.json",
     "pack_compiler_input_ref": "contracts/pack_compiler_input.json"
@@ -59,7 +59,7 @@
       "kind": "codex_plugin_manager",
       "plugin_selector": "redcube-ai@redcube-ai",
       "executor_route": "codex_cli",
-      "marketplace_source": "gaofeng21cn/redcube-ai",
+      "marketplace_source": "gaofeng21cn/opl-slideforge",
       "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/rca:latest-stable"
     },
     "required_skill_ids": [
@@ -303,7 +303,10 @@
       "redcube-ai",
       "redcube_ai",
       "redcubeai",
-      "deck"
+      "deck",
+      "opl-slideforge",
+      "opl_slideforge",
+      "slideforge"
     ],
     "compatibility": {
       "registry_domain_id": "redcube",
@@ -311,7 +314,9 @@
         "rca",
         "redcube",
         "redcubeai",
-        "redcube-ai"
+        "redcube-ai",
+        "opl-slideforge",
+        "slideforge"
       ]
     }
   },
@@ -319,7 +324,7 @@
     "version": "0.3.16",
     "source_commit": "f3a16a3df64c47d2649861014b99f1dda2b5c251",
     "payload_manifest_ref": "payloads/rca-0.3.16.json",
-    "payload_sha256": "sha256:07066ae888926a4ec2981aadacd6220dbd84f976513d4427e3c61113564b2c7c",
+    "payload_sha256": "sha256:503129961ceba571e1a9f88e5247ec5bb685423a6b7867a15baee38f6a7f19e6",
     "icon_ref": "assets/branding/redcube-ai-logo.png",
     "published_at": "2026-12-07T00:46:27Z",
     "archive_bytes": 7643640,

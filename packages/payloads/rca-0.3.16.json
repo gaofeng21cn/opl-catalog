@@ -3,7 +3,7 @@
   "package_id": "rca",
   "package_version": "0.3.16",
   "source_commit": "f3a16a3df64c47d2649861014b99f1dda2b5c251",
-  "source_repo": "https://github.com/gaofeng21cn/redcube-ai.git",
+  "source_repo": "https://github.com/gaofeng21cn/opl-slideforge.git",
   "source_root": ".",
   "archive_sha256": "sha256:a6f42962a1ceecba7c719049662e20d21623caa601b0a84b77b3c35ff405a55b",
   "file_count": 303,
