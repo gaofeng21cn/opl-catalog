@@ -155,10 +155,10 @@
   "owner_package_manifest_ref": "opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.1.6",
-    "source_commit": "76fa3b9af1c00677a7e79dc773fe1c10ff403c19",
-    "payload_manifest_ref": "payloads/agent-old-photo-workflow-0.1.6.json",
-    "payload_sha256": "sha256:b399bc1fb0f1c77a6ac0ac29f13beb6ef933c5996501ae5b91f48ba1700201fe",
+    "version": "0.1.7",
+    "source_commit": "8ee2f1932c1bd8c5d6e9a0ea0ee5bc97161f9980",
+    "payload_manifest_ref": "payloads/agent-old-photo-workflow-0.1.7.json",
+    "payload_sha256": "sha256:2e60236fee3c0dbee7d6f67dc8b137249bd00370e7cd1f3f95e65a08f7247c7e",
     "icon_ref": "assets/branding/agent-old-photo-workflow-logo.png"
   }
 }
