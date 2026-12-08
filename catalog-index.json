@@ -30,11 +30,11 @@
       "unpacked_bytes": 957542,
       "visibility": "public",
       "manifest_path": "packages/applications/agent-old-photo-workflow.json",
-      "manifest_sha256": "sha256:c7b69eb43716cadf97feac65d6953ec8685174e624a3f41c9218d91bcc2f2204",
+      "manifest_sha256": "sha256:752eac8056f60cea2446a2b421ca2a1c50eae25b8b31c5aa5e46785269b322ee",
       "payload_path": "packages/payloads/agent-old-photo-workflow-0.1.3.json",
-      "payload_sha256": "sha256:3e88ab79f3c26224af8dd6c00f3e69f6d3b2f649f1183f4e6cbdd859dd1b8001",
+      "payload_sha256": "sha256:8a19abd5ae22a0931f3a9abdd9b194a7e031695afa7f17e46f576c87e255ed31",
       "allowlist_path": "allowlists/agent-old-photo-workflow.json",
-      "allowlist_sha256": "sha256:fd1cee5ee2be355b5eb2096802d2e22593764543c786baf1b314f7d817c17db0",
+      "allowlist_sha256": "sha256:a99ec4473a169ed02d72194d84b590207164aee06a7e7cd8ccbae960ac9fd88b",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "agent-old-photo-workflow",
@@ -42,7 +42,7 @@
         "publisher": "gaofeng21cn",
         "version": "0.1.3",
         "source": "first_party_owner_projection",
-        "source_repo": "https://github.com/gaofeng21cn/agent-old-photo-workflow.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-photo-restore.git",
         "package_role": "capability_package",
         "publication_channel_admission": "admitted",
         "capability_abi": {
@@ -83,7 +83,7 @@
             "kind": "codex_plugin_manager",
             "plugin_selector": "agent-old-photo-workflow@agent-old-photo-workflow",
             "executor_route": "codex_cli",
-            "marketplace_source": "gaofeng21cn/agent-old-photo-workflow",
+            "marketplace_source": "gaofeng21cn/opl-photo-restore",
             "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/agent-old-photo-workflow:latest-stable"
           },
           "plugin_payload_manifest_url": "payloads/agent-old-photo-workflow-0.1.3.json",
@@ -195,7 +195,7 @@
           "version": "0.1.7",
           "source_commit": "8ee2f1932c1bd8c5d6e9a0ea0ee5bc97161f9980",
           "payload_manifest_ref": "payloads/agent-old-photo-workflow-0.1.7.json",
-          "payload_sha256": "sha256:2e60236fee3c0dbee7d6f67dc8b137249bd00370e7cd1f3f95e65a08f7247c7e",
+          "payload_sha256": "sha256:e4a82923463d60619828722191029559b60c3e99ac9854b3c5bfa049d13162c1",
           "icon_ref": "assets/branding/agent-old-photo-workflow-logo.png",
           "published_at": "2026-12-06T03:16:11Z",
           "archive_bytes": 850860,
@@ -208,7 +208,7 @@
         "package_id": "agent-old-photo-workflow",
         "plugin_id": "agent-old-photo-workflow",
         "package_version": "0.1.3",
-        "source_repo": "https://github.com/gaofeng21cn/agent-old-photo-workflow.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-photo-restore.git",
         "source_commit": "ec04fc23c1577d7b791c6452cc5edc5ef30efe86",
         "source_root": ".",
         "content_lock": {
@@ -220,157 +220,157 @@
           {
             "path": ".agents/plugins/marketplace.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/.agents/plugins/marketplace.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/.agents/plugins/marketplace.json",
             "sha256": "sha256:0debe7864e7cd540be947777a0b3a3ddc9b87759223a937ca82ba96dffcab9ce"
           },
           {
             "path": ".codex-plugin/plugin.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/.codex-plugin/plugin.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/.codex-plugin/plugin.json",
             "sha256": "sha256:ff7b42150ec7fd6bd18cf727731d69f7cd0a89ea29c2659e0920b052e468d0be"
           },
           {
             "path": "README.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/README.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/README.md",
             "sha256": "sha256:bad30dfd5af94cb3907015ad205d91914b9a15430fa987e725c027a181d3bdaa"
           },
           {
             "path": "README.zh-CN.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/README.zh-CN.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/README.zh-CN.md",
             "sha256": "sha256:da8e401e57ee2790bfe7bbebcaaae51c08b6f3fd2168688c49835e94c7148572"
           },
           {
             "path": "agent_old_photo/__init__.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/__init__.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/__init__.py",
             "sha256": "sha256:a1ae5c75e389f5f3485a71a6662636faf38863ca60c24fa4a3cb7d492da9b943"
           },
           {
             "path": "agent_old_photo/cli.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/cli.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/cli.py",
             "sha256": "sha256:a17bf67bd0d7d5e2d2b50a0f234b00db7d26e1790fbd8c7a8a842eab2ab43e62"
           },
           {
             "path": "agent_old_photo/pipeline.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/pipeline.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/pipeline.py",
             "sha256": "sha256:7b2f2a880927184cb0e9178fa5352e9671f547ad7db71575aea5be4f42b1c21a"
           },
           {
             "path": "agent_old_photo/results.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/results.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/results.py",
             "sha256": "sha256:c725f83f5da234216f71e44888e17fe05edfdd65dbe33e7b359fc7001213b7dd"
           },
           {
             "path": "agent_old_photo/runtime_paths.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/runtime_paths.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/runtime_paths.py",
             "sha256": "sha256:a7c31fbc945a3f73fa91c7026e96623bf4c552167aa45f0197dc3305bf3bd5f8"
           },
           {
             "path": "agent_old_photo/runtime_status.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/runtime_status.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/runtime_status.py",
             "sha256": "sha256:4796629830148310d279023b04684d6846c32474865ada8b1da085fb76efcabe"
           },
           {
             "path": "agent_old_photo/workflow.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/workflow.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/agent_old_photo/workflow.py",
             "sha256": "sha256:c4c0262c752568c9545c344320649d25ccc8a0494d375d7cdaabb429ac13fa40"
           },
           {
             "path": "app-contribution-adapter.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/app-contribution-adapter.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/app-contribution-adapter.json",
             "sha256": "sha256:13681b764b2ae0fd2555ab345b386b4455decb295947dea65fe4fba8e59329d2"
           },
           {
             "path": "app_contribution.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/app_contribution.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/app_contribution.py",
             "sha256": "sha256:e3504cc214b3b42c8664fb4a5d65ebfaef9052ee9a6523fc35a1495d866d37e4"
           },
           {
             "path": "colorize_runner.py",
             "mode": "100755",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/colorize_runner.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/colorize_runner.py",
             "sha256": "sha256:2b0e6c365edbea8a71726f6f8820b1c87d0c99069a027765a70383895556b440"
           },
           {
             "path": "extract_photo.py",
             "mode": "100755",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/extract_photo.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/extract_photo.py",
             "sha256": "sha256:1c925c504c4bfcf7ab17cf75f7167c8c1c01d1dd4409bea69ee9e3cd3f7cc016"
           },
           {
             "path": "plugin.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/plugin.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/plugin.json",
             "sha256": "sha256:d936d8caffa3fcc9713f10a25e7ba5da73468c8002cf56f49f4b698e2c678ea6"
           },
           {
             "path": "pyproject.toml",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/pyproject.toml",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/pyproject.toml",
             "sha256": "sha256:2f56a52e9430033d2d0660c5e20777bddac7ef9556f1b9f59fe95fae3f1ab6e0"
           },
           {
             "path": "restore_runner.py",
             "mode": "100755",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/restore_runner.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/restore_runner.py",
             "sha256": "sha256:dba63a17f586f04f38615bc74e79c24ff8f7b6ab52832c442b70572ad272c780"
           },
           {
             "path": "run_extract_restore.sh",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/run_extract_restore.sh",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/run_extract_restore.sh",
             "sha256": "sha256:87698f732b864eb753f1063f67f1ac641fb85369f39115d2efc57cbbc463332b"
           },
           {
             "path": "run_extract_restore_colorize.sh",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/run_extract_restore_colorize.sh",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/run_extract_restore_colorize.sh",
             "sha256": "sha256:6a101b49ff65ab3d514c7251eb0572c6a21b31a9a6959df429b1826bd6d9f44a"
           },
           {
             "path": "run_restore.sh",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/run_restore.sh",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/run_restore.sh",
             "sha256": "sha256:cbed7d3bd37f49e474384f1f52b30a24c334743fc8f7903f2b0716baf19b9f8a"
           },
           {
             "path": "setup_env.sh",
             "mode": "100755",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/setup_env.sh",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/setup_env.sh",
             "sha256": "sha256:0553c39189f88ff7202620d46966a0ee8fc57dbabbadceceffc46d89beeda356"
           },
           {
             "path": "setup_extract_env.sh",
             "mode": "100755",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/setup_extract_env.sh",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/setup_extract_env.sh",
             "sha256": "sha256:d752497cba240215a2b11b6da46b92a2f1358547dac73caf595e73482bebc937"
           },
           {
             "path": "skills/agent-old-photo/SKILL.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/skills/agent-old-photo/SKILL.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/skills/agent-old-photo/SKILL.md",
             "sha256": "sha256:3e6056c837298f3ed85179eea3f3d9e1118f74c32f38db9d62bc96813be85ee8"
           },
           {
             "path": "assets/branding/agent-old-photo-workflow-logo.png",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/assets/branding/agent-old-photo-workflow-logo.png",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/assets/branding/agent-old-photo-workflow-logo.png",
             "sha256": "sha256:d7c48bd267152c293651d3191722ad73b1f6208f64e3399dfc6aafb61eb6777e"
           },
           {
             "path": "opl-package.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-old-photo-workflow/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/opl-package.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-photo-restore/ec04fc23c1577d7b791c6452cc5edc5ef30efe86/opl-package.json",
             "sha256": "sha256:e74efd1e1f66ba13ad81b4ddcd73027f63fa2ed341840f1c6108d70118771302"
           }
         ]
@@ -379,7 +379,7 @@
         "surface_kind": "opl_package_payload_allowlist.v1",
         "package_id": "agent-old-photo-workflow",
         "plugin_id": "agent-old-photo-workflow",
-        "source_repo": "https://github.com/gaofeng21cn/agent-old-photo-workflow.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-photo-restore.git",
         "source_root": ".",
         "paths": [
           ".agents/plugins/marketplace.json",
@@ -429,11 +429,11 @@
       "unpacked_bytes": 1261062,
       "visibility": "public",
       "manifest_path": "packages/applications/agent-session-vault.json",
-      "manifest_sha256": "sha256:55921ce7aff268eb9f6bfcc8935ed283f96ff50635b8662e9ff84cd56c9c7dd4",
+      "manifest_sha256": "sha256:6ec9c0571dc5a35fa9b847946307e5e2edef6d262a714fb8a460f245a32f80b4",
       "payload_path": "packages/payloads/agent-session-vault-0.1.6.json",
-      "payload_sha256": "sha256:7bd7784c65e8a2b5df3a4db15609bc05090fab2652eeeeb5b3829fb519e2da73",
+      "payload_sha256": "sha256:65a08083869af8d282bfb0521c58cf3cc16d2f7c859f8fe2878e49d792df9948",
       "allowlist_path": "allowlists/agent-session-vault.json",
-      "allowlist_sha256": "sha256:9e43c4d212897278b0b290bc03669dfccf387f88fda955c38a6d9b3d6746393d",
+      "allowlist_sha256": "sha256:eaeeb520ad03deb015d8321d045fb66a299057d85da495eec247bc8cad2999a1",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "agent-session-vault",
@@ -441,7 +441,7 @@
         "publisher": "gaofeng21cn",
         "version": "0.1.6",
         "source": "first_party_owner_projection",
-        "source_repo": "https://github.com/gaofeng21cn/agent-session-vault.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-session-vault.git",
         "package_role": "capability_package",
         "publication_channel_admission": "admitted",
         "capability_abi": {
@@ -482,7 +482,7 @@
             "kind": "codex_plugin_manager",
             "plugin_selector": "agent-session-vault@agent-session-vault",
             "executor_route": "codex_cli",
-            "marketplace_source": "gaofeng21cn/agent-session-vault",
+            "marketplace_source": "gaofeng21cn/opl-session-vault",
             "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/agent-session-vault:latest-stable"
           },
           "plugin_payload_manifest_url": "payloads/agent-session-vault-0.1.6.json",
@@ -613,7 +613,7 @@
           "version": "0.2.0",
           "source_commit": "eb13beca5928040970c8efc2d8ca348e65c38c9d",
           "payload_manifest_ref": "payloads/agent-session-vault-0.2.0.json",
-          "payload_sha256": "sha256:7e6523a56c7a7653242e9ac3c2029f110792c624a77416e56658d810340d486b",
+          "payload_sha256": "sha256:a8233e5243b44a4c8f91051f022152b2a056ee822bd05697b8feaa7479fd579f",
           "icon_ref": "assets/branding/agent-session-vault-logo.png",
           "published_at": "2026-12-07T00:48:04Z",
           "archive_bytes": 896929,
@@ -626,7 +626,7 @@
         "package_id": "agent-session-vault",
         "plugin_id": "agent-session-vault",
         "package_version": "0.1.6",
-        "source_repo": "https://github.com/gaofeng21cn/agent-session-vault.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-session-vault.git",
         "source_commit": "7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca",
         "source_root": ".",
         "content_lock": {
@@ -638,259 +638,259 @@
           {
             "path": ".agents/plugins/marketplace.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/.agents/plugins/marketplace.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/.agents/plugins/marketplace.json",
             "sha256": "sha256:0e562706a72a59fd001a4cec34a000824a26c88af524060e64b506546a02cc06"
           },
           {
             "path": ".codex-plugin/plugin.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/.codex-plugin/plugin.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/.codex-plugin/plugin.json",
             "sha256": "sha256:8089eb49d807c9416ffdc22cf4180fa57f63e0cf5f0e37917bd065889e1add65"
           },
           {
             "path": "README.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/README.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/README.md",
             "sha256": "sha256:6c28a3ff8d39fae50de7ca5d087e1a16433d6e188ba60bd298fd0006800c948b"
           },
           {
             "path": "README.zh-CN.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/README.zh-CN.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/README.zh-CN.md",
             "sha256": "sha256:4dd10fe387cbdb4b79a72ef70aa1edaf775e644e06cd5e95a260df8660dcc936"
           },
           {
             "path": "app-contribution-adapter.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/app-contribution-adapter.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/app-contribution-adapter.json",
             "sha256": "sha256:de880d3896d10a5f30d7add59295d92f18012f2a8be89a9c59fd4853ca24160a"
           },
           {
             "path": "app_contribution.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/app_contribution.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/app_contribution.py",
             "sha256": "sha256:54de66b8b97ee1fee271dae0e58506bed7baf90f203b173189cc7d8ca71ddb93"
           },
           {
             "path": "config/agent-session-vault.example.toml",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/config/agent-session-vault.example.toml",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/config/agent-session-vault.example.toml",
             "sha256": "sha256:09a540cdbf76685cb0fa7344faa0e81b82d1766959c10e5a3bd31f5a972a2826"
           },
           {
             "path": "plugin.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/plugin.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/plugin.json",
             "sha256": "sha256:6b722fa732ca26626c040b4421fe952f91635086a10fb826c2f82188465b79e6"
           },
           {
             "path": "pyproject.toml",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/pyproject.toml",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/pyproject.toml",
             "sha256": "sha256:f4b90803c695ef8c0acb90e5fa6a7d71268bea6295e8a0a5a7943bd49e14c4c2"
           },
           {
             "path": "skills/agent-session-vault/SKILL.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/skills/agent-session-vault/SKILL.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/skills/agent-session-vault/SKILL.md",
             "sha256": "sha256:303f91281959e0d7e9729a727a50b5d98ffa053321b2924450b56f7a0fffa014"
           },
           {
             "path": "src/agent_session_vault/__init__.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/__init__.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/__init__.py",
             "sha256": "sha256:e2dfdcaf386b2ee9befa8ca8c14331b63053cd4b56a7ba114c5db67b012f246e"
           },
           {
             "path": "src/agent_session_vault/__main__.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/__main__.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/__main__.py",
             "sha256": "sha256:3d2438ae92f4746e9ffaa1f837b1fe803f6281091d1f31f8c95643716f257d9a"
           },
           {
             "path": "src/agent_session_vault/app_review.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/app_review.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/app_review.py",
             "sha256": "sha256:f94c19e0c0aaf704312dbedef3d4ba8803530395643a91d8d51816284ab0c2b3"
           },
           {
             "path": "src/agent_session_vault/archive.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive.py",
             "sha256": "sha256:d9108981f793a9b0409e3c6b02fa5ecf5957b99114ad458f72760d07b4c113d3"
           },
           {
             "path": "src/agent_session_vault/archive_backend.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_backend.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_backend.py",
             "sha256": "sha256:16a3f609c6bca8c3f9d9dce0c097c950bab49b13e02ec2231d4890535b653ba0"
           },
           {
             "path": "src/agent_session_vault/archive_catalog.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_catalog.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_catalog.py",
             "sha256": "sha256:a02f8276e12702fcfde19087bcabdd3888444b2f11344b9e48d0431dea707b72"
           },
           {
             "path": "src/agent_session_vault/archive_compact.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_compact.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_compact.py",
             "sha256": "sha256:5f29403d572739581531a182a0c76303dd46ff2f0c240abe2c3171f6741320f8"
           },
           {
             "path": "src/agent_session_vault/archive_model.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_model.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_model.py",
             "sha256": "sha256:bbd12a2117e700fec68095e1981040890b78d3d639ee309f8f171179437727dc"
           },
           {
             "path": "src/agent_session_vault/archive_ops.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_ops.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_ops.py",
             "sha256": "sha256:4e1d9fb4899133e417c0504edfd8311b1ab2d845e9e5064db16d74dd3653bfe9"
           },
           {
             "path": "src/agent_session_vault/archive_prune.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_prune.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_prune.py",
             "sha256": "sha256:1a7ae56e95840647d9592b3f8b24746f4a18bc01c6cd0c8b987e44833ac0b205"
           },
           {
             "path": "src/agent_session_vault/archive_restore.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_restore.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_restore.py",
             "sha256": "sha256:0afc2788ee4ee82e7c0c4ceb8682d07256429494878fd41bf8c561595430290b"
           },
           {
             "path": "src/agent_session_vault/archive_sources.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_sources.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_sources.py",
             "sha256": "sha256:3cddc02894f8e33e3061de19f6d73529174555f26c4a904c445dbd200081b5bb"
           },
           {
             "path": "src/agent_session_vault/cli.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/cli.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/cli.py",
             "sha256": "sha256:ebfa4f1bb2fac022d3735edfb814aba0f8e062c1729d5630a9e264a13fea0708"
           },
           {
             "path": "src/agent_session_vault/config.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/config.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/config.py",
             "sha256": "sha256:a0f7738a67c96ac402d433833c15da067e0f989cc969ebe59bf4a6581d187312"
           },
           {
             "path": "src/agent_session_vault/codex_usage_estimate.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/codex_usage_estimate.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/codex_usage_estimate.py",
             "sha256": "sha256:46d41a23cce69dad466977710b2333e025f9876c04cd443c17802e3117f4c81e"
           },
           {
             "path": "src/agent_session_vault/antigravity.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/antigravity.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/antigravity.py",
             "sha256": "sha256:b1ab9aee5107b26c2b4445af75846e69caf18cdea93dca112f7e34de3aaf110e"
           },
           {
             "path": "src/agent_session_vault/daily_ops.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/daily_ops.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/daily_ops.py",
             "sha256": "sha256:26f65cc058b4e876370b0c684202198773aa20e4c1086315fdc336fb1bb63069"
           },
           {
             "path": "src/agent_session_vault/fleet.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/fleet.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/fleet.py",
             "sha256": "sha256:13abb754c5c74928bd622ec4040498425210081b2bd14b097901bd3bd010f674"
           },
           {
             "path": "src/agent_session_vault/local_codex.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/local_codex.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/local_codex.py",
             "sha256": "sha256:95a726e5f75b1c2a0d4554026166e5236d6f25ef3870b36887ff2fbe6ea45c1a"
           },
           {
             "path": "src/agent_session_vault/openclaw.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/openclaw.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/openclaw.py",
             "sha256": "sha256:579088094e4c9fbacf71ac16062075191089a70f9534e604e281a89d527bcac6"
           },
           {
             "path": "src/agent_session_vault/projection.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/projection.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/projection.py",
             "sha256": "sha256:ed60cdeae5ac49a2faa1eb33eaf95051d0e7adf5fed97f9f91d90ed7b3b668d3"
           },
           {
             "path": "src/agent_session_vault/restic.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/restic.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/restic.py",
             "sha256": "sha256:0dab0e8bd5d523031c7adad84aa41c752a3f1f47415f68d751003326e7466ae0"
           },
           {
             "path": "src/agent_session_vault/stable.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/stable.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/stable.py",
             "sha256": "sha256:a0ab3324878a72291e87b3270ae9cf436ce1ae5454a7ba633d93b7461b5f1d6f"
           },
           {
             "path": "src/agent_session_vault/storage.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/storage.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/storage.py",
             "sha256": "sha256:ec0200fb9c3e45850bd1679cae345c5ca4326bb1ef64dd93d36f279a40a05d8d"
           },
           {
             "path": "src/agent_session_vault/tokscale.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/tokscale.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/tokscale.py",
             "sha256": "sha256:6bdebe57d26fccfd32d9b836a236d60286fb67acb9c8430d52e239d765aca6a4"
           },
           {
             "path": "src/agent_session_vault/views.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/views.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/views.py",
             "sha256": "sha256:db184f6f1345a2aa847c3a9eeee20fc7f471a4db173662fde474eb9cb8eccb19"
           },
           {
             "path": "vault.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/vault.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/vault.py",
             "sha256": "sha256:453ccb57479bc220f6ceae15cf019db6d44e2ea6987732e833657eea8a023739"
           },
           {
             "path": "assets/branding/agent-session-vault-logo.png",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/assets/branding/agent-session-vault-logo.png",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/assets/branding/agent-session-vault-logo.png",
             "sha256": "sha256:13bf74bd28128e22d2b925b54c6215b6c67105748483c9afa753e690de2dcaa0"
           },
           {
             "path": "src/agent_session_vault/archive_maintenance.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_maintenance.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/archive_maintenance.py",
             "sha256": "sha256:2a67cfabb0639144cac77482040cebe8271383786a843ebeee37d4e1a02073d3"
           },
           {
             "path": "src/agent_session_vault/cold_archive.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/cold_archive.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/src/agent_session_vault/cold_archive.py",
             "sha256": "sha256:ac1fa847c2c5c68d9731ece96659d60194428521cb49715f1ea538ed25545ebc"
           },
           {
             "path": "scripts/run_detached.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/scripts/run_detached.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/scripts/run_detached.py",
             "sha256": "sha256:b09080d57c6059b35bf8c08de7dcf96482bd0dc8abd7fef6766a7b13c4d25c2d"
           },
           {
             "path": "config/codex-cold-decisions.example.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/config/codex-cold-decisions.example.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/config/codex-cold-decisions.example.json",
             "sha256": "sha256:53c29890e78ed3672e453d1f714c1d675987af9e6751b7b1d01112030ec72137"
           },
           {
             "path": "opl-package.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/agent-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/opl-package.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/opl-session-vault/7ae67ce88f77ff9f6181f33d6aba0bb9acab84ca/opl-package.json",
             "sha256": "sha256:60743455737a76e8766dce2d4144e806a2dab4349a7a0d8f83c71af746063063"
           }
         ]
@@ -899,7 +899,7 @@
         "surface_kind": "opl_package_payload_allowlist.v1",
         "package_id": "agent-session-vault",
         "plugin_id": "agent-session-vault",
-        "source_repo": "https://github.com/gaofeng21cn/agent-session-vault.git",
+        "source_repo": "https://github.com/gaofeng21cn/opl-session-vault.git",
         "source_root": ".",
         "paths": [
           ".agents/plugins/marketplace.json",
@@ -966,11 +966,11 @@
       "unpacked_bytes": 1069338,
       "visibility": "authorized_only",
       "public_summary": {
-        "owner_source_repo": "https://github.com/gaofeng21cn/iphone-app-steward.git",
-        "display_name": "iPhone App Steward",
+        "owner_source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
+        "display_name": "iPhone Steward",
         "display_name_i18n": {
-          "zh-CN": "iPhone App Steward",
-          "en-US": "iPhone App Steward"
+          "zh-CN": "iPhone Steward",
+          "en-US": "iPhone Steward"
         },
         "description_i18n": {
           "zh-CN": "通过 USB 审查 iPhone/iPad App 使用证据、生成精确卸载或主屏布局计划，并在授权后执行与回读。",
@@ -981,19 +981,19 @@
         "unpacked_bytes": 1069338
       },
       "manifest_path": "packages/applications/iphone-steward.json",
-      "manifest_sha256": "sha256:ebc122508e65f80563b6f3bf9fd9eea3b3ba8f439aaf84db5e2ae98f17fdb34c",
+      "manifest_sha256": "sha256:8134877dfc2fcca9b50107a1dd1fcb64448f81dc1b26c1876f3346d5fd25f02d",
       "payload_path": "packages/payloads/iphone-steward-0.2.10.json",
-      "payload_sha256": "sha256:a45fd5a80593ea15149bb6bad9941c2a2142dd2ab6f345d10ecb5c2fa30667fe",
+      "payload_sha256": "sha256:6728c536c65b1eaf1a012096638afc88b1ebb445235605ca152dc019b1dc37eb",
       "allowlist_path": "allowlists/iphone-steward.json",
-      "allowlist_sha256": "sha256:a6cf502987c373a0b5fe09113ceb50d5fb6b136775012c8e490306335a2174cb",
+      "allowlist_sha256": "sha256:c16f4773cf2092702ddfdcd19770582db097ffa8bea3164599ad1d7141cfb093",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "iphone-steward",
-        "display_name": "iPhone App Steward",
+        "display_name": "iPhone Steward",
         "presentation": {
           "display_name_i18n": {
-            "zh-CN": "iPhone App Steward",
-            "en-US": "iPhone App Steward"
+            "zh-CN": "iPhone Steward",
+            "en-US": "iPhone Steward"
           },
           "description_i18n": {
             "zh-CN": "通过 USB 审查 iPhone/iPad App 使用证据、生成精确卸载或主屏布局计划，并在授权后执行与回读。",
@@ -1010,7 +1010,7 @@
         "publisher": "gaofeng21cn",
         "version": "0.2.10",
         "source": "first_party_owner_projection",
-        "source_repo": "https://github.com/gaofeng21cn/iphone-app-steward.git",
+        "source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
         "visibility": "authorized_only",
         "access_policy_ref": "github-package:gaofeng21cn/one-person-lab-private-packages/iphone-steward",
         "credential_provider": "github_packages",
@@ -1041,7 +1041,7 @@
             "kind": "codex_plugin_manager",
             "plugin_selector": "iphone-app-steward@iphone-app-steward",
             "executor_route": "codex_cli",
-            "marketplace_source": "gaofeng21cn/iphone-app-steward",
+            "marketplace_source": "gaofeng21cn/iphone-steward",
             "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-private-packages/iphone-steward:latest-stable"
           },
           "optional_install_policy": "core_skills_only",
@@ -1167,7 +1167,7 @@
           "version": "0.2.14",
           "source_commit": "375a9e2e34dec09ba0ba14f32dd07c603e4fc946",
           "payload_manifest_ref": "payloads/iphone-steward-0.2.14.json",
-          "payload_sha256": "sha256:a0e3331d225506bac2c133f63161e5d246689ea7b6f1d528322b4ec6a6b71180",
+          "payload_sha256": "sha256:feb1ecf345d6619480dbd2519242f81f02d4a32258bb6a4518a48385ef4aed88",
           "published_at": "2026-12-06T00:41:37Z",
           "archive_bytes": 870089,
           "unpacked_bytes": 1069338
@@ -1179,7 +1179,7 @@
         "package_id": "iphone-steward",
         "plugin_id": "iphone-app-steward",
         "package_version": "0.2.10",
-        "source_repo": "https://github.com/gaofeng21cn/iphone-app-steward.git",
+        "source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
         "source_commit": "ba898d4e26a312d5fdaef6c217e9a8b85e4000d6",
         "source_root": "plugins/iphone-app-steward",
         "content_lock": {
@@ -1191,67 +1191,67 @@
           {
             "path": ".codex-plugin/plugin.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/.codex-plugin/plugin.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/.codex-plugin/plugin.json",
             "sha256": "sha256:6532e2ab6e20e5bff16097ba55de20fdf403e6c17278c5b0ef7c0f4a5697c8c2"
           },
           {
             "path": "app-contribution-adapter.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/app-contribution-adapter.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/app-contribution-adapter.json",
             "sha256": "sha256:406ba64acae41d3b261c8d7c896c4cc3f49c93f8446a015a619a038a31f64b0e"
           },
           {
             "path": "app_contribution.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/app_contribution.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/app_contribution.py",
             "sha256": "sha256:b392175960f27c07a1ee27c528f2bee3cc4a8ec47488914d27bf8956220939c8"
           },
           {
             "path": "assets/branding/iphone-app-steward-logo.png",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/assets/branding/iphone-app-steward-logo.png",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/assets/branding/iphone-app-steward-logo.png",
             "sha256": "sha256:5d4ed05f9a1cd92e7a72b351d3d7b98e03e43acd341a20b6800cfbf8e62ec471"
           },
           {
             "path": "plugin.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/plugin.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/plugin.json",
             "sha256": "sha256:a86a4fd7afbe77631f544e528b9d96e316ad8c35fb67f37e75916bfe76a9b025"
           },
           {
             "path": "skills/iphone-app-steward/SKILL.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/SKILL.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/SKILL.md",
             "sha256": "sha256:a9b78d18a61a0b7f4cc0769828a6947ec86e445b21fc814db70c493bde577f5a"
           },
           {
             "path": "skills/iphone-app-steward/agents/openai.yaml",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/agents/openai.yaml",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/agents/openai.yaml",
             "sha256": "sha256:098733e64e6eb313d01b2063f071c119dbcc0231deba97dd928eabc6e9b16a36"
           },
           {
             "path": "skills/iphone-app-steward/knowledge_context.py",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/knowledge_context.py",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/knowledge_context.py",
             "sha256": "sha256:866920455c6656c86da297807156b14aec95bbc870637c87cdc3d09b39c6d675"
           },
           {
             "path": "skills/iphone-app-steward/references/decision-policy.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/references/decision-policy.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/references/decision-policy.md",
             "sha256": "sha256:2987b0dabafb3c5909a05f96a1616b730b5f731c9c3a195afca178a2c804b967"
           },
           {
             "path": "skills/iphone-app-steward/references/evidence-and-layout.md",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/references/evidence-and-layout.md",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/skills/iphone-app-steward/references/evidence-and-layout.md",
             "sha256": "sha256:48f4ac7695536d15267c7ae4d1e08b6dbd037437182eac6fbf9659577394d1b5"
           },
           {
             "path": "opl-package.json",
             "mode": "100644",
-            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-app-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/opl-package.json",
+            "source_url": "https://raw.githubusercontent.com/gaofeng21cn/iphone-steward/ba898d4e26a312d5fdaef6c217e9a8b85e4000d6/plugins/iphone-app-steward/opl-package.json",
             "sha256": "sha256:ce55c2154fa3106a920aab428cfad12582c0fbd9d6e110935b2f2c90f81b56e2"
           }
         ]
@@ -1260,7 +1260,7 @@
         "surface_kind": "opl_package_payload_allowlist.v1",
         "package_id": "iphone-steward",
         "plugin_id": "iphone-app-steward",
-        "source_repo": "https://github.com/gaofeng21cn/iphone-app-steward.git",
+        "source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
         "source_root": "plugins/iphone-app-steward",
         "paths": [
           ".codex-plugin/plugin.json",

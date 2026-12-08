@@ -2,7 +2,7 @@
   "surface_kind": "opl_package_payload_allowlist.v1",
   "package_id": "agent-old-photo-workflow",
   "plugin_id": "agent-old-photo-workflow",
-  "source_repo": "https://github.com/gaofeng21cn/agent-old-photo-workflow.git",
+  "source_repo": "https://github.com/gaofeng21cn/opl-photo-restore.git",
   "source_root": ".",
   "paths": [
     ".agents/plugins/marketplace.json",

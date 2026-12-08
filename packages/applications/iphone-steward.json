@@ -1,11 +1,11 @@
 {
   "surface_kind": "opl_capability_package_manifest.v2",
   "package_id": "iphone-steward",
-  "display_name": "iPhone App Steward",
+  "display_name": "iPhone Steward",
   "presentation": {
     "display_name_i18n": {
-      "zh-CN": "iPhone App Steward",
-      "en-US": "iPhone App Steward"
+      "zh-CN": "iPhone Steward",
+      "en-US": "iPhone Steward"
     },
     "description_i18n": {
       "zh-CN": "通过 USB 审查 iPhone/iPad App 使用证据、生成精确卸载或主屏布局计划，并在授权后执行与回读。",
@@ -22,7 +22,7 @@
   "publisher": "gaofeng21cn",
   "version": "0.2.10",
   "source": "first_party_owner_projection",
-  "source_repo": "https://github.com/gaofeng21cn/iphone-app-steward.git",
+  "source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
   "visibility": "authorized_only",
   "access_policy_ref": "github-package:gaofeng21cn/one-person-lab-private-packages/iphone-steward",
   "credential_provider": "github_packages",
@@ -53,7 +53,7 @@
       "kind": "codex_plugin_manager",
       "plugin_selector": "iphone-app-steward@iphone-app-steward",
       "executor_route": "codex_cli",
-      "marketplace_source": "gaofeng21cn/iphone-app-steward",
+      "marketplace_source": "gaofeng21cn/iphone-steward",
       "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-private-packages/iphone-steward:latest-stable"
     },
     "optional_install_policy": "core_skills_only",
@@ -179,7 +179,7 @@
     "version": "0.2.14",
     "source_commit": "375a9e2e34dec09ba0ba14f32dd07c603e4fc946",
     "payload_manifest_ref": "payloads/iphone-steward-0.2.14.json",
-    "payload_sha256": "sha256:a0e3331d225506bac2c133f63161e5d246689ea7b6f1d528322b4ec6a6b71180",
+    "payload_sha256": "sha256:feb1ecf345d6619480dbd2519242f81f02d4a32258bb6a4518a48385ef4aed88",
     "published_at": "2026-12-06T00:41:37Z",
     "archive_bytes": 870089,
     "unpacked_bytes": 1069338

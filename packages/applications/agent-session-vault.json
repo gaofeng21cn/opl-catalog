@@ -5,7 +5,7 @@
   "publisher": "gaofeng21cn",
   "version": "0.1.6",
   "source": "first_party_owner_projection",
-  "source_repo": "https://github.com/gaofeng21cn/agent-session-vault.git",
+  "source_repo": "https://github.com/gaofeng21cn/opl-session-vault.git",
   "package_role": "capability_package",
   "publication_channel_admission": "admitted",
   "capability_abi": {
@@ -46,7 +46,7 @@
       "kind": "codex_plugin_manager",
       "plugin_selector": "agent-session-vault@agent-session-vault",
       "executor_route": "codex_cli",
-      "marketplace_source": "gaofeng21cn/agent-session-vault",
+      "marketplace_source": "gaofeng21cn/opl-session-vault",
       "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/agent-session-vault:latest-stable"
     },
     "plugin_payload_manifest_url": "payloads/agent-session-vault-0.1.6.json",
@@ -177,7 +177,7 @@
     "version": "0.2.0",
     "source_commit": "eb13beca5928040970c8efc2d8ca348e65c38c9d",
     "payload_manifest_ref": "payloads/agent-session-vault-0.2.0.json",
-    "payload_sha256": "sha256:7e6523a56c7a7653242e9ac3c2029f110792c624a77416e56658d810340d486b",
+    "payload_sha256": "sha256:a8233e5243b44a4c8f91051f022152b2a056ee822bd05697b8feaa7479fd579f",
     "icon_ref": "assets/branding/agent-session-vault-logo.png",
     "published_at": "2026-12-07T00:48:04Z",
     "archive_bytes": 896929,

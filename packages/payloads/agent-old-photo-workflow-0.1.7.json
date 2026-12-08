@@ -3,7 +3,7 @@
   "package_id": "agent-old-photo-workflow",
   "package_version": "0.1.7",
   "source_commit": "8ee2f1932c1bd8c5d6e9a0ea0ee5bc97161f9980",
-  "source_repo": "https://github.com/gaofeng21cn/agent-old-photo-workflow.git",
+  "source_repo": "https://github.com/gaofeng21cn/opl-photo-restore.git",
   "source_root": ".",
   "archive_sha256": "sha256:9e692719849e41626b089c1566a7aff390fa644b10f6c97838fdfdf0daccdbf7",
   "file_count": 38,

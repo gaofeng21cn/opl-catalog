@@ -2,7 +2,7 @@
   "surface_kind": "opl_package_payload_allowlist.v1",
   "package_id": "agent-session-vault",
   "plugin_id": "agent-session-vault",
-  "source_repo": "https://github.com/gaofeng21cn/agent-session-vault.git",
+  "source_repo": "https://github.com/gaofeng21cn/opl-session-vault.git",
   "source_root": ".",
   "paths": [
     ".agents/plugins/marketplace.json",
