@@ -184,12 +184,9 @@
     }
   },
   "v2_release": {
-    "version": "0.2.13",
-    "source_commit": "afbeb22454045b254565d664fddbdffaa7ed105b",
-    "payload_manifest_ref": "payloads/occ-0.2.13.json",
-    "payload_sha256": "sha256:4942c53754499d7b5aacbdf9cc301b0362cb41e220bca94484763ed43d0c8fe4",
-    "published_at": "2026-12-07T00:45:00Z",
-    "archive_bytes": 3130732,
-    "unpacked_bytes": 3545831
+    "version": "0.2.14",
+    "source_commit": "d5a9b2c59e66f90dd8fc915ade6a1c743379b2d8",
+    "payload_manifest_ref": "payloads/occ-0.2.14.json",
+    "payload_sha256": "sha256:a6fb50bc5c79000e2629cc899df569ef9a1c27c304b68345cc0294f26c6ef20f"
   }
 }
