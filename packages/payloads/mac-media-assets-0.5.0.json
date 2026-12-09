@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "mac-media-assets",
+  "package_version": "0.5.0",
+  "source_commit": "9d8004c82e6bdf1c71c5e74a1b419c5e598d93a3",
+  "source_repo": "https://github.com/gaofeng21cn/med-autocast-assets.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:f3e9618b58948f35ecd284284da31e8533391067f02c4ea43d612bbb8c85b281",
+  "file_count": 1329,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:3c8b8155c90316dcb7ead4225542f4b68a6a14a8694f046ea886f81fc610f068"
+  }
+}
