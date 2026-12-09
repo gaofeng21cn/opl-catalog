@@ -24140,13 +24140,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.4",
-      "selected_version": "0.2.8",
-      "published_at": "2026-12-06T00:59:27Z",
-      "archive_bytes": 9153977,
-      "unpacked_bytes": 24910429,
+      "selected_version": "0.2.9",
       "visibility": "public",
       "manifest_path": "packages/applications/travel-passport.json",
-      "manifest_sha256": "sha256:08dbf10ed3fd40ad20d983eb0538375c43ca8f63e95f518c83f2422b51af3e7f",
+      "manifest_sha256": "sha256:703f03acaf90ae0173897da86734f3e391de6405ff9b884a1c76d43d16bfc6fb",
       "payload_path": "packages/payloads/travel-passport-0.2.4.json",
       "payload_sha256": "sha256:7318d8d67370d40dd812b934beb09277dcbfcbd0be8123809ec1852b7d327a34",
       "allowlist_path": "allowlists/travel-passport.json",
@@ -24531,14 +24528,11 @@
         },
         "source_commit": "8c779888382d5e2145f1c6eaf71f4ace8ec58926",
         "v2_release": {
-          "version": "0.2.8",
-          "source_commit": "1a953811d2011c99135eadff1abca01e5dccac62",
-          "payload_manifest_ref": "payloads/travel-passport-0.2.8.json",
-          "payload_sha256": "sha256:017f82b89f9735725c2c30456d3433e0ccc1d3f19e4afaeb0e27c2da1b127147",
-          "icon_ref": "assets/branding/journey-atlas-logo.png",
-          "published_at": "2026-12-06T00:59:27Z",
-          "archive_bytes": 9153977,
-          "unpacked_bytes": 24910429
+          "version": "0.2.9",
+          "source_commit": "dc1a652dfe531eb3e4a9f3df60418e787786d32e",
+          "payload_manifest_ref": "payloads/travel-passport-0.2.9.json",
+          "payload_sha256": "sha256:40ad85161aab2751214da99dfa1a72a0f0f6cafb6c2ccecbf11bf3633aa07078",
+          "icon_ref": "assets/branding/journey-atlas-logo.png"
         }
       },
       "payload": {
