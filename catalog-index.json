@@ -21577,13 +21577,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.3.5",
-      "selected_version": "0.3.16",
-      "published_at": "2026-12-07T00:46:27Z",
-      "archive_bytes": 7643640,
-      "unpacked_bytes": 8912334,
+      "selected_version": "0.3.17",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:2a39ac214b416f03641443c716a99eb4af059b0fc82265394b510fd1f1210b1f",
+      "manifest_sha256": "sha256:13c91770bfad6503c3818f5ab9260dee4f43e963f37f8eadee03c02cb6785cbe",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:cca88a4aaa820eda9418ed323dc103eafe0a14ff5134b90c1c1080ba1dd027b1",
       "allowlist_path": "allowlists/rca.json",
@@ -21911,14 +21908,11 @@
           }
         },
         "v2_release": {
-          "version": "0.3.16",
-          "source_commit": "f3a16a3df64c47d2649861014b99f1dda2b5c251",
-          "payload_manifest_ref": "payloads/rca-0.3.16.json",
-          "payload_sha256": "sha256:503129961ceba571e1a9f88e5247ec5bb685423a6b7867a15baee38f6a7f19e6",
-          "icon_ref": "assets/branding/redcube-ai-logo.png",
-          "published_at": "2026-12-07T00:46:27Z",
-          "archive_bytes": 7643640,
-          "unpacked_bytes": 8912334
+          "version": "0.3.17",
+          "source_commit": "128a96c76ca85624a2b33b9434473b7b42248d1b",
+          "payload_manifest_ref": "payloads/rca-0.3.17.json",
+          "payload_sha256": "sha256:c2852568f5dff33c29294dd9fcf3de88a17f96c967fa375243964be5848c5bc1",
+          "icon_ref": "assets/branding/redcube-ai-logo.png"
         }
       },
       "payload": {
