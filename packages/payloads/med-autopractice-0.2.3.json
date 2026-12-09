@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "med-autopractice",
-  "package_version": "0.2.2",
-  "source_commit": "eb63d9820e083c800571f16e87d220ee81fb9a15",
+  "package_version": "0.2.3",
+  "source_commit": "3468faabdf3d81e70ed19a1a4d4a3913d276e37a",
   "source_repo": "https://github.com/gaofeng21cn/med-autopractice.git",
   "source_root": ".",
-  "archive_sha256": "sha256:b4d102e75993939bfd6aefabf9c2cf749dd8de1bd66fbba3539bdb23cc39164f",
+  "archive_sha256": "sha256:2fdcc0348214d075ee7ea23083162ddab43286ec30b14a9972cc872c296467a2",
   "file_count": 183,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:3ba88e7a06aa0b62149c2b83a17c72f9ea0ef54247677431a953f51005152e39"
+    "digest": "sha256:dcbea09052aede3abe98cfc07bcefc490b8f8ea7a0dcdfb437757aa6ff98dc3f"
   }
 }
