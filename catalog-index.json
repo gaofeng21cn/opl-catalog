@@ -948,7 +948,7 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.10",
-      "selected_version": "0.3.1",
+      "selected_version": "0.3.2",
       "visibility": "authorized_only",
       "public_summary": {
         "owner_source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
@@ -963,7 +963,7 @@
         }
       },
       "manifest_path": "packages/applications/iphone-steward.json",
-      "manifest_sha256": "sha256:b46c8f48ee76af22186ccf4abb17ecf6b536f0b73bae0884d81597e91b97f8a0",
+      "manifest_sha256": "sha256:b0b74261fbecfac52728f6961dc46e3e46feb8a0f8f3763551aae7e9e3bcfdef",
       "payload_path": "packages/payloads/iphone-steward-0.2.10.json",
       "payload_sha256": "sha256:6728c536c65b1eaf1a012096638afc88b1ebb445235605ca152dc019b1dc37eb",
       "allowlist_path": "allowlists/iphone-steward.json",
@@ -1146,10 +1146,10 @@
         "owner_package_manifest_ref": "plugins/iphone-app-steward/opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.3.1",
-          "source_commit": "858c69690e8381810264830b350568d3eb7981ab",
-          "payload_manifest_ref": "payloads/iphone-steward-0.3.1.json",
-          "payload_sha256": "sha256:3a1f5b330193205a90c92982c9d22546414c1d9303d607483d841a0e19a67671"
+          "version": "0.3.2",
+          "source_commit": "ca5c60c8a20d32890b06bd950ad8fa0f7aa2987a",
+          "payload_manifest_ref": "payloads/iphone-steward-0.3.2.json",
+          "payload_sha256": "sha256:dbc72fa4d549f8a00bf0f30e5e64b4e5f319d502347efb604af8d2511a70b16d"
         }
       },
       "payload": {
