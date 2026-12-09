@@ -17818,10 +17818,7 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.2.4",
-      "selected_version": "0.2.13",
-      "published_at": "2026-12-07T00:45:00Z",
-      "archive_bytes": 3130732,
-      "unpacked_bytes": 3545831,
+      "selected_version": "0.2.14",
       "visibility": "authorized_only",
       "public_summary": {
         "owner_source_repo": "https://github.com/gaofeng21cn/opl-capital-compass.git",
@@ -17833,13 +17830,10 @@
         "description_i18n": {
           "zh-CN": "个人投资组合诊断、宏观研判、配置决策，以及经精确授权并由券商回读确认的交易执行。",
           "en-US": "Personal investment portfolio diagnosis, macro judgment, allocation decisions, and exact-owner-authorized trade execution with broker readback."
-        },
-        "published_at": "2026-12-07T00:45:00Z",
-        "archive_bytes": 3130732,
-        "unpacked_bytes": 3545831
+        }
       },
       "manifest_path": "packages/agents/occ.json",
-      "manifest_sha256": "sha256:78a4f4a8b696d5d467d3cf96fd1af2aaa963b68f6e1b7acaf97d7c8fec67e2a1",
+      "manifest_sha256": "sha256:6bb8ab15c12e3fbc79ca87fc3253e9a66b00e9e15edf30aaf05eb0ea4f44c57e",
       "payload_path": "packages/payloads/occ-0.2.4.json",
       "payload_sha256": "sha256:b6b30098626d845801d1605255e8fa0ea866772a97fa098f7912a3a3453bcc89",
       "allowlist_path": "allowlists/occ.json",
@@ -18030,13 +18024,10 @@
           }
         },
         "v2_release": {
-          "version": "0.2.13",
-          "source_commit": "afbeb22454045b254565d664fddbdffaa7ed105b",
-          "payload_manifest_ref": "payloads/occ-0.2.13.json",
-          "payload_sha256": "sha256:4942c53754499d7b5aacbdf9cc301b0362cb41e220bca94484763ed43d0c8fe4",
-          "published_at": "2026-12-07T00:45:00Z",
-          "archive_bytes": 3130732,
-          "unpacked_bytes": 3545831
+          "version": "0.2.14",
+          "source_commit": "d5a9b2c59e66f90dd8fc915ade6a1c743379b2d8",
+          "payload_manifest_ref": "payloads/occ-0.2.14.json",
+          "payload_sha256": "sha256:a6fb50bc5c79000e2629cc899df569ef9a1c27c304b68345cc0294f26c6ef20f"
         }
       },
       "payload": {
