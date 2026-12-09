@@ -23395,13 +23395,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.11",
-      "selected_version": "0.2.16",
-      "published_at": "2026-12-06T00:56:52Z",
-      "archive_bytes": 530486,
-      "unpacked_bytes": 900860,
+      "selected_version": "0.2.17",
       "visibility": "public",
       "manifest_path": "packages/applications/rednote-steward.json",
-      "manifest_sha256": "sha256:3d8a23245a1bca5e2892432dc45435f4064bd5062b85c75b912e001b3b609328",
+      "manifest_sha256": "sha256:7d14add87fca67f05e24a0c3aeeb8fa16ba97fdca77d9b74f5cac84fa2fa8207",
       "payload_path": "packages/payloads/rednote-steward-0.2.11.json",
       "payload_sha256": "sha256:9bb2f46f2ac35c90650efcd08a068d7603da35dce9f7a9b11ab7e4307e563e2f",
       "allowlist_path": "allowlists/rednote-steward.json",
@@ -23692,14 +23689,11 @@
         "owner_package_manifest_ref": "opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.2.16",
-          "source_commit": "dbf538e958e39df2b9fa8a423c5cf8262e0b1662",
-          "payload_manifest_ref": "payloads/rednote-steward-0.2.16.json",
-          "payload_sha256": "sha256:4609b8072ccfcafb5b3f43cf385b07be46d5209cf637e4cad38a4e461ef9e64e",
-          "icon_ref": "assets/branding/rednote-steward-logo-v2.png",
-          "published_at": "2026-12-06T00:56:52Z",
-          "archive_bytes": 530486,
-          "unpacked_bytes": 900860
+          "version": "0.2.17",
+          "source_commit": "3d5d8da9b8dd9566b9e4a09969a5d166b58bbb23",
+          "payload_manifest_ref": "payloads/rednote-steward-0.2.17.json",
+          "payload_sha256": "sha256:2dc662f9a43e04aa8357ed7c0062188a709aabe51a8880b2994973dce7337aff",
+          "icon_ref": "assets/branding/rednote-steward-logo-v2.png"
         }
       },
       "payload": {
