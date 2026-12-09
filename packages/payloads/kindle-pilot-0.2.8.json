@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "kindle-pilot",
+  "package_version": "0.2.8",
+  "source_commit": "235bdfa304b9d76abb7f046f003740702eda5043",
+  "source_repo": "https://github.com/gaofeng21cn/kindle-pilot.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:aea8af778eec3207d7adb4de89df783b070b2c7bccca8120c6e11daa34310c59",
+  "file_count": 72,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:c4a5a5aaa97e651975bf4beaf82063beb68a453752f7c8efb16f1d2c4bcb66d0"
+  }
+}
