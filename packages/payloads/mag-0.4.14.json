@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "mag",
-  "package_version": "0.4.13",
-  "source_commit": "aded7cd93f50ef281c314128bcc24d2e591268fd",
+  "package_version": "0.4.14",
+  "source_commit": "46d0ad1b50f300ab5cdebd8257fab9b47dc9809c",
   "source_repo": "https://github.com/gaofeng21cn/med-autogrant.git",
   "source_root": ".",
-  "archive_sha256": "sha256:c5b44c29420f67d3c1df7f259927c61f491d289b0226de8ff21a61271e7b88dc",
+  "archive_sha256": "sha256:5d69b37c43620e976a62846def725cbf5f3f3603c85732ab6af29e4e43dfd226",
   "file_count": 293,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:10f4f532fe7a805d4d79f19e077c3093aecc90493c917ded6bad60edc42eb5df"
+    "digest": "sha256:66c937342f4bcf6859ba0460d6c903fb1228705ca78411994ab419e0185a7152"
   }
 }

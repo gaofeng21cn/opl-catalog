@@ -6929,13 +6929,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.4",
-      "selected_version": "0.4.13",
-      "published_at": "2026-12-07T00:37:49Z",
-      "archive_bytes": 6765421,
-      "unpacked_bytes": 8347189,
+      "selected_version": "0.4.14",
       "visibility": "public",
       "manifest_path": "packages/agents/mag.json",
-      "manifest_sha256": "sha256:5ebc1c1506c2121cf308dbb1f806bdaab0f0419c99f8abe1687c81a9e5b40020",
+      "manifest_sha256": "sha256:27437174eaf2dbdb85f8d24bd7f0c38c371daf98508b97b8893899f481a855ee",
       "payload_path": "packages/payloads/mag-0.4.4.json",
       "payload_sha256": "sha256:c45eed485539fa53db1280e60d90b4d4886671761fc3449b2845bf87388f586e",
       "allowlist_path": "allowlists/mag.json",
@@ -7246,14 +7243,11 @@
           }
         },
         "v2_release": {
-          "version": "0.4.13",
-          "source_commit": "aded7cd93f50ef281c314128bcc24d2e591268fd",
-          "payload_manifest_ref": "payloads/mag-0.4.13.json",
-          "payload_sha256": "sha256:4096b793c8db8368c973c38b6ff66f085e9953e307e64fa96fc93d82ecd5ccd0",
-          "icon_ref": "assets/branding/medautogrant-logo.png",
-          "published_at": "2026-12-07T00:37:49Z",
-          "archive_bytes": 6765421,
-          "unpacked_bytes": 8347189
+          "version": "0.4.14",
+          "source_commit": "46d0ad1b50f300ab5cdebd8257fab9b47dc9809c",
+          "payload_manifest_ref": "payloads/mag-0.4.14.json",
+          "payload_sha256": "sha256:78ec85d58f62f0d702db7072649be37f1d431751b05ec21fcc6e4abbec6d98d0",
+          "icon_ref": "assets/branding/medautogrant-logo.png"
         }
       },
       "payload": {
