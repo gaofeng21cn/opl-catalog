@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "photo-steward",
+  "package_version": "0.4.23",
+  "source_commit": "8ab1cd32bc4755d79243a2a50f13bcc06b5accbf",
+  "source_repo": "https://github.com/gaofeng21cn/photo-steward.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:d336b64209d625f1cd0a7c97f5616a72113a33765ab1c8d0d596ae78a0cb0fa7",
+  "file_count": 124,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:1fbd88661b4a984ac6f0dd6016666a882f3ba04e3b2528ca2167bcb99e0bcde4"
+  }
+}
