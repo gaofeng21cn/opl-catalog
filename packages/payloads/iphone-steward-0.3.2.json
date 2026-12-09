@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "iphone-steward",
+  "package_version": "0.3.2",
+  "source_commit": "ca5c60c8a20d32890b06bd950ad8fa0f7aa2987a",
+  "source_repo": "https://github.com/gaofeng21cn/iphone-steward.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:6c4ffe78cac33fdf268faebdacc7ebab8223fb139ad3ff10a28977d8e1a65e3a",
+  "file_count": 47,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:3795fb5c56e649fc01472725b0b4aecd0db59940ddab82b25b37b419815357c5"
+  }
+}
