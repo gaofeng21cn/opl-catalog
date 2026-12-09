@@ -6929,10 +6929,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.4",
-      "selected_version": "0.4.14",
+      "selected_version": "0.4.15",
       "visibility": "public",
       "manifest_path": "packages/agents/mag.json",
-      "manifest_sha256": "sha256:27437174eaf2dbdb85f8d24bd7f0c38c371daf98508b97b8893899f481a855ee",
+      "manifest_sha256": "sha256:ba9d58d3502ada94572678c6939acbfaf5fb333d016763544343194ad238f8db",
       "payload_path": "packages/payloads/mag-0.4.4.json",
       "payload_sha256": "sha256:c45eed485539fa53db1280e60d90b4d4886671761fc3449b2845bf87388f586e",
       "allowlist_path": "allowlists/mag.json",
@@ -7243,10 +7243,10 @@
           }
         },
         "v2_release": {
-          "version": "0.4.14",
-          "source_commit": "46d0ad1b50f300ab5cdebd8257fab9b47dc9809c",
-          "payload_manifest_ref": "payloads/mag-0.4.14.json",
-          "payload_sha256": "sha256:78ec85d58f62f0d702db7072649be37f1d431751b05ec21fcc6e4abbec6d98d0",
+          "version": "0.4.15",
+          "source_commit": "f7cae0d3ec797ea89b8eb0d7bfe99beac7c2760c",
+          "payload_manifest_ref": "payloads/mag-0.4.15.json",
+          "payload_sha256": "sha256:c171f100b3f79f6c866a66fe5592c09f1d28f63a1fabc200fc96d2da8cfdf773",
           "icon_ref": "assets/branding/medautogrant-logo.png"
         }
       },
