@@ -6926,7 +6926,7 @@
       "selected_version": "0.4.15",
       "visibility": "public",
       "manifest_path": "packages/agents/mag.json",
-      "manifest_sha256": "sha256:ba9d58d3502ada94572678c6939acbfaf5fb333d016763544343194ad238f8db",
+      "manifest_sha256": "sha256:f07a12006c14fdbdbbf325d2289c5cc9f921a694a202d8a7645cc7c8924b5dd0",
       "payload_path": "packages/payloads/mag-0.4.4.json",
       "payload_sha256": "sha256:c45eed485539fa53db1280e60d90b4d4886671761fc3449b2845bf87388f586e",
       "allowlist_path": "allowlists/mag.json",
@@ -6948,6 +6948,7 @@
             "en-US": "Medical grant application planning, writing, review, and revision."
           },
           "session_routing_summary_i18n": {
+            "zh-CN": "医学基金申请规划、撰写、评审与修订。",
             "en-US": "Enter the current MAG grant workflow and continue the same funding-call authoring loop."
           },
           "home_shortcuts": [

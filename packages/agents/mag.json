@@ -15,6 +15,7 @@
       "en-US": "Medical grant application planning, writing, review, and revision."
     },
     "session_routing_summary_i18n": {
+      "zh-CN": "医学基金申请规划、撰写、评审与修订。",
       "en-US": "Enter the current MAG grant workflow and continue the same funding-call authoring loop."
     },
     "home_shortcuts": [
