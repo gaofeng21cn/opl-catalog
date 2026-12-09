@@ -16560,13 +16560,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.3",
-      "selected_version": "0.4.13",
-      "published_at": "2026-12-06T00:33:58Z",
-      "archive_bytes": 4543916,
-      "unpacked_bytes": 5157846,
+      "selected_version": "0.4.14",
       "visibility": "public",
       "manifest_path": "packages/agents/obf.json",
-      "manifest_sha256": "sha256:f005eb73733e6bc8f067450ecf7704e1d5c894b64bfc462955056aa033fbeaf9",
+      "manifest_sha256": "sha256:6a08f2a397dd03049a2dfbb095d8066e0284551b9ff10d572f5e9c7f2ffea50a",
       "payload_path": "packages/payloads/obf-0.4.3.json",
       "payload_sha256": "sha256:7c61f2cd6b89f8b5ba52183943656462da9074cb17de919a0e408f0d27a03bce",
       "allowlist_path": "allowlists/obf.json",
@@ -16837,14 +16834,11 @@
           }
         },
         "v2_release": {
-          "version": "0.4.13",
-          "source_commit": "42993a12fb6308462469fc27dfdac4e841f24af8",
-          "payload_manifest_ref": "payloads/obf-0.4.13.json",
-          "payload_sha256": "sha256:21e998856584d3d038e1a7f8ae86c79367a262a34143b4fa720b07ac81c6f1c2",
-          "icon_ref": "assets/branding/opl-bookforge-logo.png",
-          "published_at": "2026-12-06T00:33:58Z",
-          "archive_bytes": 4543916,
-          "unpacked_bytes": 5157846
+          "version": "0.4.14",
+          "source_commit": "74097537d9428c41d12dd92cb55ace7ca7c187a2",
+          "payload_manifest_ref": "payloads/obf-0.4.14.json",
+          "payload_sha256": "sha256:69a47cc866ae0c09cc038299dd0cd0ccb927fde079db9057341e541927200019",
+          "icon_ref": "assets/branding/opl-bookforge-logo.png"
         }
       },
       "payload": {
