@@ -24,10 +24,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.1.3",
-      "selected_version": "0.2.0",
+      "selected_version": "0.2.1",
       "visibility": "public",
       "manifest_path": "packages/applications/agent-old-photo-workflow.json",
-      "manifest_sha256": "sha256:ae1ddd83bb5947513af07cdbe64c13ca6c64b0cadb8465f80b5cce3c5fd6e3b8",
+      "manifest_sha256": "sha256:da74fd581a1da00906f030a04af702574600003fff23b82fbefd4e8b42448059",
       "payload_path": "packages/payloads/agent-old-photo-workflow-0.1.3.json",
       "payload_sha256": "sha256:8a19abd5ae22a0931f3a9abdd9b194a7e031695afa7f17e46f576c87e255ed31",
       "allowlist_path": "allowlists/agent-old-photo-workflow.json",
@@ -189,10 +189,10 @@
         "owner_package_manifest_ref": "opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.2.0",
-          "source_commit": "148d04552fe6d2f74dfb906205d4d0e9c16950ee",
-          "payload_manifest_ref": "payloads/agent-old-photo-workflow-0.2.0.json",
-          "payload_sha256": "sha256:cb770886a2b6a91258d68823fb5b3018270004c4ab8971e52ccbb003bdaf4743",
+          "version": "0.2.1",
+          "source_commit": "1f62eca210046dd32f374bb85e240b8b1bc495a9",
+          "payload_manifest_ref": "payloads/agent-old-photo-workflow-0.2.1.json",
+          "payload_sha256": "sha256:c088b0fd2f8d2c77e37f94713fe662f27123ce7932b374e4e2ed5f2664d308e6",
           "icon_ref": "assets/branding/agent-old-photo-workflow-logo.png"
         }
       },
