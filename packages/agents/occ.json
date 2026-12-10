@@ -12,12 +12,12 @@
       "en-US": "OPL Capital Compass"
     },
     "description_i18n": {
-      "en-US": "Personal investment portfolio diagnosis, macro judgment, allocation decisions, and exact-owner-authorized trade execution with broker readback.",
-      "zh-CN": "个人投资组合诊断、宏观研判、配置决策，以及经精确授权并由券商回读确认的交易执行。"
+      "zh-CN": "个人资产组合诊断、金融产品拆解、宏观研判与配置决策。",
+      "en-US": "Personal portfolio diagnosis, financial product analysis, macro judgment, and allocation decisions."
     },
     "session_routing_summary_i18n": {
-      "en-US": "Diagnose a portfolio and form an auditable allocation decision; submit only after exact owner authorization.",
-      "zh-CN": "诊断投资组合并形成可审计的配置决策；仅在本人精确授权后提交订单。"
+      "zh-CN": "结合投资目标与风险约束，拆解金融产品机制、诊断持仓暴露并制定可复盘的配置方案。",
+      "en-US": "Analyze product risk-return mechanics, diagnose portfolio exposure against personal constraints, and form auditable allocation plans."
     },
     "home_shortcuts": [
       {

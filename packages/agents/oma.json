@@ -12,12 +12,12 @@
       "en-US": "OPL Meta Agent"
     },
     "description_i18n": {
-      "en-US": "OPL agent design, review, takeover, and evolution.",
-      "zh-CN": "OPL 智能体的设计、评审、接管与演进。"
+      "zh-CN": "专属智能体与工作流设计、评测诊断、迭代优化与版本管理。",
+      "en-US": "Custom agent and workflow design, benchmark diagnosis, iterative refinement, and release management."
     },
     "session_routing_summary_i18n": {
-      "en-US": "Create, take over, or improve an Agent through OPL Foundry.",
-      "zh-CN": "通过 OPL Foundry 创建、接管或改进智能体。"
+      "zh-CN": "将专业工作方法沉淀为可复用的智能体与技能包，支持评测诊断与持续迭代。",
+      "en-US": "Turn domain workflows into reusable OPL agents and skill packages with benchmark diagnosis and iterative evolution."
     },
     "home_shortcuts": [
       {

@@ -9,11 +9,12 @@
       "en-US": "OPL SlideForge"
     },
     "description_i18n": {
-      "zh-CN": "以图像为核心的视觉内容设计、生成、评审与交付。",
-      "en-US": "Image-first visual content design, generation, review, and delivery."
+      "zh-CN": "学术汇报幻灯片与图文视觉设计、生成、微调与导出。",
+      "en-US": "Presentation decks and visual storytelling design, generation, fine-tuning, and export."
     },
     "session_routing_summary_i18n": {
-      "en-US": "Run the RCA visual-deliverable stages through the OPL-hosted StageRun controller while preserving RCA visual truth and review/export authority."
+      "zh-CN": "将论文、讲稿与大纲转化为演示幻灯片与视觉图文，支持版式微调与多格式导出。",
+      "en-US": "Turn papers, outlines, and notes into presentation decks and visual stories with layout fine-tuning and PPTX/PDF export."
     },
     "home_shortcuts": [
       {

@@ -9,11 +9,12 @@
       "en-US": "OPL Book Forge"
     },
     "description_i18n": {
-      "zh-CN": "长篇书稿规划、写作、修订与出版交付。",
-      "en-US": "Long-form book planning, writing, revision, and publication delivery."
+      "zh-CN": "专著与长篇书稿大纲规划、章节写作、统稿审校与出版交付。",
+      "en-US": "Long-form book outlining, chapter drafting, editorial review, and publication delivery."
     },
     "session_routing_summary_i18n": {
-      "en-US": "Shape the book storyline, audience promise, argument arc, source map, chapter thesis chain, tone, and editorial constraints."
+      "zh-CN": "规划全书结构与论证脉络，推进分章撰写、体例统稿与出版排版交付。",
+      "en-US": "Plan book structure and argument arc, draft chapters, unify style, and prepare publication deliverables."
     },
     "home_shortcuts": [
       {

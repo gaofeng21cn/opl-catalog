@@ -16,12 +16,12 @@
       "en-US": "Med Auto Practice"
     },
     "description_i18n": {
-      "zh-CN": "医生主导的临床工作智能体，支持病历结构化、医嘱协作和医院系统适配。",
-      "en-US": "A clinician-directed agent for structured records, order review and hospital system integration."
+      "zh-CN": "临床病历结构化整理、循证医嘱核对与医院系统协同。",
+      "en-US": "Structured clinical record organization, evidence-based order review, and hospital system integration."
     },
     "session_routing_summary_i18n": {
-      "zh-CN": "告诉 MAP 想完成哪项临床工作。它可以整理已有病历、恢复待审任务，或检查本院配置并协助验证所需的系统操作。",
-      "en-US": "Tell MAP what you want to do. It can structure records you have, resume a task under review, or check your site configuration and help verify the operation you need."
+      "zh-CN": "整理临床病历文书、核对诊疗指南与医嘱，并协助适配医院信息系统。",
+      "en-US": "Structure clinical records, review orders against guidelines, and verify hospital system workflows."
     },
     "home_shortcuts": [],
     "software_type": "agent",

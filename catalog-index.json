@@ -6613,7 +6613,7 @@
       "selected_version": "0.4.16",
       "visibility": "public",
       "manifest_path": "packages/agents/mag.json",
-      "manifest_sha256": "sha256:46d5e70ea4cc28c34736985e366b2dd326ab40b054c84ad3bf661d06fa318749",
+      "manifest_sha256": "sha256:8b8087271dd97efb357fc1e18a6a5ae5f15e2a468d49f31346a73c0c9a760b03",
       "payload_path": "packages/payloads/mag-0.4.4.json",
       "payload_sha256": "sha256:c45eed485539fa53db1280e60d90b4d4886671761fc3449b2845bf87388f586e",
       "allowlist_path": "allowlists/mag.json",
@@ -6631,12 +6631,12 @@
             "en-US": "Med Auto Grant"
           },
           "description_i18n": {
-            "zh-CN": "医学基金申请规划、撰写、评审与修订。",
-            "en-US": "Medical grant application planning, writing, review, and revision."
+            "zh-CN": "医学基金立项规划、标书撰写、模拟评审与打磨修订。",
+            "en-US": "Medical grant planning, proposal writing, mock review, and iterative revision."
           },
           "session_routing_summary_i18n": {
-            "zh-CN": "医学基金申请规划、撰写、评审与修订。",
-            "en-US": "Enter the current MAG grant workflow and continue the same funding-call authoring loop."
+            "zh-CN": "梳理申报指南与立项策略，撰写、审校并打磨基金标书。",
+            "en-US": "Analyze funding calls, frame grant strategy, and draft, critique, and refine proposals."
           },
           "home_shortcuts": [
             {
@@ -8556,7 +8556,7 @@
       "selected_version": "0.3.15",
       "visibility": "public",
       "manifest_path": "packages/agents/mas.json",
-      "manifest_sha256": "sha256:3d02c3b7f0902af19f8f0d1e16370c54e2bdf39a75a73c7d278eb6d67ea3a170",
+      "manifest_sha256": "sha256:794df182526df4eab0e0e993cd3225c4913d7038fbd96ba0b06f6cccc1ab7d63",
       "payload_path": "packages/payloads/mas-0.3.3.json",
       "payload_sha256": "sha256:b0444b5cd5078dc4d57c927a0201c94b3cfa2d61fdcdfb848fc9e5d8d82b0adc",
       "allowlist_path": "allowlists/mas.json",
@@ -8573,12 +8573,12 @@
             "en-US": "Med Auto Science"
           },
           "description_i18n": {
-            "zh-CN": "医学研究选题、文献分析、数据分析、论文写作、审稿、返修与投稿。",
-            "en-US": "Medical research planning, literature review, data analysis, manuscript writing, peer review, revision, and submission."
+            "zh-CN": "医学研究选题、文献分析、统计绘图、论文写作与审稿投稿。",
+            "en-US": "Medical research planning, literature analysis, statistical figures, manuscript writing, and submission."
           },
           "session_routing_summary_i18n": {
-            "zh-CN": "科研、论文、数据分析、审稿、返修和投稿",
-            "en-US": "research, papers, data analysis, peer review, revision, and submission"
+            "zh-CN": "规划课题方向，完成文献综述、统计绘图、论文撰写与审稿返修。",
+            "en-US": "Plan medical studies, synthesize literature, build statistical figures, draft manuscripts, and handle revisions."
           },
           "home_shortcuts": [
             {
@@ -12077,7 +12077,7 @@
       "selected_version": "0.6.2",
       "visibility": "public",
       "manifest_path": "packages/agents/med-autocast.json",
-      "manifest_sha256": "sha256:fa93bc600ccfc011be78a04bd4a7d3b704f1cdf9cfa2e5c3cd72b0e81d713465",
+      "manifest_sha256": "sha256:8f5e3af4ea8b94666a636ec5dd348e78b4475954a104daa2c05ddc4d21825c49",
       "payload_path": "packages/payloads/med-autocast-0.3.23.json",
       "payload_sha256": "sha256:6f9a9d57f55fb5317e3f9684c31ce8b22827483282b7a2270085c265b4d0b056",
       "allowlist_path": "allowlists/med-autocast.json",
@@ -12159,12 +12159,12 @@
             "en-US": "Med Auto Cast"
           },
           "description_i18n": {
-            "zh-CN": "医学科普动画规划、制作、视听复核与可复用素材保管。",
-            "en-US": "Medical education animation planning, production, audiovisual review, and reusable element curation."
+            "zh-CN": "循证医学科普脚本策划、分镜设计、配音动画制作与视听审校。",
+            "en-US": "Evidence-based medical video scripting, storyboarding, narrated animation production, and audiovisual review."
           },
           "session_routing_summary_i18n": {
-            "en-US": "Plan evidence-based medical education animations, direct their stories, review audiovisual quality, and preserve reusable visual, code, motion, and audio elements.",
-            "zh-CN": "规划循证医学科普动画，设计叙事与镜头，复核视听质量并保管可复用图像、代码、动作与声音。"
+            "zh-CN": "梳理循证医学要点，编写通俗脚本与分镜，合成配音动画并完成视听审校。",
+            "en-US": "Synthesize clinical evidence into plain-language scripts and storyboards, render narrated animations, and review audiovisual quality."
           },
           "home_shortcuts": [
             {
@@ -14954,7 +14954,7 @@
       "selected_version": "0.2.3",
       "visibility": "public",
       "manifest_path": "packages/agents/med-autopractice.json",
-      "manifest_sha256": "sha256:767877be0a20d6c68298f2eb8d38c7dd0263be2a4ffec493c403922ee026b517",
+      "manifest_sha256": "sha256:f20731f21e8bd0a40afac469ca8cc5e473d7c981d855c7bb6668c39f1a792e6d",
       "payload_path": "packages/payloads/med-autopractice-0.1.7.json",
       "payload_sha256": "sha256:bb76b9f929add5cd0678baeb5aa9b99f60c00fe82c7b2f62d032702ab20a3ae0",
       "allowlist_path": "allowlists/med-autopractice.json",
@@ -14977,12 +14977,12 @@
             "en-US": "Med Auto Practice"
           },
           "description_i18n": {
-            "zh-CN": "医生主导的临床工作智能体，支持病历结构化、医嘱协作和医院系统适配。",
-            "en-US": "A clinician-directed agent for structured records, order review and hospital system integration."
+            "zh-CN": "临床病历结构化整理、循证医嘱核对与医院系统协同。",
+            "en-US": "Structured clinical record organization, evidence-based order review, and hospital system integration."
           },
           "session_routing_summary_i18n": {
-            "zh-CN": "告诉 MAP 想完成哪项临床工作。它可以整理已有病历、恢复待审任务，或检查本院配置并协助验证所需的系统操作。",
-            "en-US": "Tell MAP what you want to do. It can structure records you have, resume a task under review, or check your site configuration and help verify the operation you need."
+            "zh-CN": "整理临床病历文书、核对诊疗指南与医嘱，并协助适配医院信息系统。",
+            "en-US": "Structure clinical records, review orders against guidelines, and verify hospital system workflows."
           },
           "home_shortcuts": [],
           "software_type": "agent",
@@ -16246,7 +16246,7 @@
       "selected_version": "0.4.14",
       "visibility": "public",
       "manifest_path": "packages/agents/obf.json",
-      "manifest_sha256": "sha256:6a08f2a397dd03049a2dfbb095d8066e0284551b9ff10d572f5e9c7f2ffea50a",
+      "manifest_sha256": "sha256:48e8f98b8b7d2147af99e7c105462a4eec35ba3b8bd1b9402bc5b548bd9d7216",
       "payload_path": "packages/payloads/obf-0.4.3.json",
       "payload_sha256": "sha256:7c61f2cd6b89f8b5ba52183943656462da9074cb17de919a0e408f0d27a03bce",
       "allowlist_path": "allowlists/obf.json",
@@ -16262,11 +16262,12 @@
             "en-US": "OPL Book Forge"
           },
           "description_i18n": {
-            "zh-CN": "长篇书稿规划、写作、修订与出版交付。",
-            "en-US": "Long-form book planning, writing, revision, and publication delivery."
+            "zh-CN": "专著与长篇书稿大纲规划、章节写作、统稿审校与出版交付。",
+            "en-US": "Long-form book outlining, chapter drafting, editorial review, and publication delivery."
           },
           "session_routing_summary_i18n": {
-            "en-US": "Shape the book storyline, audience promise, argument arc, source map, chapter thesis chain, tone, and editorial constraints."
+            "zh-CN": "规划全书结构与论证脉络，推进分章撰写、体例统稿与出版排版交付。",
+            "en-US": "Plan book structure and argument arc, draft chapters, unify style, and prepare publication deliverables."
           },
           "home_shortcuts": [
             {
@@ -17511,12 +17512,12 @@
           "en-US": "OPL Capital Compass"
         },
         "description_i18n": {
-          "zh-CN": "个人投资组合诊断、宏观研判、配置决策，以及经精确授权并由券商回读确认的交易执行。",
-          "en-US": "Personal investment portfolio diagnosis, macro judgment, allocation decisions, and exact-owner-authorized trade execution with broker readback."
+          "zh-CN": "个人资产组合诊断、金融产品拆解、宏观研判与配置决策。",
+          "en-US": "Personal portfolio diagnosis, financial product analysis, macro judgment, and allocation decisions."
         }
       },
       "manifest_path": "packages/agents/occ.json",
-      "manifest_sha256": "sha256:6bb8ab15c12e3fbc79ca87fc3253e9a66b00e9e15edf30aaf05eb0ea4f44c57e",
+      "manifest_sha256": "sha256:c57e98d0a02f8e6c68770df60b14f85e02a67e593b5a1fed5da76f0358e70a6e",
       "payload_path": "packages/payloads/occ-0.2.4.json",
       "payload_sha256": "sha256:b6b30098626d845801d1605255e8fa0ea866772a97fa098f7912a3a3453bcc89",
       "allowlist_path": "allowlists/occ.json",
@@ -17535,12 +17536,12 @@
             "en-US": "OPL Capital Compass"
           },
           "description_i18n": {
-            "en-US": "Personal investment portfolio diagnosis, macro judgment, allocation decisions, and exact-owner-authorized trade execution with broker readback.",
-            "zh-CN": "个人投资组合诊断、宏观研判、配置决策，以及经精确授权并由券商回读确认的交易执行。"
+            "zh-CN": "个人资产组合诊断、金融产品拆解、宏观研判与配置决策。",
+            "en-US": "Personal portfolio diagnosis, financial product analysis, macro judgment, and allocation decisions."
           },
           "session_routing_summary_i18n": {
-            "en-US": "Diagnose a portfolio and form an auditable allocation decision; submit only after exact owner authorization.",
-            "zh-CN": "诊断投资组合并形成可审计的配置决策；仅在本人精确授权后提交订单。"
+            "zh-CN": "结合投资目标与风险约束，拆解金融产品机制、诊断持仓暴露并制定可复盘的配置方案。",
+            "en-US": "Analyze product risk-return mechanics, diagnose portfolio exposure against personal constraints, and form auditable allocation plans."
           },
           "home_shortcuts": [
             {
@@ -18523,7 +18524,7 @@
       "selected_version": "0.4.25",
       "visibility": "public",
       "manifest_path": "packages/agents/oma.json",
-      "manifest_sha256": "sha256:1631d3c7812729fc30c4c091e007a3afb242cf9082df769f9bb7d50b27a2bdc7",
+      "manifest_sha256": "sha256:535026f147f8d2471b9b42d649a58b7aae497d1931c98b4f9b0c46d02115b5e6",
       "payload_path": "packages/payloads/oma-0.4.15.json",
       "payload_sha256": "sha256:bfeab4ee9c9d88cb17edc0c294541e46812cac57b184a96ef71c0acdfcd8681d",
       "allowlist_path": "allowlists/oma.json",
@@ -18542,12 +18543,12 @@
             "en-US": "OPL Meta Agent"
           },
           "description_i18n": {
-            "en-US": "OPL agent design, review, takeover, and evolution.",
-            "zh-CN": "OPL 智能体的设计、评审、接管与演进。"
+            "zh-CN": "专属智能体与工作流设计、评测诊断、迭代优化与版本管理。",
+            "en-US": "Custom agent and workflow design, benchmark diagnosis, iterative refinement, and release management."
           },
           "session_routing_summary_i18n": {
-            "en-US": "Create, take over, or improve an Agent through OPL Foundry.",
-            "zh-CN": "通过 OPL Foundry 创建、接管或改进智能体。"
+            "zh-CN": "将专业工作方法沉淀为可复用的智能体与技能包，支持评测诊断与持续迭代。",
+            "en-US": "Turn domain workflows into reusable OPL agents and skill packages with benchmark diagnosis and iterative evolution."
           },
           "home_shortcuts": [
             {
@@ -21310,7 +21311,7 @@
       "selected_version": "0.3.19",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:aec4f7834d8952a96cc704b012c2c5a310fa03a4896315253de74d8f26945341",
+      "manifest_sha256": "sha256:e2dd30dea2b4506e6ad955eeb3b209f514a5a1ad316c3ee4251610918d3cc410",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:bd49970c135b655f5c7a543d5381293339ae4cf0f4c9d74c817063ea507b0291",
       "allowlist_path": "allowlists/rca.json",
@@ -21326,11 +21327,12 @@
             "en-US": "OPL SlideForge"
           },
           "description_i18n": {
-            "zh-CN": "以图像为核心的视觉内容设计、生成、评审与交付。",
-            "en-US": "Image-first visual content design, generation, review, and delivery."
+            "zh-CN": "学术汇报幻灯片与图文视觉设计、生成、微调与导出。",
+            "en-US": "Presentation decks and visual storytelling design, generation, fine-tuning, and export."
           },
           "session_routing_summary_i18n": {
-            "en-US": "Run the RCA visual-deliverable stages through the OPL-hosted StageRun controller while preserving RCA visual truth and review/export authority."
+            "zh-CN": "将论文、讲稿与大纲转化为演示幻灯片与视觉图文，支持版式微调与多格式导出。",
+            "en-US": "Turn papers, outlines, and notes into presentation decks and visual stories with layout fine-tuning and PPTX/PDF export."
           },
           "home_shortcuts": [
             {
