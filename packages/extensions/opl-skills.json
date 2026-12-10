@@ -1,0 +1,56 @@
+{
+  "surface_kind": "opl_capability_package_manifest.v2",
+  "package_id": "opl-skills",
+  "display_name": "OPL Skills",
+  "publisher": "one-person-lab",
+  "version": "0.1.0",
+  "source": "first_party_owner_projection",
+  "source_repo": "https://github.com/gaofeng21cn/opl-skills.git",
+  "visibility": "public",
+  "package_role": "capability_package",
+  "publication_channel_admission": "admitted",
+  "schema_ref": "one-person-lab/contracts/opl-framework/capability-package-manifest.schema.json",
+  "owner_package_manifest_ref": "opl-package.json",
+  "owner_package_descriptor_ref": "opl-package.json",
+  "presentation": {
+    "display_name_i18n": {
+      "zh-CN": "OPL Skills",
+      "en-US": "OPL Skills"
+    },
+    "description_i18n": {
+      "zh-CN": "可独立安装复用的通用非研发工作流与本机应用适配器技能集合。",
+      "en-US": "Independently reusable non-development workflows and local application adapter skills."
+    },
+    "session_routing_summary_i18n": {
+      "zh-CN": "按需挂载本机磁盘治理、Apple Mail 分拣、学术答辩准备与证据闭环交付技能。",
+      "en-US": "Mount local disk stewardship, Apple Mail triage, academic defense prep, and evidence-bound delivery skills on demand."
+    },
+    "home_shortcuts": [],
+    "software_type": "extension",
+    "icon_ref": "assets/branding/opl-skills-logo.png"
+  },
+  "capability_abi": {
+    "id": "opl-skills.v1",
+    "version": "1.0.0",
+    "compatibility_policy": "same_major"
+  },
+  "exports": {
+    "core_skill_ids": [
+      "academic-defense-prep",
+      "apple-mail",
+      "evidence-bound-closeout",
+      "external-learning-landing",
+      "mac-disk-steward",
+      "mail-triage",
+      "xiaohongshu-repo-scout"
+    ],
+    "core_module_ids": []
+  },
+  "v2_release": {
+    "version": "0.2.0",
+    "source_commit": "73cd843fd85b610a5978b074f0510fbcbecdb6db",
+    "payload_manifest_ref": "payloads/opl-skills-0.2.0.json",
+    "payload_sha256": "sha256:ad95842b6c5797a1f40a86b7f186bebf097d8c0d16f48f55393f569183365e86",
+    "icon_ref": "assets/branding/opl-skills-logo.png"
+  }
+}

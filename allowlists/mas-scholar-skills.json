@@ -6,6 +6,7 @@
   "source_root": ".",
   "paths": [
     ".codex-plugin/plugin.json",
+    "assets/branding/mas-scholar-skills-logo.png",
     "contracts/display-pack-receipt-templates.json",
     "contracts/professional-figure-workflow.schema.json",
     "contracts/publication-layout-profile.schema.json",

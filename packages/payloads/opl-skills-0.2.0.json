@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "opl-skills",
+  "package_version": "0.2.0",
+  "source_commit": "73cd843fd85b610a5978b074f0510fbcbecdb6db",
+  "source_repo": "https://github.com/gaofeng21cn/opl-skills.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:87feec7adfcb996123af6834c897fc03ff8809deb6382668e26b8749500b3ece",
+  "file_count": 52,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:e4fc7607f0017cac64f0d29d57195a61ff40b2ddbd9f344dfa9394913a136334"
+  }
+}
