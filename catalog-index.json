@@ -27,7 +27,7 @@
       "selected_version": "0.2.2",
       "visibility": "public",
       "manifest_path": "packages/applications/agent-old-photo-workflow.json",
-      "manifest_sha256": "sha256:2d28b2f5423b4effcb942aba41b1abc8ade0880a7d60e20cfd5fb9c7db2740f4",
+      "manifest_sha256": "sha256:cddd7c683c3cf28e7eac3d3dfb4d67edfd378828edcf50f651a1d80374321e97",
       "payload_path": "packages/payloads/agent-old-photo-workflow-0.1.3.json",
       "payload_sha256": "sha256:8a19abd5ae22a0931f3a9abdd9b194a7e031695afa7f17e46f576c87e255ed31",
       "allowlist_path": "allowlists/agent-old-photo-workflow.json",
@@ -168,8 +168,8 @@
             "en-US": "OPL Photo Restore"
           },
           "description_i18n": {
-            "zh-CN": "在本地提取、拉正、修复和上色老照片，并审阅原图与各阶段结果。",
-            "en-US": "Extract, rectify, restore, and colorize old photos locally, with reviewable original and stage results."
+            "zh-CN": "支持本地多阶段修复上色与 OPL Image Lab 强身份保持生成修复（Qwen-Image-Edit / FLUX），提供 MCP Apps 阶段对比审阅台。",
+            "en-US": "Local multi-stage photo restoration plus identity-preserving Fleet inference (Qwen-Image-Edit / FLUX) with an MCP Apps comparison workbench."
           },
           "session_routing_summary_i18n": {
             "zh-CN": "通过老照片 CLI 处理明确选择的图片；模型与照片保留在本地工作区。",
@@ -420,7 +420,7 @@
       "selected_version": "0.4.0",
       "visibility": "public",
       "manifest_path": "packages/applications/agent-session-vault.json",
-      "manifest_sha256": "sha256:2dd2a27f664f370108c0ab877919574f635a6fe2e59ac0b0fa91cdb6a8485a3a",
+      "manifest_sha256": "sha256:f7c71975c0919465767ad8897cabe6adb8479a22dcc3adcbf75b815d498a464a",
       "payload_path": "packages/payloads/agent-session-vault-0.1.6.json",
       "payload_sha256": "sha256:65a08083869af8d282bfb0521c58cf3cc16d2f7c859f8fe2878e49d792df9948",
       "allowlist_path": "allowlists/agent-session-vault.json",
@@ -580,8 +580,8 @@
             "en-US": "OPL Session Vault"
           },
           "description_i18n": {
-            "en-US": "Session synchronization, usage analytics, and recoverable Codex archives.",
-            "zh-CN": "同步 Agent 会话统计，管理用量分析与可恢复的 Codex 归档。"
+            "zh-CN": "多节点 Agent 会话无损归档、用量统计与 SQLite FTS5 全文检索（支持按需 MCP 历史排障召回）。",
+            "en-US": "Multi-host Agent session archiving, usage analytics, and incremental SQLite FTS5 full-text recall via stdio MCP."
           },
           "session_routing_summary_i18n": {
             "en-US": "Inspect session analytics, synchronize approved Fleet projections, and review archive plans through the Vault owner.",
@@ -951,7 +951,7 @@
       "selected_version": "0.2.8",
       "visibility": "public",
       "manifest_path": "packages/applications/kindle-pilot.json",
-      "manifest_sha256": "sha256:a5bb801148e9487971c6ba68cf8991e11e06c85a5a39ffc3289702338891de52",
+      "manifest_sha256": "sha256:eca170810c2fa602e647119e58ba9506b3f5a0c7ffbc19eae2f993d28a875471",
       "payload_path": "packages/payloads/kindle-pilot-0.2.3.json",
       "payload_sha256": "sha256:3b35e09d62bb7a39cbe6f02bf0bd8763930d567044810a514156637e821359d5",
       "allowlist_path": "allowlists/kindle-pilot.json",
@@ -1073,8 +1073,8 @@
             "en-US": "Kindle Pilot"
           },
           "description_i18n": {
-            "zh-CN": "由 Agent 协助完成 Kindle 装机、阅读配置与书库维护。",
-            "en-US": "Agent-guided Kindle setup, reading configuration, and library maintenance."
+            "zh-CN": "由 Agent 协助完成 Kindle 装机、2026 Véra 兼容矩阵校验、USB OTA 更新阻断巡检与原生书库维护。",
+            "en-US": "Agent-guided Kindle setup with 2026 Vera compatibility routing, USB OTA blocker safety audits, and native library preservation."
           },
           "session_routing_summary_i18n": {
             "zh-CN": "使用 Kindle Pilot 管理 Kindle，按兼容清单推进并逐项回读设备状态。",
@@ -21000,7 +21000,7 @@
       "selected_version": "0.5.1",
       "visibility": "public",
       "manifest_path": "packages/applications/photo-steward.json",
-      "manifest_sha256": "sha256:e1ead7455d81205533ac30911eb922e9dc36cefa856f67c538f3f9b72194c496",
+      "manifest_sha256": "sha256:897e2335894eb9fa179e0e2ffeca7a5683cb8a64f9b36ab5c919288e1b055caa",
       "payload_path": "packages/payloads/photo-steward-0.4.16.json",
       "payload_sha256": "sha256:c502eac757130fada0b80dc85e68ab8fbef9c2ab093f7a9478426c722e42eac9",
       "allowlist_path": "allowlists/photo-steward.json",
@@ -21186,8 +21186,8 @@
             "en-US": "Photo Steward"
           },
           "description_i18n": {
-            "zh-CN": "以 iCloud Photos 为主源，规划、审阅并执行照片镜像；Agent 与桌面共用同一运行时。",
-            "en-US": "Plan, review, and apply photo mirrors from iCloud Photos through one shared Agent and desktop runtime."
+            "zh-CN": "以 iCloud Photos 为唯一写入真源，支持 Photos.sqlite 水位探测、分片静默巡检与只读 Immich 外部图库联动。",
+            "en-US": "Single-authority iCloud Photos mirroring with Photos.sqlite watermark probing, sharded NAS scrubbing, and read-only Immich External Library presets."
           },
           "session_routing_summary_i18n": {
             "zh-CN": "查看 iCloud 照片镜像状态，审阅镜像计划。",
@@ -23230,7 +23230,7 @@
       "selected_version": "0.2.18",
       "visibility": "public",
       "manifest_path": "packages/applications/rednote-steward.json",
-      "manifest_sha256": "sha256:7f891475e8c5efe9a5f407f8acf3c76d1bfeafffccf468b2eb3ec8d372177d22",
+      "manifest_sha256": "sha256:c596ba19f301fd5744c01e584d7a6a5561c48fc655313917405fafe89258533a",
       "payload_path": "packages/payloads/rednote-steward-0.2.11.json",
       "payload_sha256": "sha256:9bb2f46f2ac35c90650efcd08a068d7603da35dce9f7a9b11ab7e4307e563e2f",
       "allowlist_path": "allowlists/rednote-steward.json",
@@ -23500,8 +23500,8 @@
             "en-US": "RedNote Steward"
           },
           "description_i18n": {
-            "zh-CN": "管理小红书图文与视频发布、账号内容资产和中断任务恢复。",
-            "en-US": "Prepare, review and manage Xiaohongshu publications through one local CLI and MCP service."
+            "zh-CN": "面向小红书创作与无人值守发布的浏览器管家，内置 ARIA 语义锚点韧性回退、脱敏漂移快照与频控保护。",
+            "en-US": "Resilient RedNote publishing steward with ARIA semantic selector fallbacks, sanitized DOM drift diagnostics, and rate-limit guards."
           },
           "session_routing_summary_i18n": {
             "zh-CN": "检查发布队列、审阅准确内容、维护已有笔记，并从同一任务恢复执行。",
@@ -23970,7 +23970,7 @@
       "selected_version": "0.2.9",
       "visibility": "public",
       "manifest_path": "packages/applications/travel-passport.json",
-      "manifest_sha256": "sha256:703f03acaf90ae0173897da86734f3e391de6405ff9b884a1c76d43d16bfc6fb",
+      "manifest_sha256": "sha256:a58c34ec0870303adcbdf10e9afdd26ba06f5b5c73a65f41f0c9fb507acccbe3",
       "payload_path": "packages/payloads/travel-passport-0.2.4.json",
       "payload_sha256": "sha256:7318d8d67370d40dd812b934beb09277dcbfcbd0be8123809ec1852b7d327a34",
       "allowlist_path": "allowlists/travel-passport.json",
@@ -24320,8 +24320,8 @@
             "en-US": "Journey Atlas"
           },
           "description_i18n": {
-            "zh-CN": "从旅行记录和 Obsidian 资料生成旅行地图、护照与年度回顾。",
-            "en-US": "Build travel maps, passports, and annual reviews from user-owned records and Obsidian."
+            "zh-CN": "从个人记录、Obsidian 与外部轨迹候选（Flighty / 相册聚类 / 铁航行程）生成旅行地图、护照与 MCP Apps 审阅视图。",
+            "en-US": "Build travel maps, passports, and annual reviews from Obsidian and verified Flighty/Photos/rail candidates with an MCP Apps workbench."
           },
           "session_routing_summary_i18n": {
             "zh-CN": "用 Journey Atlas 读取和维护旅行资料，生成地图并在共享视图中审阅。",

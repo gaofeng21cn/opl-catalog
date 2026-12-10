@@ -115,8 +115,8 @@
       "en-US": "Kindle Pilot"
     },
     "description_i18n": {
-      "zh-CN": "由 Agent 协助完成 Kindle 装机、阅读配置与书库维护。",
-      "en-US": "Agent-guided Kindle setup, reading configuration, and library maintenance."
+      "zh-CN": "由 Agent 协助完成 Kindle 装机、2026 Véra 兼容矩阵校验、USB OTA 更新阻断巡检与原生书库维护。",
+      "en-US": "Agent-guided Kindle setup with 2026 Vera compatibility routing, USB OTA blocker safety audits, and native library preservation."
     },
     "session_routing_summary_i18n": {
       "zh-CN": "使用 Kindle Pilot 管理 Kindle，按兼容清单推进并逐项回读设备状态。",

@@ -134,8 +134,8 @@
       "en-US": "OPL Photo Restore"
     },
     "description_i18n": {
-      "zh-CN": "在本地提取、拉正、修复和上色老照片，并审阅原图与各阶段结果。",
-      "en-US": "Extract, rectify, restore, and colorize old photos locally, with reviewable original and stage results."
+      "zh-CN": "支持本地多阶段修复上色与 OPL Image Lab 强身份保持生成修复（Qwen-Image-Edit / FLUX），提供 MCP Apps 阶段对比审阅台。",
+      "en-US": "Local multi-stage photo restoration plus identity-preserving Fleet inference (Qwen-Image-Edit / FLUX) with an MCP Apps comparison workbench."
     },
     "session_routing_summary_i18n": {
       "zh-CN": "通过老照片 CLI 处理明确选择的图片；模型与照片保留在本地工作区。",

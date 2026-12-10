@@ -263,8 +263,8 @@
       "en-US": "RedNote Steward"
     },
     "description_i18n": {
-      "zh-CN": "管理小红书图文与视频发布、账号内容资产和中断任务恢复。",
-      "en-US": "Prepare, review and manage Xiaohongshu publications through one local CLI and MCP service."
+      "zh-CN": "面向小红书创作与无人值守发布的浏览器管家，内置 ARIA 语义锚点韧性回退、脱敏漂移快照与频控保护。",
+      "en-US": "Resilient RedNote publishing steward with ARIA semantic selector fallbacks, sanitized DOM drift diagnostics, and rate-limit guards."
     },
     "session_routing_summary_i18n": {
       "zh-CN": "检查发布队列、审阅准确内容、维护已有笔记，并从同一任务恢复执行。",

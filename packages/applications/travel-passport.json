@@ -343,8 +343,8 @@
       "en-US": "Journey Atlas"
     },
     "description_i18n": {
-      "zh-CN": "从旅行记录和 Obsidian 资料生成旅行地图、护照与年度回顾。",
-      "en-US": "Build travel maps, passports, and annual reviews from user-owned records and Obsidian."
+      "zh-CN": "从个人记录、Obsidian 与外部轨迹候选（Flighty / 相册聚类 / 铁航行程）生成旅行地图、护照与 MCP Apps 审阅视图。",
+      "en-US": "Build travel maps, passports, and annual reviews from Obsidian and verified Flighty/Photos/rail candidates with an MCP Apps workbench."
     },
     "session_routing_summary_i18n": {
       "zh-CN": "用 Journey Atlas 读取和维护旅行资料，生成地图并在共享视图中审阅。",
