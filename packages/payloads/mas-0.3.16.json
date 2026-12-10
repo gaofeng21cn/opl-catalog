@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "mas",
-  "package_version": "0.3.15",
-  "source_commit": "4edba13a86b676908397b85c14fff3cd84e20626",
+  "package_version": "0.3.16",
+  "source_commit": "bae731b5e4f231c9cde42270f1da5d85f47beb3e",
   "source_repo": "https://github.com/gaofeng21cn/med-autoscience.git",
   "source_root": ".",
-  "archive_sha256": "sha256:9dd953f4bbb91a9068586258b4c9e59adf4eb8797be0d5b5d9035542bc8f8f3a",
+  "archive_sha256": "sha256:d5507259118ec2d8e95bd22e6eaf9f38813c0395accd7941a765e5497c26afdb",
   "file_count": 126,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:c02cac64f49e75dd8e1e98b947877953cdfbe4c9291bef2bf6bc7a60802ad08b"
+    "digest": "sha256:318bb3fd07b9e78b3968e02f11b0e55556143cf29c9c26450baaac0ae85a0918"
   }
 }
