@@ -322,10 +322,10 @@
     }
   },
   "v2_release": {
-    "version": "0.3.19",
-    "source_commit": "4f3ffa14ab8846d42b52e7dce300cad872561b66",
-    "payload_manifest_ref": "payloads/rca-0.3.19.json",
-    "payload_sha256": "sha256:b3becdb6e62df9c3a5010da20a8afae3951d27283cc80bf412e02737607eed39",
+    "version": "0.3.20",
+    "source_commit": "1e1e62184504a1dbb3bf263fd8cd2cc2319b8c54",
+    "payload_manifest_ref": "payloads/rca-0.3.20.json",
+    "payload_sha256": "sha256:f61d79a8237a28f9d77ab2a4a27940ae3dea92a3d669a36d1cf20cc4d0c7438c",
     "icon_ref": "assets/branding/redcube-ai-logo.png"
   }
 }
