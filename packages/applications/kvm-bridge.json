@@ -2,7 +2,7 @@
   "surface_kind": "opl_capability_package_manifest.v2",
   "package_id": "kvm-bridge",
   "display_name": "KVM Bridge",
-  "publisher": "gaofeng21cn",
+  "publisher": "one-person-lab",
   "version": "0.1.0",
   "source": "first_party_owner_projection",
   "source_repo": "https://github.com/gaofeng21cn/kvm-bridge.git",

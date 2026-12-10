@@ -3,7 +3,7 @@
   "package_id": "med-autopractice",
   "display_name": "Med Auto Practice",
   "description": "医生主导的临床工作智能体，支持病历结构化、医嘱协作和医院系统适配。",
-  "publisher": "gaofeng21cn",
+  "publisher": "one-person-lab",
   "version": "0.1.7",
   "source": "first_party_owner_projection",
   "source_repo": "https://github.com/gaofeng21cn/med-autopractice.git",
