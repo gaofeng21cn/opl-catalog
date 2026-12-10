@@ -21169,7 +21169,7 @@
       "selected_version": "0.2.0",
       "visibility": "public",
       "manifest_path": "packages/extensions/opl-skills.json",
-      "manifest_sha256": "sha256:2a31891820be0ea288d8fbe0784977dd9332aad2359b64cdc40ee7b692284cf6",
+      "manifest_sha256": "sha256:1ed97ef4d09d53e403075b6fc6a04a15c1d13a50c20e47d27ff7c79826258a37",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/opl-skills.json",
@@ -21221,6 +21221,17 @@
             "xiaohongshu-repo-scout"
           ],
           "core_module_ids": []
+        },
+        "codex_surface": {
+          "plugin_id": "opl-skills",
+          "codex_default_exposure": false,
+          "configured_codex_plugin_carrier": {
+            "kind": "codex_plugin_manager",
+            "plugin_selector": "opl-skills@opl-skills",
+            "marketplace_source": "gaofeng21cn/opl-skills",
+            "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/opl-skills:latest-stable",
+            "executor_route": "codex_cli"
+          }
         },
         "v2_release": {
           "version": "0.2.0",
