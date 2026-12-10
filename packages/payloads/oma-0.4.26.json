@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "oma",
-  "package_version": "0.4.25",
-  "source_commit": "91114dd3ccd63df241748973e7feb23c2dcbdd90",
+  "package_version": "0.4.26",
+  "source_commit": "4926427d017feb7aa0940619a8b5ea09ea5779b2",
   "source_repo": "https://github.com/gaofeng21cn/opl-meta-agent.git",
   "source_root": ".",
-  "archive_sha256": "sha256:d9a3b75654f1399ade14b02fb6240382e95a352491c90b3e6aed59f24103b181",
+  "archive_sha256": "sha256:88d39108af5f84ad1760fb0065d91eebc45e8b281529d6a4631d1b15dc12e5fc",
   "file_count": 92,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:36dcb415a179d132049f3cd5abb4498bbf0bf2c41f4bde1bbec51fbf02604001"
+    "digest": "sha256:e27f263d4483a11940350f9749ea3f094793e46d4c8724ddf05542bb72a165f4"
   }
 }
