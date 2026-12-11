@@ -305,10 +305,10 @@
     }
   },
   "v2_release": {
-    "version": "0.4.17",
-    "source_commit": "65e887e9a5542e8fc2a809463cca762558be17d1",
-    "payload_manifest_ref": "payloads/mag-0.4.17.json",
-    "payload_sha256": "sha256:64deb9b26366b3ae2c1145ebecd21e8e2d1be82322e39f80895b65f6f35b084e",
+    "version": "0.4.18",
+    "source_commit": "e2605ce42a6aa3a70775da6e03ccff0c22eedc50",
+    "payload_manifest_ref": "payloads/mag-0.4.18.json",
+    "payload_sha256": "sha256:0a950ee4585e94f0b5c1812ef60ebfa53c8463803b1174c8d36a485da4f6143b",
     "icon_ref": "assets/branding/medautogrant-logo.png"
   }
 }
