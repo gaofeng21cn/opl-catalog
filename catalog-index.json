@@ -948,10 +948,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.3",
-      "selected_version": "0.2.8",
+      "selected_version": "0.3.0",
       "visibility": "public",
       "manifest_path": "packages/applications/kindle-pilot.json",
-      "manifest_sha256": "sha256:eca170810c2fa602e647119e58ba9506b3f5a0c7ffbc19eae2f993d28a875471",
+      "manifest_sha256": "sha256:8291d4f991aec2851ab533ab15baa879a2f1c8fd857d768ea146f3a626697824",
       "payload_path": "packages/payloads/kindle-pilot-0.2.3.json",
       "payload_sha256": "sha256:3b35e09d62bb7a39cbe6f02bf0bd8763930d567044810a514156637e821359d5",
       "allowlist_path": "allowlists/kindle-pilot.json",
@@ -1094,10 +1094,10 @@
         "owner_package_manifest_ref": "opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.2.8",
-          "source_commit": "235bdfa304b9d76abb7f046f003740702eda5043",
-          "payload_manifest_ref": "payloads/kindle-pilot-0.2.8.json",
-          "payload_sha256": "sha256:04e36ec93154a327707bea92dd910d57f95c345674fc145ae05ae8ec49b7c7be",
+          "version": "0.3.0",
+          "source_commit": "9bb8140389abd83c9fab537657d5f856dab8ba46",
+          "payload_manifest_ref": "payloads/kindle-pilot-0.3.0.json",
+          "payload_sha256": "sha256:a4ab4fcbf1b9167a1286e479131efbadb42dca9987d613aa3d33dac7a86999cc",
           "icon_ref": "assets/branding/kindle-pilot-logo.png"
         }
       },
