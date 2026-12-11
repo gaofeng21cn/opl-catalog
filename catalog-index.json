@@ -20997,10 +20997,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.4.16",
-      "selected_version": "0.5.1",
+      "selected_version": "0.6.0",
       "visibility": "public",
       "manifest_path": "packages/applications/photo-steward.json",
-      "manifest_sha256": "sha256:897e2335894eb9fa179e0e2ffeca7a5683cb8a64f9b36ab5c919288e1b055caa",
+      "manifest_sha256": "sha256:be3f5b59447ca72166edf4328db1c3a3140975cb12f314e183a539987aa6995c",
       "payload_path": "packages/payloads/photo-steward-0.4.16.json",
       "payload_sha256": "sha256:c502eac757130fada0b80dc85e68ab8fbef9c2ab093f7a9478426c722e42eac9",
       "allowlist_path": "allowlists/photo-steward.json",
@@ -21206,10 +21206,10 @@
         "owner_package_manifest_ref": "plugins/photo-steward/opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.5.1",
-          "source_commit": "4c5bd78c11bd1df6a40c6b7e1eaba56c31466608",
-          "payload_manifest_ref": "payloads/photo-steward-0.5.1.json",
-          "payload_sha256": "sha256:0262518470b04dffe2d2fd0c8dd3b9e9830e3df84d3d0b6390d70c32f8037cac",
+          "version": "0.6.0",
+          "source_commit": "08320ad71b0a95210125666c6c64839f46b99520",
+          "payload_manifest_ref": "payloads/photo-steward-0.6.0.json",
+          "payload_sha256": "sha256:add8d883fc166995c40ded52ca3416bd95ef7f2ba3b5fb8b27c53c144893a34f",
           "icon_ref": "assets/branding/photo-steward-logo.png"
         }
       },
