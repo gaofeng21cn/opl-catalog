@@ -136,10 +136,10 @@
   "owner_package_manifest_ref": "opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.2.8",
-    "source_commit": "235bdfa304b9d76abb7f046f003740702eda5043",
-    "payload_manifest_ref": "payloads/kindle-pilot-0.2.8.json",
-    "payload_sha256": "sha256:04e36ec93154a327707bea92dd910d57f95c345674fc145ae05ae8ec49b7c7be",
+    "version": "0.3.0",
+    "source_commit": "9bb8140389abd83c9fab537657d5f856dab8ba46",
+    "payload_manifest_ref": "payloads/kindle-pilot-0.3.0.json",
+    "payload_sha256": "sha256:a4ab4fcbf1b9167a1286e479131efbadb42dca9987d613aa3d33dac7a86999cc",
     "icon_ref": "assets/branding/kindle-pilot-logo.png"
   }
 }
