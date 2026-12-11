@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "travel-passport",
+  "package_version": "0.4.0",
+  "source_commit": "a815ee712889f02cbf8588b7bfe52940ef23bf48",
+  "source_repo": "https://github.com/gaofeng21cn/journey-atlas.git",
+  "source_root": "plugins/travel-passport",
+  "archive_sha256": "sha256:fd057e41e2c75f4b793fdcf64ed0eac1b385e08101c13b64a30d00161e374a89",
+  "file_count": 153,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:eac07edf0ebb966905bf67bea00d213368c5683fb67fa2ef2e2802742999a54e"
+  }
+}
