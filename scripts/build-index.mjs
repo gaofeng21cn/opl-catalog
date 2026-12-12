@@ -24,6 +24,30 @@ export function sha256Text(text) {
   return `sha256:${crypto.createHash('sha256').update(text, 'utf8').digest('hex')}`;
 }
 
+export function writeTextAtomicSync(targetPath, content) {
+  const dir = path.dirname(targetPath);
+  fs.mkdirSync(dir, { recursive: true });
+  const tmpPath = path.join(
+    dir,
+    `.${path.basename(targetPath)}.${process.pid}.${Date.now()}.${crypto.randomBytes(4).toString('hex')}.tmp`,
+  );
+  let fd = null;
+  try {
+    fd = fs.openSync(tmpPath, 'w', 0o644);
+    fs.writeFileSync(fd, content, 'utf8');
+    fs.fsyncSync(fd);
+    fs.closeSync(fd);
+    fd = null;
+    fs.renameSync(tmpPath, targetPath);
+  } catch (error) {
+    if (fd !== null) {
+      try { fs.closeSync(fd); } catch {}
+    }
+    try { fs.unlinkSync(tmpPath); } catch {}
+    throw error;
+  }
+}
+
 function localizedSummaryText(value) {
   return Object.fromEntries(['zh-CN', 'en-US']
     .filter((locale) => typeof value?.[locale] === 'string' && value[locale].trim())
@@ -208,6 +232,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const { index } = buildCatalogIndex(repoRoot);
   const outPath = path.join(repoRoot, 'catalog-index.json');
-  fs.writeFileSync(outPath, canonicalJson(index), 'utf8');
+  writeTextAtomicSync(outPath, canonicalJson(index));
   console.log(`Built catalog-index.json with ${index.package_count} packages:`, index.counts_by_category);
 }
