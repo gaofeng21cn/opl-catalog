@@ -16248,10 +16248,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.4.3",
-      "selected_version": "0.4.16",
+      "selected_version": "0.4.17",
       "visibility": "public",
       "manifest_path": "packages/agents/obf.json",
-      "manifest_sha256": "sha256:06873e0df5319d0791e5c400707b3887e5d3aaf6dffb1cc0f16c8884b99b046c",
+      "manifest_sha256": "sha256:9d07a58dd53aa2636dc4d2c451a897be08cb34c432c985df31d8411f1b46af43",
       "payload_path": "packages/payloads/obf-0.4.3.json",
       "payload_sha256": "sha256:7c61f2cd6b89f8b5ba52183943656462da9074cb17de919a0e408f0d27a03bce",
       "allowlist_path": "allowlists/obf.json",
@@ -16523,10 +16523,10 @@
           }
         },
         "v2_release": {
-          "version": "0.4.16",
-          "source_commit": "4129feae23a75df1c7246536aaf534958b018b1f",
-          "payload_manifest_ref": "payloads/obf-0.4.16.json",
-          "payload_sha256": "sha256:df7cc96e23d48c1a4950904298713c749cf8995960eb41ab96b30b2938e7f135",
+          "version": "0.4.17",
+          "source_commit": "f9821d90020ad8d74f5ee7c67b499015a6711eed",
+          "payload_manifest_ref": "payloads/obf-0.4.17.json",
+          "payload_sha256": "sha256:07e120c8f12d5dff132757abea63fedfab95d2cf3fbb3f8645f25753ce1a4174",
           "icon_ref": "assets/branding/opl-bookforge-logo.png"
         }
       },
