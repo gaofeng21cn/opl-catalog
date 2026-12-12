@@ -322,10 +322,10 @@
     }
   },
   "v2_release": {
-    "version": "0.5.0",
-    "source_commit": "44cd68015c3b65519f98b85ca160f2f2b74e9255",
-    "payload_manifest_ref": "payloads/rca-0.5.0.json",
-    "payload_sha256": "sha256:f76c56d9a266982c655721bc20197cdf986d9d001743716741b8322f050a4960",
+    "version": "0.5.1",
+    "source_commit": "6c05f700186328b464266c77fc5c73b505d5083b",
+    "payload_manifest_ref": "payloads/rca-0.5.1.json",
+    "payload_sha256": "sha256:493e8103894b6423f110ebc0307877c53aa33e712c61febf9aab22ac29b7489a",
     "icon_ref": "assets/branding/opl-slideforge-logo.png"
   }
 }
