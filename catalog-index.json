@@ -1514,7 +1514,7 @@
       "selected_version": "0.1.1",
       "visibility": "public",
       "manifest_path": "packages/applications/kvm-bridge.json",
-      "manifest_sha256": "sha256:98ceda4a8b905344071a564aeac4e86e82b6561270e9e41519c08bffa70d9cd9",
+      "manifest_sha256": "sha256:89a882266d49ba353e2179c72e60ab9aa0dc5ccce6c5d8dca2832779fec38e59",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
@@ -1573,7 +1573,7 @@
           "version": "0.1.1",
           "source_commit": "01b54e1805c85bf72385df62505b78933c4c6367",
           "payload_manifest_ref": "payloads/kvm-bridge-0.1.1.json",
-          "payload_sha256": "sha256:b9bb0bfe6c210b1b6b468698d5ae515f1e6e0b2a3448de1ab11ada9aa1329399",
+          "payload_sha256": "sha256:bd67a86c31e6165e014129a9d259e209c2a5348398fecee813c1e03b13de7bfa",
           "icon_ref": "assets/branding/kvm-bridge-logo.png"
         }
       },
