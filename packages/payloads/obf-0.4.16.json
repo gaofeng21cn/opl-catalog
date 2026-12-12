@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "obf",
+  "package_version": "0.4.16",
+  "source_commit": "4129feae23a75df1c7246536aaf534958b018b1f",
+  "source_repo": "https://github.com/gaofeng21cn/opl-bookforge.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:dc40dfe7d2fa3285702d811ad20c761b6a6f1d4f04df39c2e92bd4489b7d5d66",
+  "file_count": 137,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:e1fcd6aa16f520b98ec6a54ca0f3f58d2c897f11908cefb9d651f4edd6e9b120"
+  }
+}
