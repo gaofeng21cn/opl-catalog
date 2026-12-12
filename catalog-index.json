@@ -14956,10 +14956,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.1.7",
-      "selected_version": "0.2.5",
+      "selected_version": "0.2.6",
       "visibility": "public",
       "manifest_path": "packages/agents/med-autopractice.json",
-      "manifest_sha256": "sha256:dd2dab2cfb26170826f810c8c2d48518b82c84140834494ae410694c37cb5d7a",
+      "manifest_sha256": "sha256:04255b034a706dcb085033aa30d4a44d632bdf2b2ef960dbe25fd7d1f4f596cd",
       "payload_path": "packages/payloads/med-autopractice-0.1.7.json",
       "payload_sha256": "sha256:bb76b9f929add5cd0678baeb5aa9b99f60c00fe82c7b2f62d032702ab20a3ae0",
       "allowlist_path": "allowlists/med-autopractice.json",
@@ -15250,10 +15250,10 @@
         "owner_package_manifest_ref": "opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.2.5",
-          "source_commit": "bbe21e87a365f969903795c35f1c4754cd19eb46",
-          "payload_manifest_ref": "payloads/med-autopractice-0.2.5.json",
-          "payload_sha256": "sha256:b6a692f513b006203ecb4a39feb98342e4b63929927592179eb08c724db42151",
+          "version": "0.2.6",
+          "source_commit": "cb98bcbc91d0a26c65e9b6bdbc41be7302809871",
+          "payload_manifest_ref": "payloads/med-autopractice-0.2.6.json",
+          "payload_sha256": "sha256:95fc1a4cd7babc439a0f53e03e5fdd787ee0ce3e4d5dcbd323eabb2d56328ef6",
           "icon_ref": "assets/branding/medautopractice-logo.png"
         }
       },
