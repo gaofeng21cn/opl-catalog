@@ -1657,10 +1657,10 @@
       "category": "dependencies",
       "software_type": "dependency",
       "version": "0.2.13",
-      "selected_version": "0.13.0",
+      "selected_version": "0.13.1",
       "visibility": "public",
       "manifest_path": "packages/dependencies/mac-media-assets.json",
-      "manifest_sha256": "sha256:b90aa1140e46ad7205dd6976b61b9df03cd882f6207044e5c83e55a8947d61a6",
+      "manifest_sha256": "sha256:57867ee4b142ee7aec742127d222306fe2a9c396c335fa0263dcc7a90c0ba6f4",
       "payload_path": "packages/payloads/mac-media-assets-0.2.13.json",
       "payload_sha256": "sha256:2f169dd825d839f1e610a70c5991a01194010cee2a7b2d9d6a01b0f53dac2a4c",
       "allowlist_path": "allowlists/mac-media-assets.json",
@@ -2417,10 +2417,10 @@
         "owner_package_descriptor_ref": "opl-package.json",
         "source_manifest_ref": "med-autocast-assets/contracts/opl_capability_package_manifest.json",
         "v2_release": {
-          "version": "0.13.0",
-          "source_commit": "c1fa8d2bb330f5a6a293950a45c3a6194fdcfb19",
-          "payload_manifest_ref": "payloads/mac-media-assets-0.13.0.json",
-          "payload_sha256": "sha256:7d728a8bcea51d794af6e66239d7f14e1dd63b70f334d593dcd5712cfa04b161",
+          "version": "0.13.1",
+          "source_commit": "8e25eb5faf43589237ba6a79f1ac3e7356abdfd6",
+          "payload_manifest_ref": "payloads/mac-media-assets-0.13.1.json",
+          "payload_sha256": "sha256:a1c04f7f7a4b0a6db4e3baf9d8a394bd39008e9b28b980a8dbd73664d805d71a",
           "icon_ref": "assets/branding/mac-media-assets-logo.png"
         }
       },
