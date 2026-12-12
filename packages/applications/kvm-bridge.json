@@ -37,6 +37,17 @@
       "kvm-bridge.v1"
     ]
   },
+  "codex_surface": {
+    "plugin_id": "kvm-bridge",
+    "codex_default_exposure": false,
+    "configured_codex_plugin_carrier": {
+      "kind": "codex_plugin_manager",
+      "plugin_selector": "kvm-bridge@kvm-bridge",
+      "marketplace_source": "gaofeng21cn/kvm-bridge",
+      "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/kvm-bridge:latest-stable",
+      "executor_route": "codex_cli"
+    }
+  },
   "v2_release": {
     "version": "0.1.0",
     "source_commit": "43890a9a3d584658b0e9bd2fed643900878acd91",

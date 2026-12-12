@@ -1517,7 +1517,7 @@
       "unpacked_bytes": 1476871,
       "visibility": "public",
       "manifest_path": "packages/applications/kvm-bridge.json",
-      "manifest_sha256": "sha256:c2a8291852c4ac95480dd40b2a6df87eb0b7ba5bf437ff015caa0753e7623183",
+      "manifest_sha256": "sha256:90628d661ce6948175be50aba6265ee34ea7a71e867a35d4018dd219ed1f071a",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
@@ -1560,6 +1560,17 @@
           "core_module_ids": [
             "kvm-bridge.v1"
           ]
+        },
+        "codex_surface": {
+          "plugin_id": "kvm-bridge",
+          "codex_default_exposure": false,
+          "configured_codex_plugin_carrier": {
+            "kind": "codex_plugin_manager",
+            "plugin_selector": "kvm-bridge@kvm-bridge",
+            "marketplace_source": "gaofeng21cn/kvm-bridge",
+            "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/kvm-bridge:latest-stable",
+            "executor_route": "codex_cli"
+          }
         },
         "v2_release": {
           "version": "0.1.0",
@@ -21311,7 +21322,7 @@
       "selected_version": "0.4.0",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:cf6d47605ef40874b7632554c048b6114a54164384aa8085598fbccbad0a4c05",
+      "manifest_sha256": "sha256:e18e99a354cde04722271a00e24f88c724452d48c2c7b5746122a0f70a5789a9",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:bd49970c135b655f5c7a543d5381293339ae4cf0f4c9d74c817063ea507b0291",
       "allowlist_path": "allowlists/rca.json",
@@ -21351,7 +21362,7 @@
             }
           ],
           "software_type": "agent",
-          "icon_ref": "assets/branding/redcube-ai-logo.png"
+          "icon_ref": "assets/branding/opl-slideforge-logo.png"
         },
         "publisher": "one-person-lab",
         "version": "0.3.5",
