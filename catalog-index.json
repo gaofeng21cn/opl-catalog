@@ -21313,10 +21313,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.3.5",
-      "selected_version": "0.4.0",
+      "selected_version": "0.5.0",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:e18e99a354cde04722271a00e24f88c724452d48c2c7b5746122a0f70a5789a9",
+      "manifest_sha256": "sha256:0f7ed448be30158c9082051cce643bc241604bdd754d1dba3e4365fa02853b63",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:bd49970c135b655f5c7a543d5381293339ae4cf0f4c9d74c817063ea507b0291",
       "allowlist_path": "allowlists/rca.json",
@@ -21645,11 +21645,11 @@
           }
         },
         "v2_release": {
-          "version": "0.4.0",
-          "source_commit": "d09483eab5a06ccd6f1bf8f986b7ea7535e900e5",
-          "payload_manifest_ref": "payloads/rca-0.4.0.json",
-          "payload_sha256": "sha256:b0c0f1f797fe3348f3ff0d6915137e65e01a8ce9f7f3a4995e03d74d85eb8a6a",
-          "icon_ref": "assets/branding/redcube-ai-logo.png"
+          "version": "0.5.0",
+          "source_commit": "44cd68015c3b65519f98b85ca160f2f2b74e9255",
+          "payload_manifest_ref": "payloads/rca-0.5.0.json",
+          "payload_sha256": "sha256:f76c56d9a266982c655721bc20197cdf986d9d001743716741b8322f050a4960",
+          "icon_ref": "assets/branding/opl-slideforge-logo.png"
         }
       },
       "payload": {
