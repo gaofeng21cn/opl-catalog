@@ -284,10 +284,10 @@
   "owner_package_manifest_ref": "opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.2.4",
-    "source_commit": "ce575696e7869bdfa35a242acfc91d2c4bfa99a5",
-    "payload_manifest_ref": "payloads/med-autopractice-0.2.4.json",
-    "payload_sha256": "sha256:c53dcfbce387ce75d1290b7918ba60dd0b27117192b317301a6b05bea42154af",
+    "version": "0.2.5",
+    "source_commit": "bbe21e87a365f969903795c35f1c4754cd19eb46",
+    "payload_manifest_ref": "payloads/med-autopractice-0.2.5.json",
+    "payload_sha256": "sha256:b6a692f513b006203ecb4a39feb98342e4b63929927592179eb08c724db42151",
     "icon_ref": "assets/branding/medautopractice-logo.png"
   }
 }
