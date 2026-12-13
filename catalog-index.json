@@ -417,10 +417,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.1.6",
-      "selected_version": "0.5.3",
+      "selected_version": "0.5.4",
       "visibility": "public",
       "manifest_path": "packages/applications/agent-session-vault.json",
-      "manifest_sha256": "sha256:2d3c8d18ffbbd08995c0b092327876f13c461097a4199600c19491f883df2d36",
+      "manifest_sha256": "sha256:c9e767799a6092acac44811f644454036e70f9fc68fd6dde9b2c5a51f27393a6",
       "payload_path": "packages/payloads/agent-session-vault-0.1.6.json",
       "payload_sha256": "sha256:65a08083869af8d282bfb0521c58cf3cc16d2f7c859f8fe2878e49d792df9948",
       "allowlist_path": "allowlists/agent-session-vault.json",
@@ -601,10 +601,10 @@
         "owner_package_manifest_ref": "opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.5.3",
-          "source_commit": "6c302f280e114dfdf7c3a61a21937e98e830f97e",
-          "payload_manifest_ref": "payloads/agent-session-vault-0.5.3.json",
-          "payload_sha256": "sha256:a7deabd16dfcf0a9462f15d661a5a178ae906ac52890d16c3753656bc57918cd",
+          "version": "0.5.4",
+          "source_commit": "032435b0a0265259174705e48c81bf40639eaa27",
+          "payload_manifest_ref": "payloads/agent-session-vault-0.5.4.json",
+          "payload_sha256": "sha256:52ca7ab8eed611eda15442b5451030ffe72f4334d45df9186bfa3c1013d36aa6",
           "icon_ref": "assets/branding/agent-session-vault-logo.png"
         }
       },
