@@ -1,0 +1,238 @@
+{
+  "surface_kind": "opl_agent_package_manifest.v1",
+  "agent_id": "opl-autocast",
+  "package_id": "opl-autocast",
+  "display_name": "OPL AutoCast",
+  "publisher": "one-person-lab",
+  "version": "0.1.0",
+  "source": "first_party",
+  "visibility": "public",
+  "publication_channel_admission": "admitted",
+  "carrier_source_role": "codex_plugin_default_carrier_not_package_truth",
+  "icon_ref": "assets/branding/opl-autocast-logo.png",
+  "codex_surface": {
+    "plugin_id": "opl-autocast",
+    "standalone_distribution": "generated_carrier_surface",
+    "required_skill_ids": [
+      "opl-autocast"
+    ],
+    "bundled_capability_package_ids": [],
+    "user_install_action_count": 1,
+    "configured_codex_plugin_carrier": {
+      "kind": "codex_plugin_manager",
+      "plugin_selector": "opl-autocast@opl-autocast",
+      "executor_route": "codex_cli",
+      "marketplace_source": "gaofeng21cn/opl-autocast",
+      "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/opl-autocast:latest-stable"
+    },
+    "required_capability_package_ids": [
+      "opl-autocast-assets"
+    ]
+  },
+  "dependency_profiles": [],
+  "capability_dependencies": [
+    {
+      "module_id": "autocast-assets",
+      "package_id": "opl-autocast-assets",
+      "required": true,
+      "dependency_kind": "hard_runtime_dependency",
+      "capability_abi": "opl-autocast-assets.v1",
+      "required_export_ids": [
+        "opl-autocast-assets"
+      ],
+      "required_module_ids": [
+        "opl-autocast-assets.discovery",
+        "opl-autocast-assets.media"
+      ],
+      "authority_boundary": {
+        "can_write_domain_truth": false,
+        "can_sign_owner_receipt": false,
+        "can_create_typed_blocker": false,
+        "can_write_runtime_queue": false
+      }
+    }
+  ],
+  "source_repo": "https://github.com/gaofeng21cn/opl-autocast.git",
+  "schema_ref": "contracts/opl-framework/agent-package-manifest.schema.json",
+  "presentation": {
+    "display_name_i18n": {
+      "zh-CN": "OPL AutoCast",
+      "en-US": "OPL AutoCast"
+    },
+    "description_i18n": {
+      "zh-CN": "通用跨学科科普与人文叙事动画智能体：支持自由时长、2.5D 立体剪纸剧场、三层专名不断词与多模态审校。",
+      "en-US": "Universal general-science & humanities animation agent with unconstrained episode duration, 2.5D papercut theatre, 3-layer zero-split subtitles, and multimodal review."
+    },
+    "session_routing_summary_i18n": {
+      "zh-CN": "将任意通识、历史、神话或科学主题策划并制作为自由时长的立体剪纸剧场叙事动画。",
+      "en-US": "Plan, script, narrate, animate, and review flexible-length 2.5D papercut explainer & narrative films."
+    },
+    "home_shortcuts": [
+      {
+        "shortcut_id": "open_general_video_workflow",
+        "label_i18n": {
+          "zh-CN": "开展通识科普与人文动画工作",
+          "en-US": "Open OPL AutoCast workflow"
+        },
+        "default_visible": true,
+        "user_configurable": true,
+        "route": {
+          "route_kind": "agent_package_shortcut",
+          "executor": "codex_cli",
+          "codex_visible_entry": "opl-autocast"
+        }
+      }
+    ],
+    "software_type": "agent",
+    "miniapp": {
+      "presentation_mode": "dedicated_app",
+      "entry_kind": "product_entry",
+      "direct_entry": true,
+      "entry_view_id": "opl-autocast.workspace.media",
+      "dedicated_resource_uri": "ui://opl-autocast/media-review.html"
+    },
+    "icon_ref": "assets/branding/opl-autocast-logo.png"
+  },
+  "requires": [
+    {
+      "package_id": "opl-autocast-assets",
+      "presence": "required"
+    }
+  ],
+  "app_contributions": {
+    "schema_version": "opl-app-contributions.v1",
+    "views": [
+      {
+        "view_id": "opl-autocast.workspace.status",
+        "view_type": "task_board",
+        "title_i18n": {
+          "zh-CN": "动画制作进度",
+          "en-US": "Animation production progress"
+        },
+        "data_ref": "opl-autocast.workspace.v1#status",
+        "command_ids": [
+          "opl-autocast.review.note"
+        ],
+        "empty_state_i18n": {
+          "zh-CN": "选择制作工作区，读取已登记剧集",
+          "en-US": "Select a workspace to inspect registered episodes"
+        }
+      },
+      {
+        "view_id": "opl-autocast.workspace.media",
+        "view_type": "artifact_view",
+        "title_i18n": {
+          "zh-CN": "成片与镜头审看",
+          "en-US": "Film and shot review"
+        },
+        "data_ref": "opl-autocast.workspace.v1#media",
+        "command_ids": [
+          "opl-autocast.review.note"
+        ],
+        "empty_state_i18n": {
+          "zh-CN": "选择制作工作区，读取已登记剧集",
+          "en-US": "Select a workspace to inspect registered episodes"
+        }
+      }
+    ],
+    "commands": [
+      {
+        "command_id": "opl-autocast.review.note",
+        "label_i18n": {
+          "zh-CN": "记录审看意见",
+          "en-US": "Record review note"
+        },
+        "action_ref": "opl-autocast.workspace.v1#review.note",
+        "confirmation_required": true
+      }
+    ],
+    "badges": [],
+    "ui": [
+      {
+        "contribution_id": "opl-autocast.workspace.status",
+        "slot": "runtime.detail",
+        "contribution_kind": "view",
+        "trust_tier": "declarative",
+        "scope": "work_item",
+        "sort_order": 525,
+        "view_id": "opl-autocast.workspace.status"
+      },
+      {
+        "contribution_id": "opl-autocast.workspace.media",
+        "slot": "runtime.detail",
+        "contribution_kind": "view",
+        "trust_tier": "declarative",
+        "scope": "work_item",
+        "sort_order": 526,
+        "view_id": "opl-autocast.workspace.media"
+      }
+    ]
+  },
+  "publication_projection_order": 61,
+  "publication_source": {
+    "owner_package_manifest_ref": "opl-package.json"
+  },
+  "package_core": {
+    "core_kind": "opl_agent_package_core",
+    "identity_fields": [
+      "package_id",
+      "agent_id",
+      "version"
+    ],
+    "content_identity_fields": [
+      "manifest_sha256",
+      "payload_digest_ref",
+      "required_skill_pack_lock_refs"
+    ],
+    "dependency_source": "manifest_declared_capability_dependencies",
+    "exposure_owner": "opl_connect_agent_package_registry"
+  },
+  "runtime_source_carrier": {
+    "carrier_kind": "opl_managed_module_source",
+    "module_id": "oplautocast"
+  },
+  "carrier_adapters": [
+    {
+      "adapter_kind": "codex_plugin_carrier",
+      "carrier": "codex_plugin",
+      "source_surface": "codex_surface",
+      "projection_role": "package_carrier_adapter",
+      "owns_package_core": false,
+      "owns_domain_truth": false
+    }
+  ],
+  "opl_managed_surface": {
+    "package_shape": "thin_agent_package",
+    "dependency_resolution": "managed_dependency_graph",
+    "dependency_update_policy": "independent_package_target",
+    "developer_mode_dependency_policy": "source_checkout_when_authorized_else_pull_request"
+  },
+  "standard_agent_descriptor_projection": {
+    "surface_kind": "opl_standard_agent_descriptor_projection.v1",
+    "source_ref": "opl-package.json",
+    "interface_source_ref": "agent/stages/manifest.json",
+    "domain_id": "general_science_video",
+    "runtime_domain_id": "general_science_video",
+    "explicit_aliases": [
+      "opl-autocast",
+      "OPL AutoCast",
+      "通用科普视频",
+      "通识科普动画"
+    ],
+    "compatibility": {
+      "registry_domain_id": "general_science_video",
+      "aliases": [],
+      "owner_aliases": [
+        "opl-autocast",
+        "general_science_video"
+      ]
+    }
+  },
+  "v2_release": {
+    "version": "0.2.0",
+    "source_commit": "bda47a03f386fa8f4420d8a17a47ec017bccfd97",
+    "payload_manifest_ref": "payloads/opl-autocast-0.2.0.json",
+    "payload_sha256": "sha256:b8391e223d2bfe606b8411dd000bec9ca751dc98c773935fadbe34833e3ed83a",
+    "icon_ref": "assets/branding/opl-autocast-logo.png"
+  }
+}
