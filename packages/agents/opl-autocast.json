@@ -232,7 +232,7 @@
     "version": "0.2.0",
     "source_commit": "bda47a03f386fa8f4420d8a17a47ec017bccfd97",
     "payload_manifest_ref": "payloads/opl-autocast-0.2.0.json",
-    "payload_sha256": "sha256:b8391e223d2bfe606b8411dd000bec9ca751dc98c773935fadbe34833e3ed83a",
+    "payload_sha256": "sha256:4419586030c291f76b3d01aa566f203517c9f688f254bbbddc79dd444d38e294",
     "icon_ref": "assets/branding/opl-autocast-logo.png"
   }
 }

@@ -108,7 +108,7 @@
     "version": "0.9.0",
     "source_commit": "c8a90261d7cd0a4df8bee5eb90cabb54e808dfc0",
     "payload_manifest_ref": "payloads/opl-autocast-assets-0.9.0.json",
-    "payload_sha256": "sha256:0898952c30b7bea6395424d475ce2952ba2c571c95a7fe1756ab3fc611e68591",
+    "payload_sha256": "sha256:3e4d943fcaa43efd44e15d22a3e0c631e927c71bed191445acbcdabe817ae7f5",
     "icon_ref": "assets/branding/opl-autocast-assets-logo.png"
   }
 }

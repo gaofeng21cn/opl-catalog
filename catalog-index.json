@@ -18829,7 +18829,7 @@
       "selected_version": "0.2.0",
       "visibility": "public",
       "manifest_path": "packages/agents/opl-autocast.json",
-      "manifest_sha256": "sha256:b7f5456da017154bfd33343f5a5a6abd06cca67bf21e8380c13bf3cdb606d316",
+      "manifest_sha256": "sha256:9b27a8c8db4b3b60a0b3fe09d917a944c42ac9fb27e1604748a8d72c227e984c",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/opl-autocast.json",
@@ -19068,7 +19068,7 @@
           "version": "0.2.0",
           "source_commit": "bda47a03f386fa8f4420d8a17a47ec017bccfd97",
           "payload_manifest_ref": "payloads/opl-autocast-0.2.0.json",
-          "payload_sha256": "sha256:b8391e223d2bfe606b8411dd000bec9ca751dc98c773935fadbe34833e3ed83a",
+          "payload_sha256": "sha256:4419586030c291f76b3d01aa566f203517c9f688f254bbbddc79dd444d38e294",
           "icon_ref": "assets/branding/opl-autocast-logo.png"
         }
       },
@@ -19429,7 +19429,7 @@
       "selected_version": "0.9.0",
       "visibility": "public",
       "manifest_path": "packages/dependencies/opl-autocast-assets.json",
-      "manifest_sha256": "sha256:643449a31de0d2e4a3ea29c82501a7b4fb1642eabad88aeff1aaeaf2296cf391",
+      "manifest_sha256": "sha256:07550a7af3cff1724df1ab8986c2da941817a8ce430dd6dfc9981f3a4307465f",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/opl-autocast-assets.json",
@@ -19544,7 +19544,7 @@
           "version": "0.9.0",
           "source_commit": "c8a90261d7cd0a4df8bee5eb90cabb54e808dfc0",
           "payload_manifest_ref": "payloads/opl-autocast-assets-0.9.0.json",
-          "payload_sha256": "sha256:0898952c30b7bea6395424d475ce2952ba2c571c95a7fe1756ab3fc611e68591",
+          "payload_sha256": "sha256:3e4d943fcaa43efd44e15d22a3e0c631e927c71bed191445acbcdabe817ae7f5",
           "icon_ref": "assets/branding/opl-autocast-assets-logo.png"
         }
       },
