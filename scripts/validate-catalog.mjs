@@ -109,10 +109,24 @@ assert.deepEqual(
   'allowlists/ must match packages/ 1:1',
 );
 
+const dailyReleasePath = path.join(repoRoot, 'daily-release-packages.json');
+assert.ok(fs.existsSync(dailyReleasePath), 'daily-release-packages.json is missing');
+const dailyReleaseIds = JSON.parse(fs.readFileSync(dailyReleasePath, 'utf8'));
+assert.ok(Array.isArray(dailyReleaseIds), 'daily-release-packages.json must be a JSON array');
+const expectedDailyReleaseIds = index.packages
+  .filter((entry) => !['retired', 'development_only'].includes(entry.manifest?.publication_channel_admission))
+  .map((entry) => entry.package_id)
+  .sort();
+assert.deepEqual(
+  dailyReleaseIds,
+  expectedDailyReleaseIds,
+  'daily-release-packages.json must match all admitted catalog packages 1:1 in sorted order',
+);
+
 const indexPath = path.join(repoRoot, 'catalog-index.json');
 assert.ok(fs.existsSync(indexPath), 'catalog-index.json is missing; run node scripts/build-index.mjs');
 const actual = fs.readFileSync(indexPath, 'utf8');
 const expected = canonicalJson(index);
 assert.equal(actual, expected, 'catalog-index.json is out of date; run node scripts/build-index.mjs');
 
-console.log(`Catalog validation passed: ${index.package_count} packages`, index.counts_by_category);
+console.log(`Catalog validation passed: ${index.package_count} packages (${dailyReleaseIds.length} unified daily-release packages)`, index.counts_by_category);

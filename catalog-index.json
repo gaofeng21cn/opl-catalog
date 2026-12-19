@@ -21796,7 +21796,7 @@
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/opl-skills.json",
-      "allowlist_sha256": "sha256:488f07a9e88bdd8bbe7540259656d2b9a424c60d72aa16d44da6fe5465398d0f",
+      "allowlist_sha256": "sha256:f950d8b13cf67bc054e893b35e400b51073ac81560dee6f9c869455141ac802d",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "opl-skills",
@@ -21895,6 +21895,7 @@
           "contracts/skill-catalog.json",
           "contracts/skill-catalog.schema.json",
           "opl-package.json",
+          "release-automation.json",
           "scripts/validate_skill_catalog.py",
           "scripts/validate_skills.py",
           "skills/academic-defense-prep/SKILL.md",

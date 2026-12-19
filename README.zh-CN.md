@@ -43,7 +43,7 @@
 
 ## 发布与溯源验证
 
-[`daily-release-packages.json`](daily-release-packages.json) 列出了启用每日自动版本准备、目录投射与发布通道的注册软件包；其余软件包采用按需手动发布，共享同一软件中心索引与权限规则。
+[`daily-release-packages.json`](daily-release-packages.json) 统一纳管目录中全部已准入软件包（由 `scripts/validate-catalog.mjs` 强制执行 1:1 排序校验），所有软件中心上架软件包均遵循同一套 `daily_patch` 每日变更检测、目录投射与自动发布逻辑。
 
 本仓 `main` 分支的校验工作流会对 `catalog-index.json` 生成不可篡改的 GitHub 制品溯源证明（Artifact Attestation），可通过以下命令独立核验：
 

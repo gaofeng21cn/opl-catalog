@@ -28,6 +28,7 @@
     "contracts/skill-catalog.json",
     "contracts/skill-catalog.schema.json",
     "opl-package.json",
+    "release-automation.json",
     "scripts/validate_skill_catalog.py",
     "scripts/validate_skills.py",
     "skills/academic-defense-prep/SKILL.md",
