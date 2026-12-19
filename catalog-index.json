@@ -1511,10 +1511,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.1.0",
-      "selected_version": "0.1.1",
+      "selected_version": "0.1.2",
       "visibility": "public",
       "manifest_path": "packages/applications/kvm-bridge.json",
-      "manifest_sha256": "sha256:89a882266d49ba353e2179c72e60ab9aa0dc5ccce6c5d8dca2832779fec38e59",
+      "manifest_sha256": "sha256:81461a9bbe31a86d8e3306492ffcdb3e8829badf527eefaf931567d164b7c941",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
@@ -1570,10 +1570,10 @@
           }
         },
         "v2_release": {
-          "version": "0.1.1",
-          "source_commit": "01b54e1805c85bf72385df62505b78933c4c6367",
-          "payload_manifest_ref": "payloads/kvm-bridge-0.1.1.json",
-          "payload_sha256": "sha256:bd67a86c31e6165e014129a9d259e209c2a5348398fecee813c1e03b13de7bfa",
+          "version": "0.1.2",
+          "source_commit": "821f1d63827b3855f017592a67568488e75a4a5e",
+          "payload_manifest_ref": "payloads/kvm-bridge-0.1.2.json",
+          "payload_sha256": "sha256:92244166930d9a1636873e8a4a7faae799291a7e9368fdf4d083e4b01b4f0143",
           "icon_ref": "assets/branding/kvm-bridge-logo.png"
         }
       },
