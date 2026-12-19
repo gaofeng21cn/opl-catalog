@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "opl-autocast-assets",
+  "package_version": "0.16.0",
+  "source_commit": "86ff7acd0082d06664fa5adc2db47ce2eaa9646b",
+  "source_repo": "https://github.com/gaofeng21cn/opl-autocast-assets.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:f10e2f3fcfcc5d039075dfad52fd332749ab6ad8e5dabeed921a776ed30f1a31",
+  "file_count": 318,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:666b779b3b129896fe802622a9805352ec3bbfc01ddbd3cf57ab2f04257c438d"
+  }
+}
