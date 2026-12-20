@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "agent-session-vault",
+  "package_version": "0.6.0",
+  "source_commit": "70d4335027210d13c232883c2b7dd44ab23b12dd",
+  "source_repo": "https://github.com/gaofeng21cn/opl-session-vault.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:dbf5e57dd4dd063ba843734c51d300d53dea2535b591848ed7b38183f49dde2a",
+  "file_count": 98,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:755c4742d48c7af15162795d0baffdc5bfe6e968b06dc903f81649e622036505"
+  }
+}
