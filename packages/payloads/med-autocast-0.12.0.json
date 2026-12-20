@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "med-autocast",
+  "package_version": "0.12.0",
+  "source_commit": "b7364e26dabac36a0ec29242c853a27ca5026161",
+  "source_repo": "https://github.com/gaofeng21cn/med-autocast.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:d9aad6ffe0420be5dbb7aa3221ec35315ae1af4b34b47a929b649c4d35e02bef",
+  "file_count": 440,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:093239d4d4922e56655f9c879a2d9c12ea08c67ab7be5123cbb6d252c5b9a894"
+  }
+}
