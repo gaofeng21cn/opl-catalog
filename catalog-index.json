@@ -24903,10 +24903,10 @@
       "category": "applications",
       "software_type": "application",
       "version": "0.2.4",
-      "selected_version": "0.5.0",
+      "selected_version": "0.5.1",
       "visibility": "public",
       "manifest_path": "packages/applications/travel-passport.json",
-      "manifest_sha256": "sha256:3b224ab535a6f89c86d9065365a640a05d27ee8e9a9a551ca95e3390e3e9b83d",
+      "manifest_sha256": "sha256:8716f5f1bc330854b036ca6bf7fcbbb0d7c0a23a9ccb1c5b517c0ec154397979",
       "payload_path": "packages/payloads/travel-passport-0.2.4.json",
       "payload_sha256": "sha256:7318d8d67370d40dd812b934beb09277dcbfcbd0be8123809ec1852b7d327a34",
       "allowlist_path": "allowlists/travel-passport.json",
@@ -25291,10 +25291,10 @@
         },
         "source_commit": "8c779888382d5e2145f1c6eaf71f4ace8ec58926",
         "v2_release": {
-          "version": "0.5.0",
-          "source_commit": "5d8d3cb7a607691c3d04a0527ba5e5216d60e3e7",
-          "payload_manifest_ref": "payloads/travel-passport-0.5.0.json",
-          "payload_sha256": "sha256:229d708f15f046dac027f97836cec61a8c79afa5c5defd13f39a9ea7d9538584",
+          "version": "0.5.1",
+          "source_commit": "960926a59816db2fa6d91666e21670ca2fbf270d",
+          "payload_manifest_ref": "payloads/travel-passport-0.5.1.json",
+          "payload_sha256": "sha256:63e3a1fdbe936b194d13b24e210d93d01c7800b91d150b454ab06cb5c83f760b",
           "icon_ref": "assets/branding/journey-atlas-logo.png"
         }
       },
