@@ -12079,10 +12079,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.3.23",
-      "selected_version": "0.12.0",
+      "selected_version": "0.13.0",
       "visibility": "public",
       "manifest_path": "packages/agents/med-autocast.json",
-      "manifest_sha256": "sha256:9fcc2d91db536e416d9b27af5adb14fbae7617f44d74a9382dbdf30538358e05",
+      "manifest_sha256": "sha256:3631275f33fff3e88af5aa8f45b00cd2372df9f998e150563b278385beb91330",
       "payload_path": "packages/payloads/med-autocast-0.3.23.json",
       "payload_sha256": "sha256:6f9a9d57f55fb5317e3f9684c31ce8b22827483282b7a2270085c265b4d0b056",
       "allowlist_path": "allowlists/med-autocast.json",
@@ -12333,10 +12333,10 @@
           }
         },
         "v2_release": {
-          "version": "0.12.0",
-          "source_commit": "b7364e26dabac36a0ec29242c853a27ca5026161",
-          "payload_manifest_ref": "payloads/med-autocast-0.12.0.json",
-          "payload_sha256": "sha256:a668376f107a4008b407a1ac316036c83e081347b644d160b98eaeb5fa3a9174",
+          "version": "0.13.0",
+          "source_commit": "fab942deebd49e97e763bfcd26696f952bc2ceaf",
+          "payload_manifest_ref": "payloads/med-autocast-0.13.0.json",
+          "payload_sha256": "sha256:c319ee18fcc4d6ceaf1e52f193d4d40e0309d0af7ad3f8b778600933d1d13c4d",
           "icon_ref": "assets/branding/medautocast-logo.png"
         }
       },
