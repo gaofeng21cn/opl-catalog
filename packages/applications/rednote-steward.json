@@ -284,10 +284,10 @@
   "owner_package_manifest_ref": "opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.5.17",
-    "source_commit": "00ca4dc757b57820886cc79f60dbd2bf12989eaf",
-    "payload_manifest_ref": "payloads/rednote-steward-0.5.17.json",
-    "payload_sha256": "sha256:dbeab2a5f6cd885f8ef4afbe232a5c986d26521341b7e1c2f58a53d5f8c9daaa",
+    "version": "0.5.18",
+    "source_commit": "a973c3ef23c1f18e3828a3479e0d7b701507c493",
+    "payload_manifest_ref": "payloads/rednote-steward-0.5.18.json",
+    "payload_sha256": "sha256:dd5ae851bbdbc61cc06bc430e2ac697139844381db358ea9b49e2731efe5306b",
     "icon_ref": "assets/branding/rednote-steward-logo-v2.png"
   }
 }
