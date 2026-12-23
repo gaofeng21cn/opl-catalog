@@ -19295,10 +19295,10 @@
       "category": "dependencies",
       "software_type": "dependency",
       "version": "0.1.0",
-      "selected_version": "1.4.0",
+      "selected_version": "1.4.1",
       "visibility": "public",
       "manifest_path": "packages/dependencies/opl-autocast-assets.json",
-      "manifest_sha256": "sha256:361ca531b36c5f6fe32a5c6f4fb53db8d40f9f050e7bb57e3722cd67133b1251",
+      "manifest_sha256": "sha256:1ea6d734596da18a979ef5784013e1bd16e1973badd8ced615fe7847941d5149",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/opl-autocast-assets.json",
@@ -19410,10 +19410,10 @@
           "owner_plugin_manifest_ref": "plugin.json"
         },
         "v2_release": {
-          "version": "1.4.0",
-          "source_commit": "8c116700fb566b0edf3e435418c00e4773dd7708",
-          "payload_manifest_ref": "payloads/opl-autocast-assets-1.4.0.json",
-          "payload_sha256": "sha256:3f3966be520f66a7af68031e12566faed35d6717a5a47e40f879583551788ef8",
+          "version": "1.4.1",
+          "source_commit": "d2bf375d5b89ca7c14dbde1b3e553b74bbc87f88",
+          "payload_manifest_ref": "payloads/opl-autocast-assets-1.4.1.json",
+          "payload_sha256": "sha256:d67353250e7021522361da07a9fafa756d5567b8dae00f86b4e65eff707292b8",
           "icon_ref": "assets/branding/opl-autocast-assets-logo.png"
         }
       },
