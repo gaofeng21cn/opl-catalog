@@ -23,6 +23,7 @@
       "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/med-autocast:latest-stable"
     },
     "required_capability_package_ids": [
+      "opl-autocast",
       "mac-media-assets"
     ],
     "app_contribution_abi": {
@@ -46,6 +47,23 @@
   },
   "dependency_profiles": [],
   "capability_dependencies": [
+    {
+      "module_id": "autocast-engine",
+      "package_id": "opl-autocast",
+      "required": true,
+      "dependency_kind": "hard_runtime_dependency",
+      "capability_abi": "opl-autocast.v1",
+      "required_export_ids": [
+        "opl-autocast"
+      ],
+      "required_module_ids": [],
+      "authority_boundary": {
+        "can_write_domain_truth": false,
+        "can_sign_owner_receipt": false,
+        "can_create_typed_blocker": false,
+        "can_write_runtime_queue": false
+      }
+    },
     {
       "module_id": "media-assets",
       "package_id": "mac-media-assets",
@@ -109,6 +127,10 @@
     "icon_ref": "assets/branding/medautocast-logo.png"
   },
   "requires": [
+    {
+      "package_id": "opl-autocast",
+      "presence": "required"
+    },
     {
       "package_id": "mac-media-assets",
       "presence": "required"
