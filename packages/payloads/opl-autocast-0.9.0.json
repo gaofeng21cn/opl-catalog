@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "opl-autocast",
+  "package_version": "0.9.0",
+  "source_commit": "634d43930d66ae83baf0e762a9c77d4e28f34f2a",
+  "source_repo": "https://github.com/gaofeng21cn/opl-autocast.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:9a24e7bfac7b1ff09105f8a450ef6e4e1a693a1da0b93acca0af197fec7f5e99",
+  "file_count": 453,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:9a0c6a8ffd8046150e188526b43fe760dfdeb7aac26baa341e5ff5203cd2230b"
+  }
+}
