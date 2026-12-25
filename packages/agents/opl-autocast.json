@@ -229,10 +229,10 @@
     }
   },
   "v2_release": {
-    "version": "0.9.0",
-    "source_commit": "634d43930d66ae83baf0e762a9c77d4e28f34f2a",
-    "payload_manifest_ref": "payloads/opl-autocast-0.9.0.json",
-    "payload_sha256": "sha256:ad3793649c290177269ad9dcf30ff73c1aded44ebacd7ca491ae2c0e52d0424f",
+    "version": "0.10.0",
+    "source_commit": "732328624d050527b35db7aa549d1c1772cad755",
+    "payload_manifest_ref": "payloads/opl-autocast-0.10.0.json",
+    "payload_sha256": "sha256:dcb419d81623558d7606a870b6b34b1d4c466b5eeca73487f1ea138496b1d452",
     "icon_ref": "assets/branding/opl-autocast-logo.png"
   }
 }
