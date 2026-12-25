@@ -57,6 +57,11 @@
     "runtime/opl_persona/workspace.py",
     "scripts/evaluate-mail-drafting.py",
     "scripts/launch-installed-persona.py",
+    "skills/apple-mail/SKILL.md",
+    "skills/apple-mail/references/journal-evaluation.md",
+    "skills/apple-mail/scripts/apple_apps.py",
+    "skills/apple-mail/scripts/apple_apps_mail.js",
+    "skills/apple-mail/scripts/recent_mail.applescript",
     "skills/opl-persona/SKILL.md",
     "skills/opl-persona/agents/openai.yaml",
     "uv.lock"
