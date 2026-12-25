@@ -38,6 +38,8 @@
     "scripts/uninstall.mjs",
     "scripts/uninstall.sh",
     "skills/rednote-steward/SKILL.md",
+    "skills/xiaohongshu-repo-scout/SKILL.md",
+    "skills/xiaohongshu-repo-scout/agents/openai.yaml",
     "src/app-contribution.mjs",
     "src/cli.mjs",
     "src/lib/audit.mjs",

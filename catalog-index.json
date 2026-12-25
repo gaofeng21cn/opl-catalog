@@ -10,11 +10,11 @@
     "channels",
     "dependencies"
   ],
-  "package_count": 22,
+  "package_count": 21,
   "counts_by_category": {
     "agents": 9,
     "applications": 8,
-    "extensions": 2,
+    "extensions": 1,
     "channels": 0,
     "dependencies": 3
   },
@@ -10289,7 +10289,7 @@
       "payload_path": "packages/payloads/mas-scholar-skills-0.2.33.json",
       "payload_sha256": "sha256:619a272986aa6b1f53b343bb8d7be3754c30973491b80c47adffe4ada4229555",
       "allowlist_path": "allowlists/mas-scholar-skills.json",
-      "allowlist_sha256": "sha256:f9f76489df8347c35c4932cdb0968bfaf6dca28473d9b2985589a3b8c385d838",
+      "allowlist_sha256": "sha256:6755b89128e3d7baeb42a0981f8477f3c17470f4bbd529649135b03d86116b23",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "mas-scholar-skills",
@@ -11940,6 +11940,8 @@
           "scripts/run_blind_panel_review.py",
           "scripts/verify_citations.py",
           "scripts/verify_manuscript_numbers.py",
+          "skills/academic-defense-prep/SKILL.md",
+          "skills/academic-defense-prep/agents/openai.yaml",
           "skills/mas-scholar-skills/SKILL.md",
           "skills/mas-scholar-skills/agents/openai.yaml",
           "skills/mas-scholar-skills/docs/capability-modules.md",
@@ -19632,7 +19634,7 @@
       "payload_path": "packages/payloads/opl-flow-0.1.93.json",
       "payload_sha256": "sha256:3b1640f12763687310a7d5b36bcb966283c819b9e0ccf965c52e3f261cbefe64",
       "allowlist_path": "allowlists/opl-flow.json",
-      "allowlist_sha256": "sha256:91b2b71577f363acf638bf5c532af90bf3ae289172b9060d764db4e2c7f3bf8f",
+      "allowlist_sha256": "sha256:002686a7b7c411c4c84d8d40afb8e7f76aee860f87d7e05fc20ccba2b795ee54",
       "manifest": {
         "surface_kind": "opl_workflow_profile_package_manifest.v1",
         "package_id": "opl-flow",
@@ -20777,6 +20779,7 @@
           "skills/opl-flow/scripts/package_release.py",
           "skills/software-development/SKILL.md",
           "skills/software-development/agents/openai.yaml",
+          "skills/software-development/references/architecture/external-learning-landing.md",
           "skills/software-development/references/architecture/grill/ADR-FORMAT.md",
           "skills/software-development/references/architecture/grill/CONTEXT-FORMAT.md",
           "skills/software-development/references/architecture/grill/guide.md",
@@ -20792,6 +20795,7 @@
           "skills/software-development/references/architecture/simplification-audit.md",
           "skills/software-development/references/browser-evidence/encode_gif.py",
           "skills/software-development/references/browser-evidence/guide.md",
+          "skills/software-development/references/delivery/evidence-bound-closeout.md",
           "skills/software-development/references/delivery/guide.md",
           "skills/software-development/references/delivery/legacy-change.md",
           "skills/software-development/references/delivery/pre-push.md",
@@ -20815,6 +20819,7 @@
           "skills/software-development/references/review.md",
           "skills/software-development/references/systems/distributed-data.md",
           "skills/software-development/references/systems/production-reliability.md",
+          "skills/software-development/scripts/fresh_artifact_closeout.py",
           "skills/software-development/scripts/run-grok-build-agent.sh",
           "templates/AGENTS.md",
           "templates/TASTE.md",
@@ -20838,7 +20843,7 @@
       "payload_path": "packages/payloads/opl-persona-0.5.5.json",
       "payload_sha256": "sha256:650e79b5f78a28cd5ea997be67776eb0003994be8b74c4f8abde36c85d51547d",
       "allowlist_path": "allowlists/opl-persona.json",
-      "allowlist_sha256": "sha256:feca6b4f90abc8138dffd9fed058f5a574324ccca2b89327df003adeb052b4b7",
+      "allowlist_sha256": "sha256:69373ac21ad87199ea5c29880c262ab693cb85337d7ca2ff07e66e75e19cc8b0",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "opl-persona",
@@ -21647,153 +21652,14 @@
           "runtime/opl_persona/workspace.py",
           "scripts/evaluate-mail-drafting.py",
           "scripts/launch-installed-persona.py",
-          "skills/opl-persona/SKILL.md",
-          "skills/opl-persona/agents/openai.yaml",
-          "uv.lock"
-        ]
-      }
-    },
-    {
-      "package_id": "opl-skills",
-      "category": "extensions",
-      "software_type": "extension",
-      "version": "0.1.0",
-      "selected_version": "0.2.0",
-      "visibility": "public",
-      "manifest_path": "packages/extensions/opl-skills.json",
-      "manifest_sha256": "sha256:1ed97ef4d09d53e403075b6fc6a04a15c1d13a50c20e47d27ff7c79826258a37",
-      "payload_path": null,
-      "payload_sha256": null,
-      "allowlist_path": "allowlists/opl-skills.json",
-      "allowlist_sha256": "sha256:f950d8b13cf67bc054e893b35e400b51073ac81560dee6f9c869455141ac802d",
-      "manifest": {
-        "surface_kind": "opl_capability_package_manifest.v2",
-        "package_id": "opl-skills",
-        "display_name": "OPL Skills",
-        "publisher": "one-person-lab",
-        "version": "0.1.0",
-        "source": "first_party_owner_projection",
-        "source_repo": "https://github.com/gaofeng21cn/opl-skills.git",
-        "visibility": "public",
-        "package_role": "capability_package",
-        "publication_channel_admission": "admitted",
-        "schema_ref": "one-person-lab/contracts/opl-framework/capability-package-manifest.schema.json",
-        "owner_package_manifest_ref": "opl-package.json",
-        "owner_package_descriptor_ref": "opl-package.json",
-        "presentation": {
-          "display_name_i18n": {
-            "zh-CN": "OPL Skills",
-            "en-US": "OPL Skills"
-          },
-          "description_i18n": {
-            "zh-CN": "可独立安装复用的通用非研发工作流与本机应用适配器技能集合。",
-            "en-US": "Independently reusable non-development workflows and local application adapter skills."
-          },
-          "session_routing_summary_i18n": {
-            "zh-CN": "按需挂载本机磁盘治理、Apple Mail 分拣、学术答辩准备与证据闭环交付技能。",
-            "en-US": "Mount local disk stewardship, Apple Mail triage, academic defense prep, and evidence-bound delivery skills on demand."
-          },
-          "home_shortcuts": [],
-          "software_type": "extension",
-          "icon_ref": "assets/branding/opl-skills-logo.png"
-        },
-        "capability_abi": {
-          "id": "opl-skills.v1",
-          "version": "1.0.0",
-          "compatibility_policy": "same_major"
-        },
-        "exports": {
-          "core_skill_ids": [
-            "academic-defense-prep",
-            "apple-mail",
-            "evidence-bound-closeout",
-            "external-learning-landing",
-            "mac-disk-steward",
-            "mail-triage",
-            "xiaohongshu-repo-scout"
-          ],
-          "core_module_ids": []
-        },
-        "codex_surface": {
-          "plugin_id": "opl-skills",
-          "codex_default_exposure": false,
-          "configured_codex_plugin_carrier": {
-            "kind": "codex_plugin_manager",
-            "plugin_selector": "opl-skills@opl-skills",
-            "marketplace_source": "gaofeng21cn/opl-skills",
-            "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/opl-skills:latest-stable",
-            "executor_route": "codex_cli"
-          }
-        },
-        "v2_release": {
-          "version": "0.2.0",
-          "source_commit": "73cd843fd85b610a5978b074f0510fbcbecdb6db",
-          "payload_manifest_ref": "payloads/opl-skills-0.2.0.json",
-          "payload_sha256": "sha256:ad95842b6c5797a1f40a86b7f186bebf097d8c0d16f48f55393f569183365e86",
-          "icon_ref": "assets/branding/opl-skills-logo.png"
-        }
-      },
-      "payload": null,
-      "allowlist": {
-        "surface_kind": "opl_package_payload_allowlist.v1",
-        "package_id": "opl-skills",
-        "plugin_id": "opl-skills",
-        "source_repo": "https://github.com/gaofeng21cn/opl-skills.git",
-        "source_root": ".",
-        "paths": [
-          ".github/dependabot.yml",
-          ".github/workflows/.gitkeep",
-          ".github/workflows/ci.yml",
-          ".gitignore",
-          "AGENTS.md",
-          "LICENSE",
-          "LICENSES/PREVIOUS-PROJECT-LICENSE.txt",
-          "NOTICE",
-          "README.md",
-          "README.zh-CN.md",
-          "SECURITY.md",
-          "assets/branding/opl-skills-logo-dark.png",
-          "assets/branding/opl-skills-logo-dark.webp",
-          "assets/branding/opl-skills-logo.png",
-          "assets/branding/opl-skills-logo.webp",
-          "assets/branding/opl-skills-overview-dark.png",
-          "assets/branding/opl-skills-overview-dark.webp",
-          "assets/branding/opl-skills-overview.png",
-          "assets/branding/opl-skills-overview.webp",
-          "contracts/opl-native-profile.json",
-          "contracts/skill-catalog.json",
-          "contracts/skill-catalog.schema.json",
-          "opl-package.json",
-          "release-automation.json",
-          "scripts/validate_skill_catalog.py",
-          "scripts/validate_skills.py",
-          "skills/academic-defense-prep/SKILL.md",
-          "skills/academic-defense-prep/agents/openai.yaml",
           "skills/apple-mail/SKILL.md",
+          "skills/apple-mail/references/journal-evaluation.md",
           "skills/apple-mail/scripts/apple_apps.py",
           "skills/apple-mail/scripts/apple_apps_mail.js",
           "skills/apple-mail/scripts/recent_mail.applescript",
-          "skills/apple-mail/tests/smoke.sh",
-          "skills/apple-mail/tests/test_mail_meta.py",
-          "skills/evidence-bound-closeout/SKILL.md",
-          "skills/evidence-bound-closeout/agents/openai.yaml",
-          "skills/evidence-bound-closeout/scripts/fresh_artifact_closeout.py",
-          "skills/external-learning-landing/SKILL.md",
-          "skills/external-learning-landing/agents/openai.yaml",
-          "skills/mac-disk-steward/SKILL.md",
-          "skills/mac-disk-steward/agents/openai.yaml",
-          "skills/mac-disk-steward/references/cloud-and-nas.md",
-          "skills/mac-disk-steward/references/development-and-production.md",
-          "skills/mac-disk-steward/references/space-and-snapshots.md",
-          "skills/mac-disk-steward/scripts/disk_baseline.py",
-          "skills/mac-disk-steward/scripts/verify_copy.py",
-          "skills/mac-disk-steward/tests/test_helpers.py",
-          "skills/mail-triage/SKILL.md",
-          "skills/mail-triage/agents/openai.yaml",
-          "skills/mail-triage/references/journal-evaluation.md",
-          "skills/xiaohongshu-repo-scout/SKILL.md",
-          "skills/xiaohongshu-repo-scout/agents/openai.yaml",
-          "tests/test_validate_skill_catalog.py"
+          "skills/opl-persona/SKILL.md",
+          "skills/opl-persona/agents/openai.yaml",
+          "uv.lock"
         ]
       }
     },
@@ -24039,7 +23905,7 @@
       "payload_path": "packages/payloads/rednote-steward-0.2.11.json",
       "payload_sha256": "sha256:9bb2f46f2ac35c90650efcd08a068d7603da35dce9f7a9b11ab7e4307e563e2f",
       "allowlist_path": "allowlists/rednote-steward.json",
-      "allowlist_sha256": "sha256:f32698f042d2e880b9f2929d72f92c8835bfde54a5529b8850b6937027f7a008",
+      "allowlist_sha256": "sha256:938e7ee20360bacc48abe9fb343c9b1f4e42b804e792cf63f6a1e13f0b1205e7",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "rednote-steward",
@@ -24738,6 +24604,8 @@
           "scripts/uninstall.mjs",
           "scripts/uninstall.sh",
           "skills/rednote-steward/SKILL.md",
+          "skills/xiaohongshu-repo-scout/SKILL.md",
+          "skills/xiaohongshu-repo-scout/agents/openai.yaml",
           "src/app-contribution.mjs",
           "src/cli.mjs",
           "src/lib/audit.mjs",

@@ -45,6 +45,8 @@
     "scripts/run_blind_panel_review.py",
     "scripts/verify_citations.py",
     "scripts/verify_manuscript_numbers.py",
+    "skills/academic-defense-prep/SKILL.md",
+    "skills/academic-defense-prep/agents/openai.yaml",
     "skills/mas-scholar-skills/SKILL.md",
     "skills/mas-scholar-skills/agents/openai.yaml",
     "skills/mas-scholar-skills/docs/capability-modules.md",
