@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "rednote-steward",
+  "package_version": "0.8.0",
+  "source_commit": "bc5f959d9a878471a32017fbce089651be686680",
+  "source_repo": "https://github.com/gaofeng21cn/rednote-steward.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:d8f18ad686cfa7e50d24bbfa6b7311c063f7c8b5647f1599ab9a90219daf952f",
+  "file_count": 160,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:f34005987217378b99ce32e75aa80a297b135dd32f00e714a9913fa978c4bd74"
+  }
+}
