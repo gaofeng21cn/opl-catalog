@@ -105,10 +105,10 @@
     "owner_plugin_manifest_ref": "plugin.json"
   },
   "v2_release": {
-    "version": "1.6.0",
-    "source_commit": "dc3c6922aff8c4120bcb8c5b48d21756a4cfbeab",
-    "payload_manifest_ref": "payloads/opl-autocast-assets-1.6.0.json",
-    "payload_sha256": "sha256:b774ac7a632e9d21713daf2972cbb876f6d9d9cc40018850814a6a78e2bb0c30",
+    "version": "1.7.0",
+    "source_commit": "10f06fcaff198c354b480de3219870204e61894c",
+    "payload_manifest_ref": "payloads/opl-autocast-assets-1.7.0.json",
+    "payload_sha256": "sha256:97a1cc2f9ee746ac13d7f79fc9c6386c21a0410d7c68818700efebe54db4f49f",
     "icon_ref": "assets/branding/opl-autocast-assets-logo.png"
   }
 }
