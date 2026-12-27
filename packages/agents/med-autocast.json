@@ -266,10 +266,10 @@
     }
   },
   "v2_release": {
-    "version": "0.15.0",
-    "source_commit": "cd57ba15fe2b987f8e4268f0f454bb5cf94a2297",
-    "payload_manifest_ref": "payloads/med-autocast-0.15.0.json",
-    "payload_sha256": "sha256:213a386aa2c46a1ad0e7c1b27559667818fe664ae9ca9d438a71b4ca7b2880a6",
+    "version": "0.15.1",
+    "source_commit": "401541496d6b771eda28f98e6d71df4c0a50d441",
+    "payload_manifest_ref": "payloads/med-autocast-0.15.1.json",
+    "payload_sha256": "sha256:0e31c259581cad6220986bf2f916f03f9910ec4a5e069bf6f3a0a71874ac7105",
     "icon_ref": "assets/branding/medautocast-logo.png"
   }
 }
