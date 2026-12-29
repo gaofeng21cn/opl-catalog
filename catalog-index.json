@@ -18592,10 +18592,10 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.1.0",
-      "selected_version": "0.13.0",
+      "selected_version": "0.14.0",
       "visibility": "public",
       "manifest_path": "packages/agents/opl-autocast.json",
-      "manifest_sha256": "sha256:5f6e0b68ec91e4f05500c68a5e6125f5d7e68b6f395cb34ba5b1c3bb9729d96c",
+      "manifest_sha256": "sha256:997b1dafa5588d38d34209def9d2031a6693bb403cc432b630839ab4239183db",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/opl-autocast.json",
@@ -18831,10 +18831,10 @@
           }
         },
         "v2_release": {
-          "version": "0.13.0",
-          "source_commit": "2792953477ca67b4863965992df686038a77e75c",
-          "payload_manifest_ref": "payloads/opl-autocast-0.13.0.json",
-          "payload_sha256": "sha256:1269083ca9a684165b269885bea9480e7e9843ed020eedbb913b362ef0bbdd10",
+          "version": "0.14.0",
+          "source_commit": "205416a64e395b44ad89b7384b5fcfcb81cb631f",
+          "payload_manifest_ref": "payloads/opl-autocast-0.14.0.json",
+          "payload_sha256": "sha256:b3a13eb4130dfeb08545e4e378d57baf7216f94b6bef0fb11881383007d9302a",
           "icon_ref": "assets/branding/opl-autocast-logo.png"
         }
       },
