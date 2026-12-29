@@ -19536,7 +19536,7 @@
       "selected_version": "0.9.0",
       "visibility": "public",
       "manifest_path": "packages/extensions/opl-flow.json",
-      "manifest_sha256": "sha256:8fc5cd3c7568ec91225dba4c0a8970546b73494637ce122b9fef2695b09ee698",
+      "manifest_sha256": "sha256:67afe25ea2f13cf8ce55aff4c877f2c81f9576fe117ec30f324e3bcff03d20ee",
       "payload_path": "packages/payloads/opl-flow-0.1.93.json",
       "payload_sha256": "sha256:3b1640f12763687310a7d5b36bcb966283c819b9e0ccf965c52e3f261cbefe64",
       "allowlist_path": "allowlists/opl-flow.json",
@@ -19750,7 +19750,7 @@
           "version": "0.9.0",
           "source_commit": "6c833acc247034d64fcaa906839503f937573311",
           "payload_manifest_ref": "payloads/opl-flow-0.9.0.json",
-          "payload_sha256": "sha256:86c59eaaf8c3114b5e49391adab48c80f184f1834c4c47bc86c4665759a249da",
+          "payload_sha256": "sha256:0782c74c6d316e3208fd2ca7fbcd3b6a146030e292124f99dd4444276bc3ab41",
           "icon_ref": "assets/branding/opl-flow-logo.png"
         }
       },
