@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "rca",
-  "package_version": "0.5.5",
-  "source_commit": "270a1d65320d473b9fe21fa2eedbb9410b0ade2f",
+  "package_version": "0.5.6",
+  "source_commit": "aadd4a85fb71d6f1acf71fc3ca5b447170508455",
   "source_repo": "https://github.com/gaofeng21cn/opl-slideforge.git",
   "source_root": ".",
-  "archive_sha256": "sha256:292f80a661b77d6f8997293c916e97b4b88639163bd45a0f1164b9e48908d25e",
+  "archive_sha256": "sha256:a474c21a5fef80212d85182d50758c0446b53d89c2cc6e0bfe31a11778e9201b",
   "file_count": 315,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:c17eb8ea0d280c7147e840ca02a45443014a6746502eb1909fe7b48bce3801bd"
+    "digest": "sha256:c57af366084a08636ec26351c7cb4a1f3ab3e69833a4a00a143026816a201839"
   }
 }
