@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "opl-flow",
+  "package_version": "0.10.0",
+  "source_commit": "42e6a69812c087f03ccacd933134743ed7aa0cf6",
+  "source_repo": "https://github.com/gaofeng21cn/opl-flow.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:47974dc82c87481517d6db575e1ef661ba33cf0644f1b1757f84e4778da84a49",
+  "file_count": 277,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:6fd2077eebdf6d18d6db2bb8c21f5673e0414c08212bd4767f7a521714cc56c5"
+  }
+}
