@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "agent-old-photo-workflow",
-  "package_version": "0.5.0",
-  "source_commit": "f5230c74ef1ac2562d9e02c35c88f3da28ce2f5e",
+  "package_version": "0.6.0",
+  "source_commit": "791274d6fb748a9f5782ad2861db146ad164920a",
   "source_repo": "https://github.com/gaofeng21cn/opl-photo-restore.git",
   "source_root": ".",
-  "archive_sha256": "sha256:61ead8f52028cf6d4db02e7cabd81a342ea3dab2fc933b32153c5513843ac72c",
+  "archive_sha256": "sha256:ed08f00c9cebec9e95204f664eb0c347faecfcdaa47d36ada3b51f555afdbb68",
   "file_count": 49,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:6978bcc45f49edc24b8250a9a271dde92f8de0956748162d1b2c45b09946d05f"
+    "digest": "sha256:d5e9ea49df68c588696c71db6af1e726775384595c59b07668f2f75e03f7dbf3"
   }
 }
