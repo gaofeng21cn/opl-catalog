@@ -199,10 +199,10 @@
   "owner_package_manifest_ref": "plugins/photo-steward/opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.6.4",
-    "source_commit": "7591d26458e74d00f1c7f3e0c44730f11ee45422",
-    "payload_manifest_ref": "payloads/photo-steward-0.6.4.json",
-    "payload_sha256": "sha256:4fcb1e6e5e0b8b1e613c9bd96dab21d0e3a6433abdbea80551dd258e69c262c9",
+    "version": "0.7.0",
+    "source_commit": "bbaa0e9c70c6ea63802df8d3990034083f0f4844",
+    "payload_manifest_ref": "payloads/photo-steward-0.7.0.json",
+    "payload_sha256": "sha256:ac3aa55272b9d2b9fcc1dde8a7ea6ac439b3d124feb5aec96c45fa7d385ab0df",
     "icon_ref": "assets/branding/photo-steward-logo.png"
   }
 }
