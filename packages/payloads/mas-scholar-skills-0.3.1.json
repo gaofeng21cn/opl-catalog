@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "mas-scholar-skills",
+  "package_version": "0.3.1",
+  "source_commit": "6d325a01fd0220da54d51af421671a7a602e67d7",
+  "source_repo": "https://github.com/gaofeng21cn/med-scholar-skills.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:e90669bd9bfadf2fa0f9e5065d1df0308ee1d8a158f63f17fd1b771335fa904f",
+  "file_count": 360,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:02f8bf21f1dcb5322febae676b18125d6a8226a801bc7aeeabc504fadadbecf8"
+  }
+}
