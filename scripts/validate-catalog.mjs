@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildCatalogIndex, canonicalJson } from './build-index.mjs';
+import { buildCatalogIndex, canonicalJson, STRICT_SEMVER_RE } from './build-index.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LEGACY_GRANDFATHERED_PACKAGE_IDS = new Set([
@@ -16,10 +16,10 @@ const LEGACY_GRANDFATHERED_PACKAGE_IDS = new Set([
   'agent-old-photo-workflow',
 ]);
 const CANONICAL_NEW_PACKAGE_ID_RE = /^[a-z][a-z0-9]{1,}(?:-[a-z0-9]+){1,3}$/;
-const STRICT_SEMVER_RE = /^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$/;
 const { index } = buildCatalogIndex(repoRoot);
 
 assert.equal(index.schema_version, 'opl_software_catalog_index.v1');
+assert.equal(index.schema_track, 'dual_v1_frozen_v2_release');
 assert.equal(index.catalog_id, 'public-registry:opl');
 
 const referencedPayloads = new Set();
@@ -81,13 +81,20 @@ for (const entry of index.packages) {
     assert.equal(v2Payload.package_id, entry.package_id, `${entry.package_id} v2_release payload package_id mismatch`);
     assert.equal(v2Payload.package_version, v2Release.version, `${entry.package_id} v2_release payload version mismatch`);
     assert.equal(v2Payload.source_repo, entry.manifest.source_repo, `${entry.package_id} v2_release payload source_repo mismatch`);
-    if (v2Release.payload_sha256) {
-      const crypto = await import('node:crypto');
-      const expectedDigest = `sha256:${crypto.createHash('sha256').update(canonicalJson(v2Payload), 'utf8').digest('hex')}`;
-      assert.equal(v2Release.payload_sha256, expectedDigest, `${entry.package_id} v2_release payload_sha256 mismatch`);
-    }
+    assert.match(
+      v2Release.payload_sha256 ?? '',
+      /^sha256:[0-9a-f]{64}$/,
+      `${entry.package_id} v2_release.payload_sha256 is required when payload_manifest_ref is declared`,
+    );
+    const crypto = await import('node:crypto');
+    const expectedDigest = `sha256:${crypto.createHash('sha256').update(canonicalJson(v2Payload), 'utf8').digest('hex')}`;
+    assert.equal(v2Release.payload_sha256, expectedDigest, `${entry.package_id} v2_release payload_sha256 mismatch`);
+    assert.equal(entry.selected_version, v2Release.version, `${entry.package_id} selected_version must match v2_release.version`);
+    assert.equal(entry.selected_payload_sha256, v2Release.payload_sha256, `${entry.package_id} selected_payload_sha256 must match v2_release.payload_sha256`);
+    assert.equal(entry.schema_track, 'v2_release', `${entry.package_id} schema_track must be v2_release`);
     referencedPayloads.add(v2PayloadPath);
   }
+  assert.ok(['public', 'authorized_only'].includes(entry.visibility), `${entry.package_id} invalid visibility: ${entry.visibility}`);
   assert.match(entry.allowlist_sha256, /^sha256:[0-9a-f]{64}$/);
 }
 

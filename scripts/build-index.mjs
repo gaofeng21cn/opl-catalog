@@ -15,6 +15,8 @@ export const SOFTWARE_TYPE_TO_CATEGORY = {
 
 const PACKAGE_ID = /^[a-z0-9][a-z0-9.-]*$/;
 const VERSION = /^[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9.-]+)?(?:\+[A-Za-z0-9.-]+)?$/;
+export const STRICT_SEMVER_RE = /^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$/;
+const ALLOWED_VISIBILITIES = new Set(['public', 'authorized_only']);
 
 export function canonicalJson(value) {
   return `${JSON.stringify(value, null, 2)}\n`;
@@ -179,19 +181,35 @@ export function buildCatalogIndex(repoRoot) {
         : null;
 
       const releaseMeta = releaseMetadataFor(manifest);
-      const selectedVersion = typeof manifest.v2_release?.version === 'string' && VERSION.test(manifest.v2_release.version)
-        ? manifest.v2_release.version
-        : manifest.version;
+      if (manifest.visibility !== undefined && !ALLOWED_VISIBILITIES.has(manifest.visibility)) {
+        throw new Error(
+          `Package ${packageId} declares unsupported visibility=${String(manifest.visibility)} (expected 'public' or 'authorized_only')`,
+        );
+      }
+      const visibility = manifest.visibility ?? 'public';
+      const hasV2Release = manifest.v2_release?.version !== undefined;
+      if (hasV2Release && !STRICT_SEMVER_RE.test(String(manifest.v2_release.version))) {
+        throw new Error(
+          `Package ${packageId} v2_release.version must use strict MAJOR.MINOR.PATCH SemVer: ${String(manifest.v2_release.version)}`,
+        );
+      }
+      const schemaTrack = hasV2Release ? 'v2_release' : 'legacy_v1';
+      const selectedVersion = hasV2Release ? manifest.v2_release.version : manifest.version;
+      const selectedPayloadSha256 = hasV2Release && typeof manifest.v2_release?.payload_sha256 === 'string'
+        ? manifest.v2_release.payload_sha256
+        : payloadSha256;
 
       countsByCategory[category] += 1;
       entries.push({
         package_id: packageId,
         category,
         software_type: softwareType,
+        schema_track: schemaTrack,
         version: manifest.version,
         selected_version: selectedVersion,
+        selected_payload_sha256: selectedPayloadSha256,
         ...releaseMeta,
-        visibility: manifest.visibility === 'authorized_only' ? 'authorized_only' : 'public',
+        visibility,
         ...(publicSummary ? { public_summary: publicSummary } : {}),
         manifest_path: `packages/${category}/${fileName}`,
         manifest_sha256: sha256Text(canonicalJson(manifest)),
@@ -217,6 +235,7 @@ export function buildCatalogIndex(repoRoot) {
   return {
     index: {
       schema_version: 'opl_software_catalog_index.v1',
+      schema_track: 'dual_v1_frozen_v2_release',
       catalog_id: 'public-registry:opl',
       catalog_name: 'OPL Official Software Catalog',
       catalog_repo: 'https://github.com/gaofeng21cn/opl-catalog.git',
