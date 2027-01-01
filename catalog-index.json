@@ -17273,7 +17273,7 @@
       "category": "agents",
       "software_type": "agent",
       "version": "0.2.4",
-      "selected_version": "0.2.15",
+      "selected_version": "0.3.0",
       "visibility": "authorized_only",
       "public_summary": {
         "owner_source_repo": "https://github.com/gaofeng21cn/opl-capital-compass.git",
@@ -17288,7 +17288,7 @@
         }
       },
       "manifest_path": "packages/agents/occ.json",
-      "manifest_sha256": "sha256:6453d0f43b1c6ebb90892a431258a8df258785a2efa743a0ccb4627c9a4892da",
+      "manifest_sha256": "sha256:2183d50d2df6e5bc31c68b1a828ae26a7cf9a3a042620f27ccc0a77f7c3ef382",
       "payload_path": "packages/payloads/occ-0.2.4.json",
       "payload_sha256": "sha256:b6b30098626d845801d1605255e8fa0ea866772a97fa098f7912a3a3453bcc89",
       "allowlist_path": "allowlists/occ.json",
@@ -17479,10 +17479,10 @@
           }
         },
         "v2_release": {
-          "version": "0.2.15",
-          "source_commit": "a7b14ece2b91b2c88004e95d6670eccda412a9da",
-          "payload_manifest_ref": "payloads/occ-0.2.15.json",
-          "payload_sha256": "sha256:e5037caba32c3399633e1ad609b255241af3359c778e9e816ff079c9b5b66e89"
+          "version": "0.3.0",
+          "source_commit": "5f6ae859d41410445e7b9486e37fa66610f11054",
+          "payload_manifest_ref": "payloads/occ-0.3.0.json",
+          "payload_sha256": "sha256:327ebacd7258f4474f19167c1c47f87fc426ea70efc058ff9e55157f20c82292"
         }
       },
       "payload": {
