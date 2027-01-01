@@ -531,10 +531,10 @@
     "icon_ref": "assets/icon.png"
   },
   "v2_release": {
-    "version": "0.7.0",
-    "source_commit": "6949b3f0d2f16c05ab19438cdface46817d1f806",
-    "payload_manifest_ref": "payloads/opl-persona-0.7.0.json",
-    "payload_sha256": "sha256:ec41ec2d41fe2cd0f9a03e80555924899a8d3c0063204aefad4cb3bc164ecf5f",
+    "version": "0.7.1",
+    "source_commit": "0541eabce2e8dbfba7545a3cb91e446cdb25c32c",
+    "payload_manifest_ref": "payloads/opl-persona-0.7.1.json",
+    "payload_sha256": "sha256:c397424ae5ea1640c92d817ea9ee5913e17bbdc95b8a502e93b2c575f9a46553",
     "icon_ref": "assets/icon.png"
   }
 }
