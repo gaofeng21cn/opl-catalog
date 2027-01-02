@@ -575,10 +575,10 @@
     "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
   },
   "v2_release": {
-    "version": "0.3.1",
-    "source_commit": "6d325a01fd0220da54d51af421671a7a602e67d7",
-    "payload_manifest_ref": "payloads/mas-scholar-skills-0.3.1.json",
-    "payload_sha256": "sha256:e533f5246a3c53c1041b4e5d8cbae715a2b1cdeab7ad53ba1a941163e3284a5d",
+    "version": "0.3.2",
+    "source_commit": "f7c77d3701b5a0341b00fcc0b1a75d5d6bc0f8c6",
+    "payload_manifest_ref": "payloads/mas-scholar-skills-0.3.2.json",
+    "payload_sha256": "sha256:21c0951aad2e0c1e7aa6c40e905263fffbb96b955192330ce6bd595ee78afe12",
     "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
   }
 }
