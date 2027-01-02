@@ -236,10 +236,10 @@
     }
   },
   "v2_release": {
-    "version": "0.3.18",
-    "source_commit": "6c13f4bec29f9f66a54b575ab77b9b296008148f",
-    "payload_manifest_ref": "payloads/mas-0.3.18.json",
-    "payload_sha256": "sha256:88e1b108864a3061dbb75b4c48fec716d3b689dc0ec5e4ae8596b83709f1ba3d",
+    "version": "0.3.19",
+    "source_commit": "c6415e8b9f1016f08216d8407af39c1c8bc3f0e3",
+    "payload_manifest_ref": "payloads/mas-0.3.19.json",
+    "payload_sha256": "sha256:89ba16220b06df3a7459f12552386a60c6e2645cfbe172d12e5107ae38559b89",
     "icon_ref": "assets/branding/medautoscience-logo.png"
   }
 }
