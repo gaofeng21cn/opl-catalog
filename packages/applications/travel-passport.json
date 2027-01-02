@@ -378,10 +378,10 @@
   },
   "source_commit": "8c779888382d5e2145f1c6eaf71f4ace8ec58926",
   "v2_release": {
-    "version": "0.6.1",
-    "source_commit": "ac9d57ec62ce890ade68dfa4e9015d98158e35d3",
-    "payload_manifest_ref": "payloads/travel-passport-0.6.1.json",
-    "payload_sha256": "sha256:e700fe1a657155b075b2d0c04eec82ad43e7261d803e1026e656cf8929a16d35",
+    "version": "0.6.2",
+    "source_commit": "3f85878b238e8a53c33b97c2d68ccd28b8d49e50",
+    "payload_manifest_ref": "payloads/travel-passport-0.6.2.json",
+    "payload_sha256": "sha256:32ab2732c6ac5d2ec8a88406e00c1e343789f33d962291237cf5d970548f25dd",
     "icon_ref": "assets/branding/journey-atlas-logo.png"
   }
 }
