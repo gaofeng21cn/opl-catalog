@@ -42,7 +42,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/med-autocast-0.3.23.json",
     "carrier_source_commit": "362ea259c2ea7c34b94ee010a408185eea4ed741"
   },
   "dependency_profiles": [],

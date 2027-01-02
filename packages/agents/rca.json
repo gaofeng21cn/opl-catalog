@@ -87,7 +87,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/rca-0.3.5.json",
     "carrier_source_commit": "af3b1d21c7646eefe0cf2b2974632db0786f25e0"
   },
   "skill_packs": [

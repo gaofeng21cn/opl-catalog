@@ -36,45 +36,6 @@
     "optional_skills_installed_by_default": true,
     "default_materialization_policy": "all_exported_skills"
   },
-  "content_lock": {
-    "algorithm": "sha256",
-    "canonicalization": "ordered_path_length_file_length_bytes",
-    "paths": [
-      ".codex-plugin/plugin.json",
-      "assets/icon.png",
-      "bin/opl-persona",
-      "plugin.json",
-      "runtime/opl_persona/__init__.py",
-      "runtime/opl_persona/approvals.py",
-      "runtime/opl_persona/__main__.py",
-      "app-contribution-adapter.json",
-      "runtime/opl_persona/app_contributions.py",
-      "runtime/opl_persona/bindings.py",
-      "runtime/opl_persona/cli.py",
-      "runtime/opl_persona/core.py",
-      "runtime/opl_persona/inbox.py",
-      "runtime/opl_persona/knowledge.py",
-      "runtime/opl_persona/obsidian.py",
-      "runtime/opl_persona/obsidian_apply.py",
-      "runtime/opl_persona/paths.py",
-      "runtime/opl_persona/policy.py",
-      "runtime/opl_persona/primitives.py",
-      "runtime/opl_persona/proposals.py",
-      "runtime/opl_persona/tasks.py",
-      "runtime/opl_persona/tool_registry.py",
-      "runtime/opl_persona/tools/__init__.py",
-      "runtime/opl_persona/tools/contract.py",
-      "runtime/opl_persona/tools/browser.py",
-      "runtime/opl_persona/tools/desktop.py",
-      "runtime/opl_persona/tools/github.py",
-      "runtime/opl_persona/tools/package.py",
-      "runtime/opl_persona/workspace.py",
-      "skills/opl-persona/SKILL.md",
-      "skills/opl-persona/agents/openai.yaml",
-      "runtime/opl_persona/_opl_profile_workspace.py"
-    ],
-    "digest": "sha256:c2fe8a0381f80cda6dd524804cb2b2cdbe95c2d5f4c3528a85e83e19229b73ae"
-  },
   "codex_surface": {
     "plugin_id": "opl-persona",
     "plugin_source_path": ".",
@@ -103,7 +64,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/opl-persona-0.5.5.json",
     "carrier_source_commit": "58cfa842a8c53a396822b3d5e59fbb12def939f7"
   },
   "app_contributions": {

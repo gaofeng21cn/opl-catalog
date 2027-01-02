@@ -88,7 +88,6 @@ function publicSummaryFor(manifest, ownerSourceRepo) {
 
 export function buildCatalogIndex(repoRoot) {
   const packagesRoot = path.join(repoRoot, 'packages');
-  const allowlistsRoot = path.join(repoRoot, 'allowlists');
   const allowedPackageEntries = new Set([...CATEGORIES, 'payloads']);
   const publicListings = JSON.parse(fs.readFileSync(path.join(repoRoot, 'public-listings.json'), 'utf8'));
   if (!publicListings || typeof publicListings !== 'object' || Array.isArray(publicListings)) {
@@ -98,24 +97,6 @@ export function buildCatalogIndex(repoRoot) {
   for (const dirent of fs.readdirSync(packagesRoot, { withFileTypes: true })) {
     if (!dirent.isDirectory() || !allowedPackageEntries.has(dirent.name)) {
       throw new Error(`Unexpected entry under packages/: ${dirent.name}`);
-    }
-  }
-
-  const payloads = new Map();
-  const payloadsDir = path.join(packagesRoot, 'payloads');
-  if (fs.existsSync(payloadsDir)) {
-    for (const entry of fs.readdirSync(payloadsDir, { withFileTypes: true })) {
-      if (!entry.isFile() || !entry.name.endsWith('.json')) {
-        throw new Error(`Unexpected entry under packages/payloads/: ${entry.name}`);
-      }
-      const payload = JSON.parse(fs.readFileSync(path.join(payloadsDir, entry.name), 'utf8'));
-      const { package_id: packageId, package_version: version } = payload;
-      if (typeof packageId !== 'string' || !PACKAGE_ID.test(packageId)
-        || typeof version !== 'string' || !VERSION.test(version)
-        || entry.name !== `${packageId}-${version}.json`) {
-        throw new Error(`Payload filename must match package_id and package_version: ${entry.name}`);
-      }
-      payloads.set(`payloads/${entry.name}`, payload);
     }
   }
 
@@ -154,28 +135,6 @@ export function buildCatalogIndex(repoRoot) {
         );
       }
 
-      const payloadUrl = manifest.codex_surface?.plugin_payload_manifest_url;
-      let payloadPath = null;
-      let payload = null;
-      let payloadSha256 = null;
-      if (payloadUrl !== undefined && payloadUrl !== null) {
-        const expectedPath = `payloads/${packageId}-${manifest.version}.json`;
-        payload = payloads.get(payloadUrl);
-        if (payloadUrl !== expectedPath || !payload || payload.source_repo !== manifest.source_repo) {
-          throw new Error(`Invalid current payload for ${packageId}: expected ${expectedPath} from its source repository`);
-        }
-        payloadPath = `packages/${expectedPath}`;
-        payloadSha256 = sha256Text(canonicalJson(payload));
-      }
-
-      const allowlistAbs = path.join(allowlistsRoot, `${packageId}.json`);
-      if (!fs.existsSync(allowlistAbs)) {
-        throw new Error(`Missing allowlist for package ${packageId}: allowlists/${packageId}.json`);
-      }
-      const allowlist = JSON.parse(fs.readFileSync(allowlistAbs, 'utf8'));
-      if (allowlist.package_id !== packageId || allowlist.source_repo !== manifest.source_repo) {
-        throw new Error(`Allowlist package_id or source_repo mismatch for ${packageId}`);
-      }
       const publicSummary = Object.hasOwn(publicListings, packageId)
         ? publicSummaryFor(manifest, publicListings[packageId])
         : null;
@@ -197,7 +156,7 @@ export function buildCatalogIndex(repoRoot) {
       const selectedVersion = hasV2Release ? manifest.v2_release.version : manifest.version;
       const selectedPayloadSha256 = hasV2Release && typeof manifest.v2_release?.payload_sha256 === 'string'
         ? manifest.v2_release.payload_sha256
-        : payloadSha256;
+        : null;
 
       countsByCategory[category] += 1;
       entries.push({
@@ -213,13 +172,7 @@ export function buildCatalogIndex(repoRoot) {
         ...(publicSummary ? { public_summary: publicSummary } : {}),
         manifest_path: `packages/${category}/${fileName}`,
         manifest_sha256: sha256Text(canonicalJson(manifest)),
-        payload_path: payloadPath,
-        payload_sha256: payloadSha256,
-        allowlist_path: `allowlists/${packageId}.json`,
-        allowlist_sha256: sha256Text(canonicalJson(allowlist)),
         manifest,
-        payload,
-        allowlist,
       });
     }
   }
@@ -235,7 +188,7 @@ export function buildCatalogIndex(repoRoot) {
   return {
     index: {
       schema_version: 'opl_software_catalog_index.v1',
-      schema_track: 'dual_v1_frozen_v2_release',
+      schema_track: 'v2_release',
       catalog_id: 'public-registry:opl',
       catalog_name: 'OPL Official Software Catalog',
       catalog_repo: 'https://github.com/gaofeng21cn/opl-catalog.git',

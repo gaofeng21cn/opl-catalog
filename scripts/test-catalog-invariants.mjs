@@ -62,21 +62,20 @@ test('INV-S04-29: buildCatalogIndex rejects unknown visibility instead of foldin
   }
 });
 
-test('INV-S10-10: catalog-index exposes explicit schema_track and aligned selected_* fields', () => {
+test('INV-S10-10: catalog-index exposes explicit v2_release schema_track and aligned selected_* fields', () => {
   const { index } = buildCatalogIndex(repoRoot);
-  assert.equal(index.schema_track, 'dual_v1_frozen_v2_release');
+  assert.equal(index.schema_track, 'v2_release');
   for (const pkg of index.packages) {
-    assert.ok(['v2_release', 'legacy_v1'].includes(pkg.schema_track));
-    if (pkg.manifest.v2_release?.payload_manifest_ref) {
-      assert.equal(pkg.schema_track, 'v2_release');
-      assert.equal(pkg.selected_version, pkg.manifest.v2_release.version);
-      assert.equal(pkg.selected_payload_sha256, pkg.manifest.v2_release.payload_sha256);
-    }
-    const payloadRef = pkg.manifest.v2_release?.payload_manifest_ref;
-    if (payloadRef) {
-      const payload = JSON.parse(fs.readFileSync(path.join(repoRoot, 'packages', payloadRef), 'utf8'));
-      const digest = `sha256:${crypto.createHash('sha256').update(canonicalJson(payload), 'utf8').digest('hex')}`;
-      assert.equal(pkg.selected_payload_sha256, digest);
-    }
+    assert.equal(pkg.schema_track, 'v2_release');
+    assert.equal(pkg.selected_version, pkg.manifest.v2_release.version);
+    assert.equal(pkg.selected_payload_sha256, pkg.manifest.v2_release.payload_sha256);
+    assert.ok(!('payload' in pkg));
+    assert.ok(!('allowlist' in pkg));
+    assert.ok(!('content_lock' in pkg.manifest));
+    assert.ok(!('plugin_payload_manifest_url' in (pkg.manifest.codex_surface ?? {})));
+    const payloadRef = pkg.manifest.v2_release.payload_manifest_ref;
+    const payload = JSON.parse(fs.readFileSync(path.join(repoRoot, 'packages', payloadRef), 'utf8'));
+    const digest = `sha256:${crypto.createHash('sha256').update(canonicalJson(payload), 'utf8').digest('hex')}`;
+    assert.equal(pkg.selected_payload_sha256, digest);
   }
 });

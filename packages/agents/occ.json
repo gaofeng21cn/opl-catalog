@@ -79,7 +79,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/occ-0.2.4.json",
     "carrier_source_commit": "a75071c2a9f34087c6e68ed47539c35fffa4ec7d"
   },
   "app_contributions": {
