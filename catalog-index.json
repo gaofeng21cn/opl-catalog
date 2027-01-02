@@ -10211,11 +10211,11 @@
       "software_type": "dependency",
       "schema_track": "v2_release",
       "version": "0.2.33",
-      "selected_version": "0.3.1",
-      "selected_payload_sha256": "sha256:e533f5246a3c53c1041b4e5d8cbae715a2b1cdeab7ad53ba1a941163e3284a5d",
+      "selected_version": "0.3.2",
+      "selected_payload_sha256": "sha256:21c0951aad2e0c1e7aa6c40e905263fffbb96b955192330ce6bd595ee78afe12",
       "visibility": "public",
       "manifest_path": "packages/dependencies/mas-scholar-skills.json",
-      "manifest_sha256": "sha256:6ad593b120eda32d7cb8ec7ca5cd679eb324d9fb3d446ced790b9717bb536371",
+      "manifest_sha256": "sha256:97734744017e546d650c9e3bccfc2a02ae93ddb7d133158ff88013aa80708075",
       "payload_path": "packages/payloads/mas-scholar-skills-0.2.33.json",
       "payload_sha256": "sha256:619a272986aa6b1f53b343bb8d7be3754c30973491b80c47adffe4ada4229555",
       "allowlist_path": "allowlists/mas-scholar-skills.json",
@@ -10797,10 +10797,10 @@
           "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
         },
         "v2_release": {
-          "version": "0.3.1",
-          "source_commit": "6d325a01fd0220da54d51af421671a7a602e67d7",
-          "payload_manifest_ref": "payloads/mas-scholar-skills-0.3.1.json",
-          "payload_sha256": "sha256:e533f5246a3c53c1041b4e5d8cbae715a2b1cdeab7ad53ba1a941163e3284a5d",
+          "version": "0.3.2",
+          "source_commit": "f7c77d3701b5a0341b00fcc0b1a75d5d6bc0f8c6",
+          "payload_manifest_ref": "payloads/mas-scholar-skills-0.3.2.json",
+          "payload_sha256": "sha256:21c0951aad2e0c1e7aa6c40e905263fffbb96b955192330ce6bd595ee78afe12",
           "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
         }
       },
