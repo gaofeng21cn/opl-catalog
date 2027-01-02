@@ -174,10 +174,10 @@
   "owner_package_manifest_ref": "opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.7.2",
-    "source_commit": "adaf604a2102384c979713da6d3a6655adefac24",
-    "payload_manifest_ref": "payloads/agent-session-vault-0.7.2.json",
-    "payload_sha256": "sha256:a20baa79e946fca73147a996b5a6262d2e7af5fe014bdea8632904029eb7d8bf",
+    "version": "0.7.3",
+    "source_commit": "f22cb156f094ed10afd9f1af961de2f68e8f8a20",
+    "payload_manifest_ref": "payloads/agent-session-vault-0.7.3.json",
+    "payload_sha256": "sha256:2b2a1ada76e437a4ae3b456f5da20e5fcceb1679311faa2bf678fa24fde99d40",
     "icon_ref": "assets/branding/agent-session-vault-logo.png"
   }
 }
