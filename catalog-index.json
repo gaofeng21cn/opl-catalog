@@ -18318,11 +18318,11 @@
       "software_type": "agent",
       "schema_track": "v2_release",
       "version": "0.4.15",
-      "selected_version": "0.4.28",
-      "selected_payload_sha256": "sha256:ce37c875bf35b716cc80142f0eb21d466aa16c6bec94821a1e8b140aef59aed8",
+      "selected_version": "0.4.29",
+      "selected_payload_sha256": "sha256:78fedba583aa8cf39eb8b4333055cf1b39d60e730919ae2b9577219b72ebeee2",
       "visibility": "public",
       "manifest_path": "packages/agents/oma.json",
-      "manifest_sha256": "sha256:01b415a0cf40a62c2b7a13e571ff96d89474dc571c0fa44df4ed7481bdced27e",
+      "manifest_sha256": "sha256:858b448447bb8476a9b0470d0cc3f3a1a150d846fa874127cc1f9f8015676c2d",
       "payload_path": "packages/payloads/oma-0.4.15.json",
       "payload_sha256": "sha256:bfeab4ee9c9d88cb17edc0c294541e46812cac57b184a96ef71c0acdfcd8681d",
       "allowlist_path": "allowlists/oma.json",
@@ -18487,10 +18487,10 @@
           }
         },
         "v2_release": {
-          "version": "0.4.28",
-          "source_commit": "ff53337b150790ce5d2fb0ad2ba0feccf2d2d82d",
-          "payload_manifest_ref": "payloads/oma-0.4.28.json",
-          "payload_sha256": "sha256:ce37c875bf35b716cc80142f0eb21d466aa16c6bec94821a1e8b140aef59aed8",
+          "version": "0.4.29",
+          "source_commit": "7da54ebda0ff370aeafdc59cc844a7674304ac8e",
+          "payload_manifest_ref": "payloads/oma-0.4.29.json",
+          "payload_sha256": "sha256:78fedba583aa8cf39eb8b4333055cf1b39d60e730919ae2b9577219b72ebeee2",
           "icon_ref": "assets/branding/opl-meta-agent-logo.webp"
         }
       },
