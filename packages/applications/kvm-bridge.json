@@ -49,10 +49,10 @@
     }
   },
   "v2_release": {
-    "version": "0.2.0",
-    "source_commit": "1175532345e1c038727d7756fc3a915ae3164f63",
-    "payload_manifest_ref": "payloads/kvm-bridge-0.2.0.json",
-    "payload_sha256": "sha256:709e47a53fe6777062c4a86cb807a7788e08ec5f806ba2cf679553ed34d358c5",
+    "version": "0.2.1",
+    "source_commit": "485066a3070429ed0a331503c704ecd5d820212c",
+    "payload_manifest_ref": "payloads/kvm-bridge-0.2.1.json",
+    "payload_sha256": "sha256:0606344477ac675c19c8996d3654291efe75e4fd996bd48c6bcf542fed75add3",
     "icon_ref": "assets/branding/kvm-bridge-logo.png"
   }
 }

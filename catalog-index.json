@@ -1519,11 +1519,11 @@
       "software_type": "application",
       "schema_track": "v2_release",
       "version": "0.1.0",
-      "selected_version": "0.2.0",
-      "selected_payload_sha256": "sha256:709e47a53fe6777062c4a86cb807a7788e08ec5f806ba2cf679553ed34d358c5",
+      "selected_version": "0.2.1",
+      "selected_payload_sha256": "sha256:0606344477ac675c19c8996d3654291efe75e4fd996bd48c6bcf542fed75add3",
       "visibility": "public",
       "manifest_path": "packages/applications/kvm-bridge.json",
-      "manifest_sha256": "sha256:492551fc515016d03fa565468bd4714e4c62f9e3708394f5d8bc4e85bc907c1b",
+      "manifest_sha256": "sha256:eafb48e96afdf8c98eb0c74d580724d952bb3649a943cae39c6cf8605dea504b",
       "payload_path": null,
       "payload_sha256": null,
       "allowlist_path": "allowlists/kvm-bridge.json",
@@ -1579,10 +1579,10 @@
           }
         },
         "v2_release": {
-          "version": "0.2.0",
-          "source_commit": "1175532345e1c038727d7756fc3a915ae3164f63",
-          "payload_manifest_ref": "payloads/kvm-bridge-0.2.0.json",
-          "payload_sha256": "sha256:709e47a53fe6777062c4a86cb807a7788e08ec5f806ba2cf679553ed34d358c5",
+          "version": "0.2.1",
+          "source_commit": "485066a3070429ed0a331503c704ecd5d820212c",
+          "payload_manifest_ref": "payloads/kvm-bridge-0.2.1.json",
+          "payload_sha256": "sha256:0606344477ac675c19c8996d3654291efe75e4fd996bd48c6bcf542fed75add3",
           "icon_ref": "assets/branding/kvm-bridge-logo.png"
         }
       },
