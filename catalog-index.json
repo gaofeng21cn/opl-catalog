@@ -21921,11 +21921,11 @@
       "software_type": "agent",
       "schema_track": "v2_release",
       "version": "0.3.5",
-      "selected_version": "0.6.0",
-      "selected_payload_sha256": "sha256:ae4566389fd079737a6d0c5be032c20faea193ca4047a3272a6321dff3558fe0",
+      "selected_version": "0.6.1",
+      "selected_payload_sha256": "sha256:7809b5e71d302668a4dc710642b20e85c6d5a0956503682ca34b18f6635e3989",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:f1f1013a97256f9657b7617ee3a26aff48c307b26b1318d624e2350334df1dd3",
+      "manifest_sha256": "sha256:743ccb573bb31b4ad9f13f523cde4880e1866b9884974bdd2f2b41656140e2bf",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:bd49970c135b655f5c7a543d5381293339ae4cf0f4c9d74c817063ea507b0291",
       "allowlist_path": "allowlists/rca.json",
@@ -22254,10 +22254,10 @@
           }
         },
         "v2_release": {
-          "version": "0.6.0",
-          "source_commit": "ce4563f42b7ac36311472f86614cc84f2bd34558",
-          "payload_manifest_ref": "payloads/rca-0.6.0.json",
-          "payload_sha256": "sha256:ae4566389fd079737a6d0c5be032c20faea193ca4047a3272a6321dff3558fe0",
+          "version": "0.6.1",
+          "source_commit": "a7e7de49fd3f87a5e2ebddb0376f363e2280ffee",
+          "payload_manifest_ref": "payloads/rca-0.6.1.json",
+          "payload_sha256": "sha256:7809b5e71d302668a4dc710642b20e85c6d5a0956503682ca34b18f6635e3989",
           "icon_ref": "assets/branding/opl-slideforge-logo.png"
         }
       },
