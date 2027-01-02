@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "occ",
+  "package_version": "0.3.1",
+  "source_commit": "71bb6b1d1f1f6c9bebbd90d03dc26258888315ad",
+  "source_repo": "https://github.com/gaofeng21cn/opl-capital-compass.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:169b6971aa798aaf5b6519c82d0150de446314a9eb816fb515798dab5e89b00f",
+  "file_count": 130,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:fc382d00098c99863096d9ef6e06d850f5145bf4ef62726c794674f0e42c3894"
+  }
+}
