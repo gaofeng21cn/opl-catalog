@@ -188,5 +188,6 @@
     "payload_manifest_ref": "payloads/photo-steward-0.8.1.json",
     "payload_sha256": "sha256:cd3163a4c15ca377b00122b88625ae4432975d2c0247a3ff6fe8b27ee0e72220",
     "icon_ref": "assets/branding/photo-steward-logo.png"
-  }
+  },
+  "source_root": "plugins/photo-steward"
 }

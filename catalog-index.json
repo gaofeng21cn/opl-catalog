@@ -3896,7 +3896,7 @@
       "selected_payload_sha256": "sha256:cd3163a4c15ca377b00122b88625ae4432975d2c0247a3ff6fe8b27ee0e72220",
       "visibility": "public",
       "manifest_path": "packages/applications/photo-steward.json",
-      "manifest_sha256": "sha256:88ea1eef9ca24b8984af92508b049058bc7afd10d54f9a96d2494e30ee4f6012",
+      "manifest_sha256": "sha256:7ce1f87d21f01fb6f212e7d3733a14320b57765c558c88735bd2dcc9f4745121",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "photo-steward",
@@ -4087,7 +4087,8 @@
           "payload_manifest_ref": "payloads/photo-steward-0.8.1.json",
           "payload_sha256": "sha256:cd3163a4c15ca377b00122b88625ae4432975d2c0247a3ff6fe8b27ee0e72220",
           "icon_ref": "assets/branding/photo-steward-logo.png"
-        }
+        },
+        "source_root": "plugins/photo-steward"
       }
     },
     {
@@ -4682,7 +4683,7 @@
       "selected_payload_sha256": "sha256:32ab2732c6ac5d2ec8a88406e00c1e343789f33d962291237cf5d970548f25dd",
       "visibility": "public",
       "manifest_path": "packages/applications/travel-passport.json",
-      "manifest_sha256": "sha256:300317172c46fa28b901d7ae7a42545e1681b774b4ab58bc68fb2c006a00587a",
+      "manifest_sha256": "sha256:617f3145f4a634560f382bc347a758c9f9ff311f2621f04fc45cda21ebfbff65",
       "manifest": {
         "surface_kind": "opl_capability_package_manifest.v2",
         "package_id": "travel-passport",
@@ -4913,7 +4914,8 @@
           "payload_manifest_ref": "payloads/travel-passport-0.6.2.json",
           "payload_sha256": "sha256:32ab2732c6ac5d2ec8a88406e00c1e343789f33d962291237cf5d970548f25dd",
           "icon_ref": "assets/branding/journey-atlas-logo.png"
-        }
+        },
+        "source_root": "plugins/travel-passport"
       }
     }
   ]

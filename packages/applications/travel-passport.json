@@ -228,5 +228,6 @@
     "payload_manifest_ref": "payloads/travel-passport-0.6.2.json",
     "payload_sha256": "sha256:32ab2732c6ac5d2ec8a88406e00c1e343789f33d962291237cf5d970548f25dd",
     "icon_ref": "assets/branding/journey-atlas-logo.png"
-  }
+  },
+  "source_root": "plugins/travel-passport"
 }
