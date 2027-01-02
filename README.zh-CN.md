@@ -32,7 +32,6 @@
 | `packages/channels/` | `channel` | 外部通道连接器（微信等 Studio 原生内置通道位于 `opl-studio/plugins/channels/`） |
 | `packages/dependencies/` | `dependency` | 内部运行时依赖包（`catalog_scope: host_component`） |
 | `packages/payloads/` | — | 由 `payloads/<id>-<version>.json` 引用的固定版本 v2 载荷清单 |
-| `allowlists/` | — | 软件包载荷路径白名单 |
 | `keys/` | — | 发布者验签公钥 |
 | `public-listings.json` | — | 受限软件包的可选公开摘要（绑定各软件源仓库） |
 | `catalog-index.json` | — | 供单次 HTTP / ETag 同步使用的确定性 `opl_software_catalog_index.v1` 静态索引 |

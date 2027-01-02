@@ -12,7 +12,7 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 
 function copyCatalogToTemp() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'opl-catalog-test-'));
-  for (const name of ['packages', 'allowlists', 'public-listings.json', 'daily-release-packages.json', 'catalog-index.json', 'scripts']) {
+  for (const name of ['packages', 'public-listings.json', 'daily-release-packages.json', 'catalog-index.json', 'scripts']) {
     fs.cpSync(path.join(repoRoot, name), path.join(tmp, name), { recursive: true });
   }
   return tmp;

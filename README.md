@@ -32,7 +32,6 @@ Official software catalog and static package index for the **One Person Lab (OPL
 | `packages/channels/` | `channel` | External channel connectors (native built-in Studio channels such as Weixin live in `opl-studio/plugins/channels/`) |
 | `packages/dependencies/` | `dependency` | Internal runtime dependency packs (`catalog_scope: host_component`) |
 | `packages/payloads/` | — | Pinned v2 payload manifests referenced via `payloads/<id>-<version>.json` |
-| `allowlists/` | — | Package payload path allowlists |
 | `keys/` | — | Publisher verification public keys |
 | `public-listings.json` | — | Opt-in public summaries for restricted packages, bound to each owner's source repository |
 | `catalog-index.json` | — | Deterministic `opl_software_catalog_index.v1` static index for single-request HTTP/ETag sync |

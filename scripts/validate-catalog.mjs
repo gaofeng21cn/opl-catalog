@@ -116,12 +116,9 @@ assert.deepEqual(
   'packages/payloads/ must match active v2_release payload references 1:1 (no orphaned or legacy v1 payloads)',
 );
 
-const allowlistsDir = path.join(repoRoot, 'allowlists');
-const diskAllowlists = fs.readdirSync(allowlistsDir).filter((name) => name.endsWith('.json')).sort();
-assert.deepEqual(
-  diskAllowlists,
-  index.packages.map((entry) => `${entry.package_id}.json`).sort(),
-  'allowlists/ must match packages/ 1:1',
+assert.ok(
+  !fs.existsSync(path.join(repoRoot, 'allowlists')),
+  'legacy allowlists/ directory must stay removed',
 );
 
 const dailyReleasePath = path.join(repoRoot, 'daily-release-packages.json');
