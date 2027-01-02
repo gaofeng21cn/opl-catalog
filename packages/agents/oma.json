@@ -60,7 +60,6 @@
       "marketplace_source": "gaofeng21cn/opl-meta-agent",
       "publication_ref": "ghcr.io/gaofeng21cn/one-person-lab-packages/oma:latest-stable"
     },
-    "plugin_payload_manifest_url": "payloads/oma-0.4.15.json",
     "carrier_source_commit": "979b1fa1ffa9bb41f3323d70a1fa8a9018c07aa0"
   },
   "capability_dependencies": [],

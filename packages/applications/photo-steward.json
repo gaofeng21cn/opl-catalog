@@ -83,7 +83,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/photo-steward-0.4.16.json",
     "carrier_source_commit": "ccaf9ff62c883423f3570596364aa5dc79d6d07e"
   },
   "app_contributions": {
@@ -157,21 +156,6 @@
     "artifact_owner": "photo-steward",
     "review_and_apply_owner": "photo-steward",
     "adapter_can_mutate": false
-  },
-  "content_lock": {
-    "algorithm": "sha256",
-    "canonicalization": "ordered_path_length_file_length_bytes",
-    "paths": [
-      ".codex-plugin/plugin.json",
-      "app-contribution-adapter.json",
-      "assets/branding/photo-steward-logo.png",
-      "plugin.json",
-      "scripts/manage_installation.py",
-      "skills/photo-steward/SKILL.md",
-      "skills/photo-steward/agents/openai.yaml",
-      "tools/icloud_photo_sync/installation.py"
-    ],
-    "digest": "sha256:2582e2724e1868b6c8fe644f6e2f96d1b83de0415f6cee2c7a43366edb428b1e"
   },
   "presentation": {
     "display_name_i18n": {

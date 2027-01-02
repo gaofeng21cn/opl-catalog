@@ -73,7 +73,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/obf-0.4.3.json",
     "carrier_source_commit": "7d5405b6fd6d913d228fc658aa6524ebb2295ef8"
   },
   "app_contributions": {

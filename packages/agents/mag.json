@@ -82,7 +82,6 @@
     "app_contribution_adapter": {
       "manifest": "app-contribution-adapter.json"
     },
-    "plugin_payload_manifest_url": "payloads/mag-0.4.4.json",
     "carrier_source_commit": "3f996273e9c4c0e929dcbdb6227a13b3a22715eb"
   },
   "app_contributions": {
