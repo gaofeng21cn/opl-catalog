@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "opl-persona",
+  "package_version": "0.7.2",
+  "source_commit": "55929edb5917ed37a5bba42f1b7f6660811ee58b",
+  "source_repo": "https://github.com/gaofeng21cn/opl-persona.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:137ce543879f6ec1c38596160512e207d760cef6d577b9ed0332e2525775d5ee",
+  "file_count": 91,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:e3f4f05af14419704adfad9fd8f93154f82f4a40559ca86e9f6c438acbbd63ce"
+  }
+}
